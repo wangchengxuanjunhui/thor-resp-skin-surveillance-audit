@@ -397,8 +397,8 @@
    "sha256": "2a6123360e433c64c73452b39f337bbac4959813b9823e1a70a00678d443f8d1"
   },
   "README.md": {
-   "bytes": 5614,
-   "sha256": "0c67d80df7667ecf83d56b305079f31ac716fa4836d79ee1a0dd3f55d4068aca"
+   "bytes": 5658,
+   "sha256": "114b0c2ffea9f66fdee9410a3204f2c5c007559ca3f4e96b859f0adbe21aa682"
   },
   "scripts/analyze_thor_stage2.py": {
    "bytes": 93164,
