@@ -290,15 +290,15 @@
   },
   "gates/对抗自审_en_v1_OEM.md": {
    "bytes": 7195,
-   "sha256": "7a1416dec6d150740864108e513dbbfe6a99fe25752dbc4459b9b278ab8a3a6c"
+   "sha256": "4738af66208a9cc67c8ef7a8c54f59992e429c5ad0e0b6f4ff5eb16630884b45"
   },
   "gates/对抗自审_en_v2_OEM.md": {
    "bytes": 6575,
-   "sha256": "a5ee984fde84ff120ba921adbe8f753e5dc2268e99380c7eb70cd45a04957aa3"
+   "sha256": "1a6db58dd5b388aa0ada628aeb807808f949cd250264734986bbd967a0b5e018"
   },
   "gates/投稿前检查记录_OEM.md": {
    "bytes": 9557,
-   "sha256": "65157fa0dbff0a71db023cafaad0629c80d5b1755e349da7c5c72c9f5ac0f7bf"
+   "sha256": "df8bf314b982132fbaafcab6710c88e4099d12598979d8db62c6d4f8e8e73405"
   },
   "gates/本刊自引检索与核验_OEM.md": {
    "bytes": 7979,
@@ -310,15 +310,15 @@
   },
   "gates/移交A车道投稿清单.md": {
    "bytes": 7064,
-   "sha256": "f6e8e0b9bb2ba3a419a2f92ca2d180ed3846acdd8834d05a6b2a80ead7c81eda"
+   "sha256": "dfbeca828c50fa070af6ec3fc62117a715801598e8e467f5fbd81cc668b199e2"
   },
   "gates/门A_逐页目检记录_en_v2_OEM.md": {
    "bytes": 5040,
-   "sha256": "60fabc59a436d66afc6d1212b226cd8e1558cbcda1f7577e14c8370715976a0e"
+   "sha256": "65cbfd146d6cd477f2835071d79e98f93103ed8d0831095e12135c60ef941046"
   },
   "gates/门C_机械检查记录_en_v2_OEM.md": {
    "bytes": 2223,
-   "sha256": "ba40224b0a4b5ffbdd866a69e36e409fae7b14a5e44d876930ec9310ce31749c"
+   "sha256": "0a1bb3d49a5b82d91d43575634591d4a03de4268696a387ec8177ab6248fde4e"
   },
   "LICENSE": {
    "bytes": 1092,
