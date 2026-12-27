@@ -246,4 +246,4 @@ The author used DeepSeek Harness (an AI coding and writing assistant) to support
 
 **Figure 3.** Engineered-stone silicosis, 2017–2025. (A) Engineered-stone and non-engineered counts with the engineered-stone share of all silicosis; (B) dual reporting of the 2025 count (THORR01 20 vs report 19), cumulative count (44 vs 43) and share (40.82% vs 38.78%). Source: THORR01 [5] and HSE 2026 silicosis report [27].
 
-**Supplementary material.** Appendix Tables A1–A8 (Appendix_en_v2_OEM.md) and STROBE checklist (STROBE_checklist_en_v2.md).
+**Supplementary material.** Appendix Tables A1–A8 (Appendix_en_v2_OEM.pdf) and STROBE checklist (STROBE_checklist_en_v2.pdf).

@@ -13,11 +13,11 @@ This repository contains the analysis code, cached public data, derived panels, 
 
 ## Repository layout
 
-- `manuscript/` - Manuscript_en_v2_OEM.md, Appendix_en_v2_OEM.md (Tables A1-A8), STROBE checklist, cover letter.
+- `manuscript/` - source Markdown and submission-ready Word/PDF versions: Manuscript_en_v2_1_OEM.md and OEM_Submission_Manuscript_v2_1.docx/.pdf (v2.1 differs from v2 by one supplement-filename extension fix, .md to .pdf), Appendix_en_v2_OEM.md (+ .docx/.pdf, Tables A1-A8), STROBE_checklist_en_v2.md (+ .docx/.pdf), Cover_Letter_OEM.md (+ .docx/.pdf).
 - `figures/` - 1200 dpi PNG and TIFF figures, figure source CSVs, figure source manifest and verification result.
 - `data/` - seven derived Stage 2 panels, results and verification JSON, Stage 2 documents, number and reference verification results, and `cache/` with the 29 public HSE inputs.
 - `scripts/` - Stage 1 analysis/verification, Stage 2 panel building/analysis/verification, Stage 3 figure/appendix/reconciliation scripts, Gate A proof builder and Gate B prompt/vendor runners. API keys are never stored in the repository; the vendor runner reads them from the local environment/credentials file at runtime.
-- `gates/` - Gate A proof PDFs/DOCX and page-inspection record, Gate B independent review records and raw model responses, Gate C record, writing-gate record, numbers traceability, quality gate report, target journal recommendation, innovation evaluation, self-citation verification, pre-submission checklist and handoff list.
+- `gates/` - Gate A proof PDFs/DOCX and page-inspection records (v2 proof and the v2.1 Word submission version record), Gate B independent review records and raw model responses, Gate C record, writing-gate record, numbers traceability, quality gate report (PASS 100/100, 2026-12-27 16:30), target journal recommendation, innovation evaluation, self-citation verification, pre-submission checklist, handoff list, Word submission and supplementary/cover-letter build metadata.
 
 ## Data source and caveats
 
@@ -25,7 +25,7 @@ The source data are publicly available from HSE at https://www.hse.gov.uk/statis
 
 ## Reproducing the checks
 
-- `python scripts/verify_numbers_en_v2.py` (14 checks, 0 failed; numeric token reconciliation).
+- `python scripts/verify_numbers_en_v2_1.py` (14 checks, 0 failed; numeric token reconciliation on manuscript v2.1).
 - `python scripts/verify_figures_thor_oem.py` (9 checks, 0 failed; 1200 dpi and hashes).
 - `python scripts/verify_thor_stage2.py` (independent zip/XML re-verification; 9,164 assertions, 0 failed in the original directory layout; paths are machine-specific).
 - `python scripts/verify_stage1_thor.py` (Stage 1 independent verification; 1,268 assertions, 0 failed in the original directory layout).
@@ -33,7 +33,7 @@ The source data are publicly available from HSE at https://www.hse.gov.uk/statis
 
 ## Repository contents
 
-Total files: 106 (including 29 cached public HSE inputs). The repository contains no individual-level data.
+Total files: 126 (including 29 cached public HSE inputs). The repository contains no individual-level data.
 
 ## License
 

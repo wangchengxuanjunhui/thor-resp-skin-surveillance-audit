@@ -1,0 +1,615 @@
+{
+ "generated": "2026-12-27 16:26:12",
+ "source_main": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\Manuscript_en_v2_1_OEM.md",
+ "source_main_bytes": 38628,
+ "source_main_sha256": "d1f008e4cd51b04fdc30cd2433394af6c0e6a3cbad68131014ffd6365ad10a67",
+ "source_main_sha256_unchanged": true,
+ "output_docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\OEM_Submission_Manuscript_v2_1.docx",
+ "output_docx_bytes": 54541,
+ "output_docx_sha256": "4c4687b0da78c534b476d6d7c36321472a0e7b5788ae0f82d2bdf9aed5104bab",
+ "output_pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\OEM_Submission_Manuscript_v2_1.pdf",
+ "output_pdf_bytes": 206590,
+ "output_pdf_sha256": "7df6fbc7cb06083e11f7ca9ffcd01dcde51cac7ea7d736336c3709af26c2a750",
+ "pdf_pages": 12,
+ "word_pdf": {
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\OEM_Submission_Manuscript_v2_1.docx",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\OEM_Submission_Manuscript_v2_1.pdf",
+  "pages": 12
+ },
+ "section_order": [
+  "Abstract",
+  "Key messages",
+  "Introduction",
+  "Methods",
+  "Results",
+  "Discussion",
+  "Conclusions",
+  "Acknowledgements",
+  "Conflict of interest",
+  "Study funding",
+  "Data availability statement",
+  "Ethics approval",
+  "Author contributions",
+  "Use of AI",
+  "References",
+  "Figure legends"
+ ],
+ "section_heading_positions": [
+  849,
+  2406,
+  3286,
+  5395,
+  8753,
+  18486,
+  22762,
+  23411,
+  23441,
+  23509,
+  23622,
+  24036,
+  24158,
+  24292,
+  24619,
+  31239
+ ],
+ "section_blocks": {
+  "Abstract": {
+   "h3": 0,
+   "p": 5,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Key messages": {
+   "h3": 0,
+   "p": 3,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Introduction": {
+   "h3": 0,
+   "p": 4,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Methods": {
+   "h3": 4,
+   "p": 7,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Results": {
+   "h3": 7,
+   "p": 17,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 2
+  },
+  "Discussion": {
+   "h3": 4,
+   "p": 7,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Conclusions": {
+   "h3": 0,
+   "p": 1,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Acknowledgements": {
+   "h3": 0,
+   "p": 1,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Conflict of interest": {
+   "h3": 0,
+   "p": 1,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Study funding": {
+   "h3": 0,
+   "p": 1,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Data availability statement": {
+   "h3": 0,
+   "p": 1,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Ethics approval": {
+   "h3": 0,
+   "p": 1,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Author contributions": {
+   "h3": 0,
+   "p": 1,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "Use of AI": {
+   "h3": 0,
+   "p": 1,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  },
+  "References": {
+   "h3": 0,
+   "p": 0,
+   "bullet": 0,
+   "refitem": 33,
+   "table": 0
+  },
+  "Figure legends": {
+   "h3": 0,
+   "p": 4,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 0
+  }
+ },
+ "section_count": 16,
+ "table_shapes": [
+  [
+   15,
+   5
+  ],
+  [
+   12,
+   5
+  ]
+ ],
+ "ref_count": 33,
+ "word_counts_docx": {
+  "abstract": 246,
+  "main_prose": 3141,
+  "key_messages": 150
+ },
+ "pdf_text_checks": [
+  {
+   "key": "measurement audit",
+   "present": true
+  },
+  {
+   "key": "Chengxuan Wang",
+   "present": true
+  },
+  {
+   "key": "16263597@cumt.edu.cn",
+   "present": true
+  },
+  {
+   "key": "0009-0002-9609-2968",
+   "present": true
+  },
+  {
+   "key": "3,141 words",
+   "present": true
+  },
+  {
+   "key": "3,431 words",
+   "present": true
+  },
+  {
+   "key": "Occupational and Environmental Medicine",
+   "present": true
+  },
+  {
+   "key": "ABSTRACT",
+   "present": true
+  },
+  {
+   "key": "KEY MESSAGES",
+   "present": true
+  },
+  {
+   "key": "INTRODUCTION",
+   "present": true
+  },
+  {
+   "key": "METHODS",
+   "present": true
+  },
+  {
+   "key": "RESULTS",
+   "present": true
+  },
+  {
+   "key": "DISCUSSION",
+   "present": true
+  },
+  {
+   "key": "CONCLUSIONS",
+   "present": true
+  },
+  {
+   "key": "ACKNOWLEDGEMENTS",
+   "present": true
+  },
+  {
+   "key": "CONFLICT OF INTEREST",
+   "present": true
+  },
+  {
+   "key": "STUDY FUNDING",
+   "present": true
+  },
+  {
+   "key": "DATA AVAILABILITY STATEMENT",
+   "present": true
+  },
+  {
+   "key": "ETHICS APPROVAL",
+   "present": true
+  },
+  {
+   "key": "AUTHOR CONTRIBUTIONS",
+   "present": true
+  },
+  {
+   "key": "USE OF AI",
+   "present": true
+  },
+  {
+   "key": "REFERENCES",
+   "present": true
+  },
+  {
+   "key": "FIGURE LEGENDS",
+   "present": true
+  },
+  {
+   "key": "Table 1.",
+   "present": true
+  },
+  {
+   "key": "Table 2.",
+   "present": true
+  },
+  {
+   "key": "Figure 1.",
+   "present": true
+  },
+  {
+   "key": "Figure 2.",
+   "present": true
+  },
+  {
+   "key": "Figure 3.",
+   "present": true
+  },
+  {
+   "key": "1,216",
+   "present": true
+  },
+  {
+   "key": "443",
+   "present": true
+  },
+  {
+   "key": "544",
+   "present": true
+  },
+  {
+   "key": "1,019",
+   "present": true
+  },
+  {
+   "key": "361",
+   "present": true
+  },
+  {
+   "key": "273",
+   "present": true
+  },
+  {
+   "key": "−63.57%",
+   "present": true
+  },
+  {
+   "key": "−64.57%",
+   "present": true
+  },
+  {
+   "key": "−55.26%",
+   "present": true
+  },
+  {
+   "key": "−73.21%",
+   "present": true
+  },
+  {
+   "key": "22.80%",
+   "present": true
+  },
+  {
+   "key": "24.38%",
+   "present": true
+  },
+  {
+   "key": "−54.51%",
+   "present": true
+  },
+  {
+   "key": "−74.51%",
+   "present": true
+  },
+  {
+   "key": "43.30%",
+   "present": true
+  },
+  {
+   "key": "40.82%",
+   "present": true
+  },
+  {
+   "key": "38.78%",
+   "present": true
+  },
+  {
+   "key": "44",
+   "present": true
+  },
+  {
+   "key": "43",
+   "present": true
+  },
+  {
+   "key": "590",
+   "present": true
+  },
+  {
+   "key": "612",
+   "present": true
+  },
+  {
+   "key": "−22",
+   "present": true
+  },
+  {
+   "key": "20",
+   "present": true
+  },
+  {
+   "key": "19",
+   "present": true
+  },
+  {
+   "key": "16.67",
+   "present": true
+  },
+  {
+   "key": "5.67",
+   "present": true
+  },
+  {
+   "key": "STROBE",
+   "present": true
+  },
+  {
+   "key": "thor-resp-skin-surveillance-audit",
+   "present": true
+  },
+  {
+   "key": "Supplementary material",
+   "present": true
+  },
+  {
+   "key": "1. Health and Safety Executive",
+   "present": true
+  },
+  {
+   "key": "33. von Elm E",
+   "present": true
+  }
+ ],
+ "pdf_absent_checks": [
+  {
+   "key": "**",
+   "absent": true
+  },
+  {
+   "key": "##",
+   "absent": true
+  },
+  {
+   "key": "MAINWORDCOUNT",
+   "absent": true
+  },
+  {
+   "key": "TODO",
+   "absent": true
+  },
+  {
+   "key": "TBD",
+   "absent": true
+  },
+  {
+   "key": "PLACEHOLDER",
+   "absent": true
+  },
+  {
+   "key": "`",
+   "absent": true
+  },
+  {
+   "key": "â€”",
+   "absent": true
+  }
+ ],
+ "structure_checks": [
+  {
+   "name": "heading_order",
+   "pass": true,
+   "detail": [
+    849,
+    2406,
+    3286,
+    5395,
+    8753,
+    18486,
+    22762,
+    23411,
+    23441,
+    23509,
+    23622,
+    24036,
+    24158,
+    24292,
+    24619,
+    31239
+   ]
+  },
+  {
+   "name": "tables_eq_2",
+   "pass": true,
+   "detail": 2
+  },
+  {
+   "name": "table_shapes",
+   "pass": true,
+   "detail": [
+    [
+     15,
+     5
+    ],
+    [
+     12,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "table_cell_parity",
+   "pass": true,
+   "detail": [
+    {
+     "table": 1,
+     "rows": 15,
+     "cols": 5,
+     "match": true
+    },
+    {
+     "table": 2,
+     "rows": 12,
+     "cols": 5,
+     "match": true
+    }
+   ]
+  },
+  {
+   "name": "refs_1_to_33",
+   "pass": true,
+   "detail": 33
+  },
+  {
+   "name": "abstract_words_le_250",
+   "pass": true,
+   "detail": 246
+  },
+  {
+   "name": "main_prose_words_3000_3500",
+   "pass": true,
+   "detail": 3141
+  },
+  {
+   "name": "main_prose_words_match_frozen",
+   "pass": true,
+   "detail": 3141
+  },
+  {
+   "name": "key_messages_words_match_frozen",
+   "pass": true,
+   "detail": 150
+  },
+  {
+   "name": "no_markdown_residue_in_docx",
+   "pass": true,
+   "detail": null
+  }
+ ],
+ "md_lines_checked": 126,
+ "md_lines_missing": [],
+ "page_map": [
+  {
+   "page": 1,
+   "chars": 975,
+   "head": "Measurement audit of the UK Health and Occupation Reporting (THOR) specialist surveillance tables for work-related respiratory and"
+  },
+  {
+   "page": 2,
+   "chars": 3045,
+   "head": "ABSTRACT Objectives: To audit the UK Health and Occupation Reporting Network (THOR) surveillance products for work-related respira"
+  },
+  {
+   "page": 3,
+   "chars": 3460,
+   "head": "most used in national statistics: SWORD, in which consultant chest physicians report work- related respiratory disease, and EPIDER"
+  },
+  {
+   "page": 4,
+   "chars": 3191,
+   "head": "descriptive approximations for repeated-count sampling only, not official THOR uncertainty intervals, and are unadjusted for repor"
+  },
+  {
+   "page": 5,
+   "chars": 3045,
+   "head": "in 2023, 262 in 2024 and 273 in 2025 (−73.21%; −76.56 to −69.38); between 2020 and 2025 counts decreased by 24.38% (−35.38 to −11."
+  },
+  {
+   "page": 6,
+   "chars": 3194,
+   "head": "Table 2. Reconciliation of the 2026 THOR tables with the official reports and coding notes Item Table value Report or note value D"
+  },
+  {
+   "page": 7,
+   "chars": 3578,
+   "head": "leisure and other services (57) and elementary occupations (52) led; soaps and cleaners (86), personal protective equipment (79) a"
+  },
+  {
+   "page": 8,
+   "chars": 3437,
+   "head": "became −6.46% for SWORD and −15.48% for EPIDERM, so its magnitude depends on category composition (Appendix Table A6). The HSE ast"
+  },
+  {
+   "page": 9,
+   "chars": 3540,
+   "head": "The category composition also depends on measurement rules. Non-malignant pleural disease contributed 43.30% of the SWORD decline,"
+  },
+  {
+   "page": 10,
+   "chars": 2712,
+   "head": "ACKNOWLEDGEMENTS Not applicable. CONFLICT OF INTEREST The author declares that there are no competing interests. STUDY FUNDING Thi"
+  },
+  {
+   "page": 11,
+   "chars": 4827,
+   "head": "7. McNamee R, Carder M, Chen Y, Agius R. Measurement of trends in incidence of work-related skin and respiratory diseases, UK 1996"
+  },
+  {
+   "page": 12,
+   "chars": 2419,
+   "head": "28. Health and Safety Executive. Occupational lung disease statistics in Great Britain, 2026 [Internet]. Bootle: HSE; 19 November "
+  }
+ ],
+ "all_text_checks_pass": true,
+ "all_structure_checks_pass": true
+}

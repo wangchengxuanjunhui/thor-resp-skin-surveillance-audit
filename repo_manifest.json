@@ -172,6 +172,10 @@
    "bytes": 542126,
    "sha256": "3201eb02238cb1e23a625020f4510f556418065d8c743f621169554f2544f2c9"
   },
+  "data/verify_numbers_en_v2_1_result.json": {
+   "bytes": 2445,
+   "sha256": "0d806587590e780b3982bbbeb9d19d5dae7fb8bc1466cfd2d18e62a307261964"
+  },
   "data/verify_numbers_en_v2_result.json": {
    "bytes": 2443,
    "sha256": "e8c1ca529f63a31833cad1f43b097ff7836365aea75caa733e8f520cbc29b6ea"
@@ -276,9 +280,29 @@
    "bytes": 7159,
    "sha256": "aba03301474512056352d66a7a958fea232af26950c1570db795507d1663bf2d"
   },
+  "gates/OEM_Word投稿版制作与门A复核记录_20261227.md": {
+   "bytes": 8191,
+   "sha256": "dc4729a523af6f5e1539cf655df47d7031c5025131036166e6486d6faf66a22d"
+  },
+  "gates/OEM补充材料与CoverLetter投稿版制作及v2.1微调记录_20261227.md": {
+   "bytes": 7665,
+   "sha256": "ccc1810814743ac332171bf998058aac571af81007ac16a54db8b8ca0afe3b5c"
+  },
   "gates/Quality_gate_report.md": {
    "bytes": 297,
-   "sha256": "f80504cede4596af9c8f35982715f758138daf025d7c5f8052ae6433c2863ea1"
+   "sha256": "261a37590d614a32b8284927756f485e1948349d369271da54c220495d48f9ba"
+  },
+  "gates/submission_docx_v2_1_meta.json": {
+   "bytes": 11190,
+   "sha256": "87855a086a85dac7b7019d3ebe34898a3e3bba6f49ccdabff5e406e74ceda0a4"
+  },
+  "gates/supp_and_cover_meta.json": {
+   "bytes": 11140,
+   "sha256": "b8760a1d52cffbcc258d35b51de5334d9dc0729f59387b34e9aa763233d13bec"
+  },
+  "gates/v2_1_meta.json": {
+   "bytes": 1708,
+   "sha256": "3789195675081d1c17d988d9965f0e41f94bf02ef3a21d3b99dc77f8ae8a489f"
   },
   "gates/writing_gate_记录_en_v2.md": {
    "bytes": 1491,
@@ -324,25 +348,57 @@
    "bytes": 1092,
    "sha256": "a8378630425dda75074f008d021223feade7fe5b8772261145753344bc139a23"
   },
+  "manuscript/Appendix_en_v2_OEM.docx": {
+   "bytes": 57527,
+   "sha256": "dc0a83df79c30a84fe2660cbd6482f7a47ec626831914de87d26ed2cd522c575"
+  },
   "manuscript/Appendix_en_v2_OEM.md": {
    "bytes": 25022,
    "sha256": "6f1a3650e4267c429e6c13ca15aad0fc8b9baccc3f2971cb34d882876c7f3c00"
+  },
+  "manuscript/Appendix_en_v2_OEM.pdf": {
+   "bytes": 367460,
+   "sha256": "45412e29b75ef08f5109c330236e277f4377161d83d667ea505e035a81c5bbeb"
+  },
+  "manuscript/Cover_Letter_OEM.docx": {
+   "bytes": 38081,
+   "sha256": "d9434ecb9ca03cb486c3fe290f9d19c1e758eb46cf986187f2df3a9b22eef991"
   },
   "manuscript/Cover_Letter_OEM.md": {
    "bytes": 3702,
    "sha256": "575536659fa24d33100c6d205e37251750ed54ded80f3c24f643c728c12f6ad8"
   },
-  "manuscript/Manuscript_en_v2_OEM.md": {
-   "bytes": 38626,
-   "sha256": "97921f17d11fbb3a39b760facef46ef9ed2bb163a23fcceee306bbe236299db5"
+  "manuscript/Cover_Letter_OEM.pdf": {
+   "bytes": 117097,
+   "sha256": "15fbf4018edd6a64d07a7a90694706bbed164f176cf287aa1c8fe63816054411"
+  },
+  "manuscript/Manuscript_en_v2_1_OEM.md": {
+   "bytes": 38628,
+   "sha256": "d1f008e4cd51b04fdc30cd2433394af6c0e6a3cbad68131014ffd6365ad10a67"
+  },
+  "manuscript/OEM_Submission_Manuscript_v2_1.docx": {
+   "bytes": 54541,
+   "sha256": "4c4687b0da78c534b476d6d7c36321472a0e7b5788ae0f82d2bdf9aed5104bab"
+  },
+  "manuscript/OEM_Submission_Manuscript_v2_1.pdf": {
+   "bytes": 206590,
+   "sha256": "7df6fbc7cb06083e11f7ca9ffcd01dcde51cac7ea7d736336c3709af26c2a750"
+  },
+  "manuscript/STROBE_checklist_en_v2.docx": {
+   "bytes": 43926,
+   "sha256": "8053a12acfbb0bd44a484f57e79f6fe9e79d199c5a301125f998699cc5304e6d"
   },
   "manuscript/STROBE_checklist_en_v2.md": {
    "bytes": 12856,
    "sha256": "d8f7f22268bdc9eb61e5895b5bb88f16a775f36baebd9da5aa4203c05db9516c"
   },
+  "manuscript/STROBE_checklist_en_v2.pdf": {
+   "bytes": 174339,
+   "sha256": "2a6123360e433c64c73452b39f337bbac4959813b9823e1a70a00678d443f8d1"
+  },
   "README.md": {
-   "bytes": 5204,
-   "sha256": "5031acb4a1b730dec025b0d39f177f43f30aca1b1e6486aaa69a41b8a013153e"
+   "bytes": 5614,
+   "sha256": "0c67d80df7667ecf83d56b305079f31ac716fa4836d79ee1a0dd3f55d4068aca"
   },
   "scripts/analyze_thor_stage2.py": {
    "bytes": 93164,
@@ -360,6 +416,10 @@
    "bytes": 6538,
    "sha256": "d3208d14575b33329099eab2600e87a2b49f81a75a621676b4aad1acd909bedd"
   },
+  "scripts/build_oem_supp_and_cover.py": {
+   "bytes": 22911,
+   "sha256": "0b02f5af9fc945d145c2dd13b39d5bf57192c7cddd42b23e6f7f150b803f79a5"
+  },
   "scripts/build_panels_thor_stage2.py": {
    "bytes": 18608,
    "sha256": "63ce7952993cb5f29dac3fce53cf5701774024e45f274fa651e3ad0571ff461b"
@@ -367,6 +427,10 @@
   "scripts/build_ref_check_thor_oem.py": {
    "bytes": 5732,
    "sha256": "0323fb1b280e860d3bdfdfc01014f765d73d57ae8661e1afbf6f0c82abb6351d"
+  },
+  "scripts/build_submission_docx_thor_oem_v2_1.py": {
+   "bytes": 26868,
+   "sha256": "671e39cf8affd9f89bed952a276cd4c5f144631c2b9f0772abb47a22851170bc"
   },
   "scripts/count_manuscript_oem.py": {
    "bytes": 1882,
@@ -384,9 +448,17 @@
    "bytes": 10217,
    "sha256": "f3c7bb9f2e72330424e393dd9497c62581e60396162f80f13d1e5c1ddd31ad26"
   },
+  "scripts/make_v2_1_oem.py": {
+   "bytes": 4629,
+   "sha256": "d47393c2ec1fa43810f08dea0d417bccb813f92adda4c8f571e067284f8577fb"
+  },
   "scripts/render_gate_a_pages_thor_oem.py": {
    "bytes": 658,
    "sha256": "12b709df80155ae9dc68c8fe4473cebb53bf879ebebfccc7469e384d008cb337"
+  },
+  "scripts/render_oem_pkg_pages.py": {
+   "bytes": 2740,
+   "sha256": "716ec4d4dcfe384654c192f3f0b3f1b433ae91607ccd11dd5d5624dc2544127b"
   },
   "scripts/run_gateB_thor_oem_v1.py": {
    "bytes": 1447,
@@ -419,6 +491,10 @@
   "scripts/verify_numbers_en_v2.py": {
    "bytes": 12984,
    "sha256": "673dbac63c36949a93700c17390c3f586a3da64863011773faa0a7c06f706823"
+  },
+  "scripts/verify_numbers_en_v2_1.py": {
+   "bytes": 13276,
+   "sha256": "71b9f7bebe52761957ed6c1928d82ac43a51b7f85b5bf3244b59c0779487b11a"
   },
   "scripts/verify_stage1_thor.py": {
    "bytes": 16186,

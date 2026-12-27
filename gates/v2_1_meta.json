@@ -1,0 +1,38 @@
+{
+ "source": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\Manuscript_en_v2_OEM.md",
+ "source_bytes": 38626,
+ "source_sha256": "97921f17d11fbb3a39b760facef46ef9ed2bb163a23fcceee306bbe236299db5",
+ "output": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\Manuscript_en_v2_1_OEM.md",
+ "output_bytes": 38628,
+ "output_sha256": "d1f008e4cd51b04fdc30cd2433394af6c0e6a3cbad68131014ffd6365ad10a67",
+ "source_lines": 250,
+ "output_lines": 250,
+ "diff": [
+  "--- Manuscript_en_v2_OEM.md",
+  "+++ Manuscript_en_v2_1_OEM.md",
+  "@@ -246,4 +246,4 @@",
+  " ",
+  " **Figure 3.** Engineered-stone silicosis, 2017–2025. (A) Engineered-stone and non-engineered counts with the engineered-stone share of all silicosis; (B) dual reporting of the 2025 count (THORR01 20 vs report 19), cumulative count (44 vs 43) and share (40.82% vs 38.78%). Source: THORR01 [5] and HSE 2026 silicosis report [27].",
+  " ",
+  "-**Supplementary material.** Appendix Tables A1–A8 (Appendix_en_v2_OEM.md) and STROBE checklist (STROBE_checklist_en_v2.md).",
+  "+**Supplementary material.** Appendix Tables A1–A8 (Appendix_en_v2_OEM.pdf) and STROBE checklist (STROBE_checklist_en_v2.pdf)."
+ ],
+ "diff_changed_line_count": 2,
+ "counts_v2": {
+  "abstract": 246,
+  "key_messages": 150,
+  "main_prose": 3141,
+  "figure_legends": 140,
+  "main_plus_key_plus_legends": 3431
+ },
+ "counts_v2_1": {
+  "abstract": 246,
+  "key_messages": 150,
+  "main_prose": 3141,
+  "figure_legends": 140,
+  "main_plus_key_plus_legends": 3431
+ },
+ "word_counts_identical": true,
+ "source_unchanged": true,
+ "only_line_changed": true
+}

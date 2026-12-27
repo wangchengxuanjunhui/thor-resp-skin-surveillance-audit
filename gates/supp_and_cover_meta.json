@@ -1,0 +1,647 @@
+{
+ "generated": "2026-12-27 16:29:18",
+ "source_hashes_unchanged": true,
+ "appendix": {
+  "source": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\Appendix_en_v2_OEM.md",
+  "source_bytes": 25022,
+  "source_sha256": "6f1a3650e4267c429e6c13ca15aad0fc8b9baccc3f2971cb34d882876c7f3c00",
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\Appendix_en_v2_OEM.docx",
+  "docx_bytes": 57527,
+  "docx_sha256": "dc0a83df79c30a84fe2660cbd6482f7a47ec626831914de87d26ed2cd522c575",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\Appendix_en_v2_OEM.pdf",
+  "pdf_bytes": 367460,
+  "pdf_sha256": "45412e29b75ef08f5109c330236e277f4377161d83d667ea505e035a81c5bbeb",
+  "pdf_pages": 7,
+  "md_lines": 29,
+  "md_lines_missing": [],
+  "tables": 14,
+  "table_parity": true,
+  "table_detail": [
+   {
+    "table": 1,
+    "rows": 30,
+    "cols": 3,
+    "match": true
+   },
+   {
+    "table": 2,
+    "rows": 11,
+    "cols": 8,
+    "match": true
+   },
+   {
+    "table": 3,
+    "rows": 9,
+    "cols": 8,
+    "match": true
+   },
+   {
+    "table": 4,
+    "rows": 29,
+    "cols": 9,
+    "match": true
+   },
+   {
+    "table": 5,
+    "rows": 7,
+    "cols": 4,
+    "match": true
+   },
+   {
+    "table": 6,
+    "rows": 9,
+    "cols": 5,
+    "match": true
+   },
+   {
+    "table": 7,
+    "rows": 10,
+    "cols": 7,
+    "match": true
+   },
+   {
+    "table": 8,
+    "rows": 19,
+    "cols": 7,
+    "match": true
+   },
+   {
+    "table": 9,
+    "rows": 7,
+    "cols": 7,
+    "match": true
+   },
+   {
+    "table": 10,
+    "rows": 3,
+    "cols": 7,
+    "match": true
+   },
+   {
+    "table": 11,
+    "rows": 13,
+    "cols": 4,
+    "match": true
+   },
+   {
+    "table": 12,
+    "rows": 6,
+    "cols": 3,
+    "match": true
+   },
+   {
+    "table": 13,
+    "rows": 41,
+    "cols": 8,
+    "match": true
+   },
+   {
+    "table": 14,
+    "rows": 9,
+    "cols": 3,
+    "match": true
+   }
+  ],
+  "keys": [
+   {
+    "key": "Table A1",
+    "present": true
+   },
+   {
+    "key": "Table A2",
+    "present": true
+   },
+   {
+    "key": "Table A3",
+    "present": true
+   },
+   {
+    "key": "Table A4",
+    "present": true
+   },
+   {
+    "key": "Table A5",
+    "present": true
+   },
+   {
+    "key": "Table A6",
+    "present": true
+   },
+   {
+    "key": "Table A7",
+    "present": true
+   },
+   {
+    "key": "Table A8",
+    "present": true
+   },
+   {
+    "key": "A4.1",
+    "present": true
+   },
+   {
+    "key": "A4.2",
+    "present": true
+   },
+   {
+    "key": "A4.3",
+    "present": true
+   },
+   {
+    "key": "A4.4",
+    "present": true
+   },
+   {
+    "key": "External anchors",
+    "present": true
+   },
+   {
+    "key": "results_stage2.json",
+    "present": true
+   },
+   {
+    "key": "1,216",
+    "present": true
+   },
+   {
+    "key": "443",
+    "present": true
+   },
+   {
+    "key": "544",
+    "present": true
+   },
+   {
+    "key": "1,019",
+    "present": true
+   },
+   {
+    "key": "361",
+    "present": true
+   },
+   {
+    "key": "273",
+    "present": true
+   },
+   {
+    "key": "40.82",
+    "present": true
+   },
+   {
+    "key": "38.78",
+    "present": true
+   },
+   {
+    "key": "590",
+    "present": true
+   },
+   {
+    "key": "612",
+    "present": true
+   },
+   {
+    "key": "16.67",
+    "present": true
+   },
+   {
+    "key": "5.67",
+    "present": true
+   },
+   {
+    "key": "THORS06",
+    "present": true
+   },
+   {
+    "key": "Non-malignant pleural disease",
+    "present": true
+   },
+   {
+    "key": "Contact dermatitis",
+    "present": true
+   },
+   {
+    "key": "Chengxuan Wang",
+    "present": true
+   },
+   {
+    "key": "16263597@cumt.edu.cn",
+    "present": true
+   },
+   {
+    "key": "0009-0002-9609-2968",
+    "present": true
+   }
+  ],
+  "absent_pdf": [
+   {
+    "key": "**",
+    "absent": true
+   },
+   {
+    "key": "## ",
+    "absent": true
+   },
+   {
+    "key": "TODO",
+    "absent": true
+   },
+   {
+    "key": "TBD",
+    "absent": true
+   },
+   {
+    "key": "PLACEHOLDER",
+    "absent": true
+   },
+   {
+    "key": "`",
+    "absent": true
+   },
+   {
+    "key": "â€”",
+    "absent": true
+   },
+   {
+    "key": "�",
+    "absent": true
+   }
+  ],
+  "absent_docx": [
+   {
+    "key": "**",
+    "absent": true
+   },
+   {
+    "key": "## ",
+    "absent": true
+   },
+   {
+    "key": "TODO",
+    "absent": true
+   },
+   {
+    "key": "TBD",
+    "absent": true
+   },
+   {
+    "key": "PLACEHOLDER",
+    "absent": true
+   },
+   {
+    "key": "`",
+    "absent": true
+   },
+   {
+    "key": "â€”",
+    "absent": true
+   },
+   {
+    "key": "�",
+    "absent": true
+   }
+  ],
+  "ok": true,
+  "pages_from_word": 7,
+  "blocks": {
+   "title": 1,
+   "h2": 8,
+   "h3": 4,
+   "p": 16,
+   "table": 14
+  }
+ },
+ "strobe": {
+  "source": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\STROBE_checklist_en_v2.md",
+  "source_bytes": 12856,
+  "source_sha256": "d8f7f22268bdc9eb61e5895b5bb88f16a775f36baebd9da5aa4203c05db9516c",
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\STROBE_checklist_en_v2.docx",
+  "docx_bytes": 43926,
+  "docx_sha256": "8053a12acfbb0bd44a484f57e79f6fe9e79d199c5a301125f998699cc5304e6d",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\STROBE_checklist_en_v2.pdf",
+  "pdf_bytes": 174339,
+  "pdf_sha256": "2a6123360e433c64c73452b39f337bbac4959813b9823e1a70a00678d443f8d1",
+  "pdf_pages": 3,
+  "md_lines": 6,
+  "md_lines_missing": [],
+  "tables": 2,
+  "table_parity": true,
+  "table_detail": [
+   {
+    "table": 1,
+    "rows": 35,
+    "cols": 5,
+    "match": true
+   },
+   {
+    "table": 2,
+    "rows": 5,
+    "cols": 3,
+    "match": true
+   }
+  ],
+  "keys": [
+   {
+    "key": "STROBE checklist",
+    "present": true
+   },
+   {
+    "key": "Manuscript_en_v2_OEM.md",
+    "present": true
+   },
+   {
+    "key": "1a",
+    "present": true
+   },
+   {
+    "key": "6b",
+    "present": true
+   },
+   {
+    "key": "12e",
+    "present": true
+   },
+   {
+    "key": "14c",
+    "present": true
+   },
+   {
+    "key": "16c",
+    "present": true
+   },
+   {
+    "key": "22",
+    "present": true
+   },
+   {
+    "key": "Reported",
+    "present": true
+   },
+   {
+    "key": "Partial",
+    "present": true
+   },
+   {
+    "key": "Pending",
+    "present": true
+   },
+   {
+    "key": "N/A",
+    "present": true
+   },
+   {
+    "key": "31/31 = 100%",
+    "present": true
+   },
+   {
+    "key": "31/34 = 91.2%",
+    "present": true
+   },
+   {
+    "key": "von Elm",
+    "present": true
+   },
+   {
+    "key": "Summary",
+    "present": true
+   }
+  ],
+  "absent_pdf": [
+   {
+    "key": "**",
+    "absent": true
+   },
+   {
+    "key": "## ",
+    "absent": true
+   },
+   {
+    "key": "TODO",
+    "absent": true
+   },
+   {
+    "key": "TBD",
+    "absent": true
+   },
+   {
+    "key": "PLACEHOLDER",
+    "absent": true
+   },
+   {
+    "key": "`",
+    "absent": true
+   },
+   {
+    "key": "â€”",
+    "absent": true
+   },
+   {
+    "key": "�",
+    "absent": true
+   },
+   {
+    "key": "NaN",
+    "absent": true
+   }
+  ],
+  "absent_docx": [
+   {
+    "key": "**",
+    "absent": true
+   },
+   {
+    "key": "## ",
+    "absent": true
+   },
+   {
+    "key": "TODO",
+    "absent": true
+   },
+   {
+    "key": "TBD",
+    "absent": true
+   },
+   {
+    "key": "PLACEHOLDER",
+    "absent": true
+   },
+   {
+    "key": "`",
+    "absent": true
+   },
+   {
+    "key": "â€”",
+    "absent": true
+   },
+   {
+    "key": "�",
+    "absent": true
+   },
+   {
+    "key": "NaN",
+    "absent": true
+   }
+  ],
+  "ok": true,
+  "pages_from_word": 3,
+  "blocks": {
+   "title": 1,
+   "h2": 1,
+   "quote": 3,
+   "p": 1,
+   "table": 2
+  }
+ },
+ "cover_letter": {
+  "source": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\Cover_Letter_OEM.md",
+  "source_bytes": 3702,
+  "source_sha256": "575536659fa24d33100c6d205e37251750ed54ded80f3c24f643c728c12f6ad8",
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\Cover_Letter_OEM.docx",
+  "docx_bytes": 38081,
+  "docx_sha256": "d9434ecb9ca03cb486c3fe290f9d19c1e758eb46cf986187f2df3a9b22eef991",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-THOR职业病监测审计\\Cover_Letter_OEM.pdf",
+  "pdf_bytes": 117097,
+  "pdf_sha256": "15fbf4018edd6a64d07a7a90694706bbed164f176cf287aa1c8fe63816054411",
+  "pdf_pages": 1,
+  "md_lines": 18,
+  "md_lines_missing": [],
+  "tables": 0,
+  "table_parity": true,
+  "table_detail": [],
+  "keys": [
+   {
+    "key": "Cover Letter",
+    "present": true
+   },
+   {
+    "key": "The Editors",
+    "present": true
+   },
+   {
+    "key": "Occupational and Environmental Medicine",
+    "present": true
+   },
+   {
+    "key": "27 December 2026",
+    "present": true
+   },
+   {
+    "key": "Measurement audit of the UK Health and Occupation Reporting (THOR) specialist surveillance tables",
+    "present": true
+   },
+   {
+    "key": "Article type",
+    "present": true
+   },
+   {
+    "key": "Original research",
+    "present": true
+   },
+   {
+    "key": "Dear Editors",
+    "present": true
+   },
+   {
+    "key": "Why the paper fits",
+    "present": true
+   },
+   {
+    "key": "What the paper adds",
+    "present": true
+   },
+   {
+    "key": "Declarations",
+    "present": true
+   },
+   {
+    "key": "STROBE checklist",
+    "present": true
+   },
+   {
+    "key": "Chengxuan Wang",
+    "present": true
+   },
+   {
+    "key": "16263597@cumt.edu.cn",
+    "present": true
+   },
+   {
+    "key": "0009-0002-9609-2968",
+    "present": true
+   }
+  ],
+  "absent_pdf": [
+   {
+    "key": "**",
+    "absent": true
+   },
+   {
+    "key": "## ",
+    "absent": true
+   },
+   {
+    "key": "TODO",
+    "absent": true
+   },
+   {
+    "key": "TBD",
+    "absent": true
+   },
+   {
+    "key": "PLACEHOLDER",
+    "absent": true
+   },
+   {
+    "key": "`",
+    "absent": true
+   },
+   {
+    "key": "â€”",
+    "absent": true
+   },
+   {
+    "key": "�",
+    "absent": true
+   }
+  ],
+  "absent_docx": [
+   {
+    "key": "**",
+    "absent": true
+   },
+   {
+    "key": "## ",
+    "absent": true
+   },
+   {
+    "key": "TODO",
+    "absent": true
+   },
+   {
+    "key": "TBD",
+    "absent": true
+   },
+   {
+    "key": "PLACEHOLDER",
+    "absent": true
+   },
+   {
+    "key": "`",
+    "absent": true
+   },
+   {
+    "key": "â€”",
+    "absent": true
+   },
+   {
+    "key": "�",
+    "absent": true
+   }
+  ],
+  "ok": true,
+  "pages_from_word": 1,
+  "blocks": {
+   "paragraphs": 18
+  }
+ },
+ "all_ok": true
+}
