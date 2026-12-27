@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-27",
+  "manuscript": "Manuscript_en_v2_OEM.md",
+  "appendix": "Appendix_en_v2_OEM.md",
+  "checks_total": 14,
+  "checks_failed": 0,
+  "summary": {
+    "abstract_words": 246,
+    "main_prose_words": 3141,
+    "key_messages_words": 150,
+    "tables": 2,
+    "figures": 3,
+    "references": 33,
+    "self_citations": 12,
+    "strobe_reported": 31,
+    "strobe_na": 3,
+    "n_unmatched_numeric_tokens": 0
+  },
+  "checks": [
+    {
+      "name": "abstract_words_le_250",
+      "pass": true,
+      "detail": 246
+    },
+    {
+      "name": "main_prose_words_3000_3500",
+      "pass": true,
+      "detail": 3141
+    },
+    {
+      "name": "word_count_front_matter_matches",
+      "pass": true,
+      "detail": 3141
+    },
+    {
+      "name": "tables_eq_2",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "figures_eq_3",
+      "pass": true,
+      "detail": 3
+    },
+    {
+      "name": "display_items_le_5",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "name": "references_le_40",
+      "pass": true,
+      "detail": 33
+    },
+    {
+      "name": "references_consecutive_1_to_N",
+      "pass": true,
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "name": "self_citations_ge_3",
+      "pass": true,
+      "detail": 12
+    },
+    {
+      "name": "self_citations_all_12",
+      "pass": true,
+      "detail": 12
+    },
+    {
+      "name": "no_placeholder",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "strobe_applicable_100pct",
+      "pass": true,
+      "detail": {
+        "reported": 31,
+        "partial": 0,
+        "pending": 0,
+        "na": 3,
+        "rows": 34
+      }
+    },
+    {
+      "name": "all_numeric_tokens_matched",
+      "pass": true,
+      "detail": {
+        "n_unmatched": 0,
+        "unmatched": []
+      }
+    },
+    {
+      "name": "key_tokens_present",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "unmatched_tokens": []
+}

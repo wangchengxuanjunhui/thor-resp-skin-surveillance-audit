@@ -1,0 +1,303 @@
+{
+  "generated_at": "2026-12-27T14:42:50",
+  "journal": "Occupational and Environmental Medicine",
+  "issn": "1351-0711 (eISSN 1470-7926)",
+  "publisher": "BMJ Publishing Group",
+  "requirement": ">=3 target-journal articles, recent 5 years preferred, DOI verified, substantive in-text citation (2026-12-27 user rule)",
+  "search_executed": {
+    "api": "Crossref Journals API https://api.crossref.org/journals/1351-0711/works",
+    "date": "2026-12-27",
+    "queries": [
+      "THOR SWORD EPIDERM surveillance occupational disease",
+      "SWORD occupational respiratory disease reporting scheme UK",
+      "EPIDERM occupational skin disease reporting scheme UK",
+      "occupational asthma surveillance reporting UK trends",
+      "occupational contact dermatitis surveillance reporting UK",
+      "silicosis artificial stone occupational",
+      "occupational disease surveillance completeness underreporting",
+      "work-related ill health incidence trends surveillance",
+      "THOR",
+      "SWORD",
+      "EPIDERM",
+      "Carder work-related ill health surveillance",
+      "Fishwick occupational respiratory",
+      "Agius occupational disease surveillance",
+      "work-related skin disease reporting scheme UK",
+      "occupational asthma incidence UK trends"
+    ],
+    "returned_unique_first_pass": 114,
+    "returned_unique_targeted_pass": 80,
+    "raw_files": [
+      "_cache/crossref_oem_selfcitation_raw.json",
+      "_cache/crossref_oem_selfcitation_items.json",
+      "_cache/oem_selfcite_meta.json"
+    ],
+    "limitations": "Crossref only; OpenAlex/Semantic Scholar/Google Scholar not queried in this check. OEM website returned Cloudflare 403 on 2026-12-27, author guidelines and scope quote taken from 2026-12-27 stage-1 snapshot and BMJ Author Hub generic pages."
+  },
+  "verified_by": "reference_verify (11 VERIFIED, 1 CHECK corrected to full title, 0 not found); retraction_check per DOI (12/12 clear; clear means no Crossref-registered notice, not proof of validity)",
+  "count_selected": 12,
+  "count_recent_5yr": 11,
+  "references": [
+    {
+      "key": "selfcite_1",
+      "authors": [
+        "Gittins Matthew",
+        "Carder Melanie",
+        "Seed Martin J",
+        "Iskandar Ireny",
+        "Daniels Sarah Ann Michelle",
+        "van Tongeren Martie"
+      ],
+      "title": "Improving trends estimates for specific work-related ill-health conditions when excess zeros are present in a voluntary health reporting scheme",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2023,
+      "volume": "80",
+      "issue": "5",
+      "page": "280-286",
+      "doi": "10.1136/oemed-2022-108627",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Methods and Discussion: THOR voluntary reporting, excess zeros and weighted negative binomial trend estimation; justification for treating raw counts and model trends as different objects"
+    },
+    {
+      "key": "selfcite_2",
+      "authors": [
+        "Fishwick David",
+        "Carder Melanie",
+        "Iskandar Ireny",
+        "Fishwick Beth Charlotte",
+        "van Tongeren Martie"
+      ],
+      "title": "Occupational inhalational accidents: analysis of cases from the UK SWORD reporting scheme from 1999 to 2018",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2022,
+      "volume": "79",
+      "issue": "9",
+      "page": "628-630",
+      "doi": "10.1136/oemed-2021-107947",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Introduction and Discussion: SWORD disease-specific analyses of occupational inhalational accidents 1999-2018 and reporting-adjusted incidence"
+    },
+    {
+      "key": "selfcite_3",
+      "authors": [
+        "Fishwick David",
+        "Carder Melanie",
+        "Iskandar Ireny",
+        "Fishwick Beth Charlotte",
+        "van Tongeren Martie"
+      ],
+      "title": "Irritant asthma and work: cases from the UK SWORD reporting scheme from 1999 to 2018",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2023,
+      "volume": "80",
+      "issue": "10",
+      "page": "553-557",
+      "doi": "10.1136/oemed-2023-108884",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Introduction and Discussion: SWORD irritant asthma 1999-2018, prior disease-specific use of SWORD counts"
+    },
+    {
+      "key": "selfcite_4",
+      "authors": [
+        "Iskandar Ireny Y K",
+        "Gawkrodger David J",
+        "Byrne Laura",
+        "Gittins Matthew",
+        "Carder Melanie",
+        "Fishwick David",
+        "van Tongeren Martie"
+      ],
+      "title": "Trends in work-related respiratory diseases attributed to nickel, chromium and cobalt in the UK: descriptive findings from The Health and Occupation Research (THOR) network 1996–2019",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2024,
+      "volume": "81",
+      "issue": "4",
+      "page": "220-224",
+      "doi": "10.1136/oemed-2023-109066",
+      "reference_verify": "VERIFIED (title full version corrected from short form)",
+      "retraction_check": "clear",
+      "citation_role": "Introduction: THOR/SWORD trend studies and reporting-adjusted rates using ONS employment data"
+    },
+    {
+      "key": "selfcite_5",
+      "authors": [
+        "Tomic Dunya",
+        "Hoy Ryan F",
+        "Sin Jesselyn",
+        "Jimenez Martin Javier",
+        "Gwini Stella May",
+        "Barnes Hayley",
+        "Nikpour Mandana",
+        "Morrisroe Kathleen",
+        "Lim Yuan Z",
+        "Walker-Bone Karen"
+      ],
+      "title": "Autoimmune diseases, autoantibody status and silicosis in a cohort of 1238 workers from the artificial stone benchtop industry",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2024,
+      "volume": "81",
+      "issue": "8",
+      "page": "388-394",
+      "doi": "10.1136/oemed-2024-109526",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Discussion: artificial stone benchtop silicosis and international clinical-epidemiological context"
+    },
+    {
+      "key": "selfcite_6",
+      "authors": [
+        "Hoy Ryan F",
+        "Dimitriadis Christina",
+        "Abramson Michael",
+        "Glass Deborah C",
+        "Gwini StellaMay",
+        "Hore-Lacy Fiona",
+        "Jimenez-Martin Javier",
+        "Walker-Bone Karen",
+        "Sim Malcolm R"
+      ],
+      "title": "Prevalence and risk factors for silicosis among a large cohort of stone benchtop industry workers",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2023,
+      "volume": "80",
+      "issue": "8",
+      "page": "439-446",
+      "doi": "10.1136/oemed-2023-108892",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Introduction and Discussion: stone benchtop worker silicosis prevalence, engineered stone hazard context"
+    },
+    {
+      "key": "selfcite_7",
+      "authors": [
+        "Kromhout Hans",
+        "van Tongeren Martie",
+        "Cherrie John W"
+      ],
+      "title": "Should engineered stone products be banned?",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2024,
+      "volume": "81",
+      "issue": "7",
+      "page": "329-330",
+      "doi": "10.1136/oemed-2024-109708",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Discussion: policy debate on banning engineered stone products"
+    },
+    {
+      "key": "selfcite_8",
+      "authors": [
+        "Hoy Ryan F",
+        "Glass Deborah C",
+        "Van Tongeren Martie",
+        "Slater Michael",
+        "Kromhout Hans",
+        "Sim Malcolm R"
+      ],
+      "title": "Engineered stone silicosis: prohibition needed after the failure of control",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2026,
+      "volume": null,
+      "issue": null,
+      "page": "oemed-2026-111388",
+      "doi": "10.1136/oemed-2026-111388",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Discussion: engineered stone silicosis control failure and prohibition argument"
+    },
+    {
+      "key": "selfcite_9",
+      "authors": [
+        "Wiggans Ruth Eleanor",
+        "Sumner Jade",
+        "Robinson Edward W",
+        "Young Charlotte",
+        "Simpson Andrew",
+        "Yates Timothy",
+        "Fishwick David",
+        "Barber Christopher M"
+      ],
+      "title": "Atopy, asthma symptoms and eosinophilic airway inflammation in British woodworkers",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2025,
+      "volume": "82",
+      "issue": "11",
+      "page": "527-533",
+      "doi": "10.1136/oemed-2025-110183",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Discussion: British woodworkers asthma symptoms, contextual respiratory surveillance"
+    },
+    {
+      "key": "selfcite_10",
+      "authors": [
+        "Gittins Matthew",
+        "Iheozor-Ejiofor Zipporah",
+        "Carder Mel",
+        "Fishwick David",
+        "Wiggans Ruth",
+        "McHale George",
+        "Byrne Laura",
+        "Tongeren Martie van"
+      ],
+      "title": "8290541 Early investigation of post COVID trends in work-related ill-health from the UK’s reporting schemes",
+      "journal": "Tuesday Posters",
+      "year": 2025,
+      "volume": null,
+      "issue": null,
+      "page": "A109.1-A109",
+      "doi": "10.1136/oemed-2025-epicohabstracts.267",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Discussion: conference abstract reporting post-COVID THOR trends, cited explicitly as conference abstract only"
+    },
+    {
+      "key": "selfcite_11",
+      "authors": [
+        "Fishwick David",
+        "De Matteis Sara",
+        "van Tongeren Martie",
+        "Thompson Emma",
+        "Heederik Dick J J",
+        "Weldam Saskia",
+        "Szmytke Ewelina",
+        "Denning Jessica",
+        "Curran Andrew David",
+        "Powell Pippa"
+      ],
+      "title": "Using social media to highlight inhaled occupational exposures as a cause of lung disease",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2026,
+      "volume": "83",
+      "issue": "4",
+      "page": "217-222",
+      "doi": "10.1136/oemed-2025-110401",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Discussion: occupational inhaled exposure communication, optional background"
+    },
+    {
+      "key": "selfcite_12",
+      "authors": [
+        "McNamee R",
+        "Carder M",
+        "Chen Y",
+        "Agius R"
+      ],
+      "title": "Measurement of trends in incidence of work-related skin and respiratory diseases, UK 1996–2005",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2008,
+      "volume": "65",
+      "issue": "12",
+      "page": "808-814",
+      "doi": "10.1136/oem.2007.036731",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Introduction and Discussion: historical OEM methodological anchor on THOR trend estimation and reporting behaviour"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+ 
+Silicosis statistics in Great 
+Britain, 2026 
+Data up to March 2026 
+Annual statistics 
+Published 19th November 2026 
+ 
+Silicosis statistics in Great Britain, 2026 
+2 
+ 
+ 
+Silicosis statistics in Great Britain, 2026 
+3 
+ 
+Table of Contents 
+Introduction 4 
+Silicosis 5 
+Engineered stone Silicosis 6 
+Manchester University THOR Silicosis dashboard 7 
+Further information about silicosis with IIDB, THOR and other sources 8 
+References 11 
+Accredited Official Statistics 11 
+ 
+ 
+Silicosis statistics in Great Britain, 2026 
+4 
+ 
+Introduction 
+Silicosis is a serious irreversible interstitial lung disease caused by inhalation of 
+respirable crystalline silica. Chronic silicosis can occur in older workers as a result of 
+long-term exposures in a variety of industry settings including construction, mining 
+and quarrying. However, acute or accelerated silicosis – in which severe symptoms 
+can develop more rapidly – can also occur as result of poorly controlled exposures 
+in a range of settings. In recent years accelerated silicosis cases have emerged 
+rapidly as a result of exposures when working with engineered stone products 
+including worktops.  
+This report describes available statistics for silicosis including recent cases 
+attributed to working with engineered stone. Other forms of pneumoconiosis - 
+asbestosis and coal workers’ pneumoconiosis - are covered in separate reports 
+available at https://www.hse.gov.uk/statistics/assets/docs/asbestos-related-
+disease.pdf and https://www.hse.gov.uk/statistics/assets/docs/other-respiratory-
+diseases.pdf. 
+The following available sources are based on the identification of individual cases of 
+silicosis. There may be some degree of overlap between cases identified by these 
+sources and are likely to substantially underestimate the annual incidence. 
+• Cases assessed for Industrial Injuries Disablement Benefit (IIDB) (main 
+source table IIDB01 https://www.hse.gov.uk/statistics/assets/docs/iidb01.xlsx 
+with an industry breakdown in table IIDB06 
+https://www.hse.gov.uk/statistics/assets/docs/iidb06.xlsx) 
+• Cases identified by chest physicians participating in the SWORD scheme 
+within The Health and Occupation Reporting (THOR) network (main source 
+table THORR01 https://www.hse.gov.uk/statistics/assets/docs/thorr01.xlsx) 
+• Deaths recorded with pneumoconiosis as the underlying cause (Table DC01 
+https://www.hse.gov.uk/statistics/assets/docs/dc01.xlsx). 
+Reporting of new cases within the THOR network and assessments for IIDB were 
+disrupted by the coronavirus pandemic. THOR figures for 2020-2022 and IIDB 
+figures for 2020 and 2021 are likely to have been particularly affected. Death 
+statistics may also have been affected by disruption to certification processes and 
+increased mortality in older age groups, however, this is uncertain. 
+Silicosis statistics in Great Britain, 2026 
+5 
+ 
+Silicosis 
+Annual new cases of silicosis in Great Britain identified through the THOR and IIDB 
+data sources, and annual deaths where silicosis was recorded as the underlying 
+cause are shown in Figure 1 for the time period 2010 to 2025.  
+Figure 1: Silicosis in Great Britain, 2010 to 2025 
+ 
+• Figure 1 shows that there were 60 new cases assessed for IIDB in 2025 
+compared with 40 in 20241.  
+• Annual new cases reduced over the 10 years prior to the coronavirus 
+pandemic (2010-2019). There was an average of 27 new cases per year 
+during the period 2015-2019 compared with 50 during the period 2010-2014. 
+(See table IIDB06 https://www.hse.gov.uk/statistics/assets/docs/iidb06.xlsx .) 
+• There were 49 estimated new cases of silicosis in total reported by chest 
+physicians in the THOR scheme in 2025 compared with 42 in 2024. Annual 
+estimated new cases have tended to fluctuate year-on-year and averaged 
+around 30 per year over the decade prior to the coronavirus pandemic.  
+ 
+1 Causal agents other than coal or asbestos are not recorded in the IIDB scheme, but details of the 
+industrial setting in which cases occurred suggest that the vast majority of other cases are in fact 
+silicosis. 
+
+Silicosis statistics in Great Britain, 2026 
+6 
+ 
+• There has been an average of 12 deaths per year from silicosis over the last 
+10 years. There were 11 deaths from silicosis in 2025 and 12 in 2024.  
+• All of these data sources may include recent cases attributed to working with 
+engineered stone, but only the THOR scheme allows these to be specifically 
+identified at present.  
+ 
+• In 2025, there were 19 cases of silicosis attributable to artificial stone 
+reported within THOR compared with 17 in 2024 and 5 in 2023. 
+Given the different patterns suggested from these data sources and their limitations, 
+it is difficult to draw any firm conclusions about an overall trend in silicosis incidence 
+during the period. 
+Both the IIDB and THOR data sources are likely to substantially underestimate the 
+incidence of silicosis. Estimates of annual lung cancer cases due to past exposures 
+to silica (nearly 800 deaths per year) [1] imply that the extent of underestimation of 
+silicosis by IIDB and THOR is substantial. This is because many such lung cancers 
+would be expected to develop from among highly exposed workers who were also 
+developing silicosis, and so the number of silicosis cases would be expected to be 
+of a similar order of magnitude. 
+Estimates of the risk of silicosis following long-term exposure [2], together with 
+information about the likely extent of past exposures in Britain, also suggest that 
+silicosis incidence could be much higher than recorded in the available IIDB and 
+THOR statistics. 
+Engineered stone Silicosis 
+Annual new cases of silicosis identified by chest physicians in the THOR scheme 
+are shown in Figure 2 categorised by whether these were attributed to working with 
+engineered stone or silica exposure in other contexts.  
+The 43 cases attributed to working with engineered stone by the end of 2025 are 
+shown by the black line in Figure 2. There were 19 such cases in 2025 compared 
+with 17 in 2024 and 5 in 2023. Two cases reported in earlier years have also 
+recently been determined to have been likely caused by work with engineered 
+stone. 
+Silicosis statistics in Great Britain, 2026 
+7 
+ 
+Figure 2: Silicosis cases identified with the THOR scheme attributed to 
+engineered stone use or other silica exposure, 2001 to 2025 
+ 
+All of the cases attributed to engineered stone were among males and their average 
+age (40 years) was lower than other silicosis cases. Stonemason was the 
+occupation identified for most cases and these fell within the manufacturing industry 
+(SIC2007 code 23700). Five cases specifically mentioned kitchens or fitting 
+worktops. 
+A case series report describing details of 8 UK cases identified from 2023 onwards 
+is also available [3]. 
+The cases shown in Figure 2 are actual cases reported within THOR meaning there 
+is no adjustment for the fact that some reporters only report for one month each 
+year. All of the cases attributed to engineered stone were identified by a small 
+number of ‘core’ reporters who report all year round. 
+Manchester University THOR Silicosis dashboard 
+The University of Manchester maintains a dashboard of silicosis cases within the 
+THOR scheme. This is available at:  
+https://sites.manchester.ac.uk/thor/silicosis-dashboard/ . 
+This contains cases occurring beyond the end of 2025 with confirmed cases 
+updated every three months.  
+
+Silicosis statistics in Great Britain, 2026 
+8 
+ 
+Further information about silicosis with IIDB, THOR and 
+other sources  
+Figures 3, 4 and 5 show IIDB silicosis cases broken down by region, and selected 
+occupations and industries.  
+Figure 3: Annual new cases of silicosis assessed for IIDB by region in Great 
+Britain, males, 2011 to 2025 
+ 
+Figure 4: Annual new cases of silicosis assessed for IIDB by occupation in 
+Great Britain, males, 2010 to 2025 
+ 
+
+Silicosis statistics in Great Britain, 2026 
+9 
+ 
+Figure 5: Annual new cases of silicosis assessed for IIDB by industry section 
+in Great Britain, males, 2011 to 2025 
+ 
+ 
+A majority of IIDB silicosis cases occur in men aged over 65 (see table IIDB07 
+https://www.hse.gov.uk/statistics/assets/docs/iidb07.xlsx.) 
+There were 50 IIDB cases in the building industry in the last five years compared to 
+10 in the previous five years. This industry accounts for nearly all cases aged 50 or 
+under: in the last five years, 25 cases were aged 50 or under, two-thirds of which 
+occurred in the latest two years. 
+Previous analyses of data from the THOR scheme indicate that around 5% of 
+silicosis cases are female. THORR02 
+(https://www.hse.gov.uk/statistics/assets/docs/thorr02.xlsx) indicates that for all 
+types of pneumoconiosis (including asbestosis) 85% of female cases and 81% of 
+male cases are aged 65 or over. 
+ 
+
+Silicosis statistics in Great Britain, 2026 
+10 
+ 
+The following industries and occupations were most commonly associated with 
+silicosis cases reported within the THOR scheme based on data for the 10-year 
+period 2006-2015 (not tabulated): 
+• Stonemasons and bricklayers (26% of actual reported cases) 
+• Other construction-related occupations (25% of actual reported cases) 
+• Mining and quarrying (20% of actual reported cases) 
+• Foundry-related occupations (13% of actual reported cases) 
+ 
+ 
+The role of silica exposure in work-related respiratory disease is also supported by 
+information about how individuals currently with “breathing or lung problems” 
+thought that work had caused or made their illness worse, according to the Labour 
+Force Survey (LFS). 
+The most recent estimate of the annual prevalence of work-related respiratory 
+disease (based on data from the LFS in 2023/24, 2024/25 and 2025/26) suggests 
+that around 127,000 people who had ever worked currently have breathing or lung 
+problems caused or made worse by work (95% Confidence Interval:109,000 - 
+146,000). 
+Based on questions about what respondents thought was the cause of their work-
+related illness in the 2009/10, 2010/11, and 2011/12 surveys, “Dusts from stone, 
+cement, brick or concrete” contributed in 19% of estimated cases of breathing and 
+lung problems. 
+ 
+ 
+Silicosis statistics in Great Britain, 2026 
+11 
+ 
+References 
+[1] Rushton L, et al. (2012) Occupation and cancer in Britain. British Journal of 
+Cancer 107;(Supplement 1):S1-S108 
+[2] Health and Safety Commission. (2005) Control of Substances Hazardous to 
+Health Regulations 2002 (as amended 2005). Proposal for a Workplace Exposure 
+Limit for Respirable Crystalline Silica. Consultative Document CD203. HSE Books, 
+Sudbury, Suffolk. www.hse.gov.uk/consult/condocs/cd203.pdf (Page 12, Table 1) 
+[3] Feary J, Devaraj A, Burton M, et al. (2024) Artificial stone silicosis: a UK case 
+series. Thorax 2024;0:1–3. doi:10.1136/thorax-2024-221715 
+Silicosis statistics in Great Britain, 2026 
+12 
+ 
+Accredited Official Statistics 
+This publication is part of HSE’s suite of Accredited Official Statistics. HSE’s official 
+statistics practice is regulated by the Office for Statistics Regulation (OSR). 
+Accredited Official Statistics are a subset of official statistics that have been 
+independently reviewed by the OSR and confirmed to comply with the standards of 
+trustworthiness, quality and value in the Code of Practice for Statistics. Accredited 
+official statistics were previously called National Statistics (and still referenced as 
+such in Statistics and Registration Service Act 2007). See 
+https://uksa.statisticsauthority.gov.uk/about-the-authority/uk-statistical-system/types-
+of-official-statistics/ 
+From 7 June 2024 the Accredited Official Statistics badge has replaced the previous 
+National Statistics badge. These statistics were last reviewed by OSR in 2013. It is 
+Health and Safety Executive’s responsibility to maintain compliance with the 
+standards expected. If we become concerned about whether these statistics are still 
+meeting the appropriate standards, we will discuss any concerns with the OSR 
+promptly. Accredited Official Statistics status can be removed at any point when the 
+highest standards are not maintained, and reinstated when standards are restored. 
+Details of OSR reviews undertaken on these statistics, quality improvements, and 
+other information noting revisions, interpretation, user consultation and use of these 
+statistics is available from www.hse.gov.uk/statistics/about.htm 
+You are welcome to contact us directly with any comments about how we meet 
+these standards. Alternatively, you can contact OSR by emailing 
+regulation@statistics.gov.uk or via the OSR website. 
+An account of how the figures are used for statistical purposes can be found at 
+www.hse.gov.uk/statistics/sources.htm. 
+For information regarding the quality guidelines used for statistics within HSE see 
+www.hse.gov.uk/statistics/about/quality-guidelines.htm 
+A revisions policy and log can be seen at www.hse.gov.uk/statistics/about/revisions/ 
+Additional data tables can be found at www.hse.gov.uk/statistics/assets/docs/. 
+Lead Statistician: Lucy Darnton 
+Feedback on the content, relevance, accessibility and timeliness of these statistics 
+and any non-media enquiries should be directed to: Email: 
+Silicosis statistics in Great Britain, 2026 
+13 
+ 
+statsfeedback@hse.gov.uk Journalists/media enquiries 
+only:www.hse.gov.uk/contact/contact.htm 
+ 
+Accredited Official Statistics mark 

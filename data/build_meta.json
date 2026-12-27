@@ -1,0 +1,262 @@
+{
+ "task": "B-25",
+ "generated_at": "2026-12-27T14:25:56",
+ "source": "HSE THOR tables THORR01-THORR06 and THORS01-THORS06, published 19 November 2026; HSE official reports published 19 November 2026; cached 2026-12-27.",
+ "year_windows": {
+  "sword": [
+   1999,
+   2025
+  ],
+  "epiderm": [
+   1998,
+   2025
+  ]
+ },
+ "inputs": {
+  "thorr01.xlsx": {
+   "bytes": 19675,
+   "sha256": "f22278384d0c6ac127cfe9aa82913a074061d82ce25a09edd571161a7e7fc8db"
+  },
+  "thorr02.xlsx": {
+   "bytes": 14196,
+   "sha256": "94e76e48e91563ec13096f0169bf8131512e40a19892b96a76dcc6f3549a34a8"
+  },
+  "thorr03.xlsx": {
+   "bytes": 22144,
+   "sha256": "940c0f86ef7dfeff4d6638cd50a1f9b3c5215a631da3ce680125417c1ea1b583"
+  },
+  "thorr04.xlsx": {
+   "bytes": 105911,
+   "sha256": "68231edcf7e5fa1ecfb3f306de885dab5bee57b65a42ed9bf43366f1756f66e3"
+  },
+  "thorr05.xlsx": {
+   "bytes": 35584,
+   "sha256": "5a42823023d4fe1474dbb617df10d233668c19f6d1fd245430b03a5d664eb946"
+  },
+  "thorr06.xlsx": {
+   "bytes": 23667,
+   "sha256": "0540ee2f84fc968305c87f74b6650a37c1bff8efd313da31d2e1d70ad4bca219"
+  },
+  "thors01.xlsx": {
+   "bytes": 16389,
+   "sha256": "2e979c54028ca4fb3b3f817e4ebda296f422a49e91d6fe35821214a39f5e6fbe"
+  },
+  "thors02.xlsx": {
+   "bytes": 13338,
+   "sha256": "c75049cd13149375d219b88de53e6aab1060be6ba41415ba52bf823aa7b2bb5d"
+  },
+  "thors03.xlsx": {
+   "bytes": 15239,
+   "sha256": "00a89188cbc104d4754ea12225079af66558e15661c567d842ad6ee894550ee9"
+  },
+  "thors04.xlsx": {
+   "bytes": 155567,
+   "sha256": "1139c63718b61e0f22bd30527d705a3829fec3e9afaa96c987e5b315976ce984"
+  },
+  "thors05.xlsx": {
+   "bytes": 24329,
+   "sha256": "953ee310e33ecfa97f03f35b8fce21a2774ebb628f180b3c83924ccf3c484abe"
+  },
+  "thors06.xlsx": {
+   "bytes": 16377,
+   "sha256": "b2930812401d125630b2d618d4e5f9da5aafac969b08a7f6991472798b343207"
+  },
+  "asthma.pdf": {
+   "bytes": 498783,
+   "sha256": "aeb60a5497435bc2f9549decbeb0733eae88e3f227c582b1a4fa069cc9e4b739"
+  },
+  "asthma.txt": {
+   "bytes": 29056,
+   "sha256": "438d51cac8314e6acf07ffb5ffd415b04f24a5b6e7ea18c67d7054e4cdb862aa"
+  },
+  "skin.pdf": {
+   "bytes": 436507,
+   "sha256": "f2689c6345e04994985e49fe6d6287957d651cef7f9ae76f2be0563ceba6cd3e"
+  },
+  "skin.txt": {
+   "bytes": 30774,
+   "sha256": "da5721db87bfe42024ab225a5d655d2952e6ce4d0d89c64bca9791c88503f211"
+  },
+  "pneumoconiosis-and-silicosis.pdf": {
+   "bytes": 452800,
+   "sha256": "00901f8d848c7bd5fc945a097ce7275b9a144046649534baf1d31b78ebc68764"
+  },
+  "pneumoconiosis-and-silicosis.txt": {
+   "bytes": 13686,
+   "sha256": "3f8ba9830bfb431bb59c3b45dd74b35e8e4b7201229d51db03213523f9b29774"
+  },
+  "respiratory-diseases.pdf": {
+   "bytes": 1371188,
+   "sha256": "32bb74cceefa861bcde090a1ca8f9aa7cb88de9e961e12df1d206db66b4e1f79"
+  },
+  "respiratory-diseases.txt": {
+   "bytes": 20307,
+   "sha256": "5819d0723e8048563fcaf5484c15d2baf3752b9a4670681dac1fc4fc36dd692e"
+  },
+  "thor-background-quality-report.pdf": {
+   "bytes": 546039,
+   "sha256": "1dbb1e2e56520e9c9ddeffbb052ebd71d8f303fb1a6f748b88b459905796f071"
+  },
+  "thor-background-quality-report.txt": {
+   "bytes": 29896,
+   "sha256": "b7fa4094d004aa7407fba5e7c670557b93e89072af84d88adfb00f1afc9e32c9"
+  },
+  "perosh_thor_2025.pdf": {
+   "bytes": 719819,
+   "sha256": "e2d34c993cb61eb472310f147a6da7b924dc49428696406d6323bbea17496081"
+  },
+  "perosh_thor_2025.txt": {
+   "bytes": 6313,
+   "sha256": "6bd3ad14d130579f5c6fd47e3bb8de3a62f82d7a940a6c0c7e4d846625038f72"
+  },
+  "thor_page.html": {
+   "bytes": 42008,
+   "sha256": "d74808cf20f964b0bc137479929e99a094e55842106ac501c54f9cefa8db7432"
+  },
+  "HSE_stats.html": {
+   "bytes": 38758,
+   "sha256": "bb20561f957dcc4acdec1701045b0b73be6da42abeb95bd2903fb7c9f5c61684"
+  },
+  "fetch_official_docs.json": {
+   "bytes": 1175,
+   "sha256": "e2ad661457043eee47bef0bda160da05169ace5236e923ce8c4add49a6f02042"
+  },
+  "probe_results.json": {
+   "bytes": 12252,
+   "sha256": "d528735324dd96e3adb9a899ec39dc584bcf0511228b8c14c3ba178ab1a4a00b"
+  },
+  "round021_lit_search.json": {
+   "bytes": 10520,
+   "sha256": "d5a286c2b7b3442146660856008c1b9e311902c795a31d4770299e67c0b2dbfc"
+  }
+ },
+ "n_inputs": 29,
+ "stage1_inputs_present": true,
+ "panels": {
+  "annual_panel.csv": {
+   "rows": 55,
+   "bytes": 3692,
+   "sha256": "990031b8f416d52fc6a83e0ac4ae7e761eafa9d824b1a3d2ea85a8396ce1d71a",
+   "fields": [
+    "series",
+    "year",
+    "diagnoses",
+    "individuals",
+    "diagnoses_per_individual",
+    "female_diagnoses",
+    "male_diagnoses",
+    "sex_not_recorded",
+    "female_share_known_sex_pct",
+    "female_individuals",
+    "male_individuals",
+    "female_share_individuals_pct",
+    "diagnoses_minus_individuals"
+   ]
+  },
+  "category_panel.csv": {
+   "rows": 1968,
+   "bytes": 99569,
+   "sha256": "7cf3c759ce7baacb1436c0f804a99c12aab9abdb579f6fc3b6285c7afc9d1575",
+   "fields": [
+    "series",
+    "level",
+    "category",
+    "sex",
+    "year",
+    "count",
+    "share_of_total_diagnoses_pct"
+   ]
+  },
+  "silicosis_panel.csv": {
+   "rows": 27,
+   "bytes": 1142,
+   "sha256": "2029ccd98f49bffbdc62cbe78229e80b75b9622f5af713f00af19c2b9692acd9",
+   "fields": [
+    "year",
+    "engineered_stone",
+    "not_engineered_stone",
+    "silicosis_total",
+    "pneumoconiosis_total",
+    "engineered_share_of_silicosis_pct",
+    "silicosis_share_of_pneumoconiosis_pct",
+    "pneumoconiosis_subcategories_sum",
+    "subcategories_minus_total"
+   ]
+  },
+  "three_year_panel.csv": {
+   "rows": 4793,
+   "bytes": 542126,
+   "sha256": "3201eb02238cb1e23a625020f4510f556418065d8c743f621169554f2544f2c9",
+   "fields": [
+    "table",
+    "dimension",
+    "level",
+    "sex",
+    "code",
+    "group",
+    "name",
+    "period",
+    "value",
+    "is_total_row",
+    "pct_2010_2014",
+    "pct_2015_2019",
+    "pct_2021_2025",
+    "pct_2010_2019",
+    "extra_2010_2014",
+    "extra_2015_2019",
+    "extra_2021_2025"
+   ]
+  },
+  "country_panel.csv": {
+   "rows": 1233,
+   "bytes": 69768,
+   "sha256": "b14627f714de0456c1d8c16eece443c891a89281064991d44642fa46106d6f5f",
+   "fields": [
+    "series",
+    "country",
+    "sex",
+    "code",
+    "diagnosis",
+    "period",
+    "value"
+   ]
+  },
+  "age_panel.csv": {
+   "rows": 462,
+   "bytes": 20711,
+   "sha256": "7be0807ca5889cb1722bb7809fc6f0ddb3fd230fe3ee952d22675d38e824ecc7",
+   "fields": [
+    "series",
+    "diagnosis",
+    "sex",
+    "age_bin",
+    "proportion"
+   ]
+  },
+  "reconciliation_panel.csv": {
+   "rows": 40,
+   "bytes": 8957,
+   "sha256": "8a3e19bf1ddf7dc3a6c15b16a0b7febacd702820c1e8e93d0884569f3210d4e3",
+   "fields": [
+    "id",
+    "product",
+    "item",
+    "table_source",
+    "table_value",
+    "report_source",
+    "report_value",
+    "difference",
+    "status",
+    "handling"
+   ]
+  }
+ },
+ "panel_notes": {
+  "annual_panel.csv": "One row per series-year; diagnoses/individuals are THOR estimated counts; sex_not_recorded = diagnoses - female - male.",
+  "category_panel.csv": "SWORD top-level 10 categories + 6 pneumoconiosis subcategories, EPIDERM 8 top-level categories, by sex (Female/Male/Total) and year; share = category count / total diagnoses (same sex) in that year.",
+  "silicosis_panel.csv": "SWORD Total sex; pneumoconiosis_subcategories_sum sums the four first-level subcategories (Asbestosis, Silicosis (Total), Coal worker's pneumoconiosis, Other pneumoconiosis) and subcategories_minus_total compares it with the Pneumoconiosis (Total) row.",
+  "three_year_panel.csv": "Long format of THORR04-06 and THORS04-06 annual average estimates by 3-year period; is_total_row=1 for printed Total rows.",
+  "country_panel.csv": "THORR03/THORS03 annual average estimates by 3-year period for England, Scotland, Wales; printed zeros include suppressed cells (actual count <10).",
+  "age_panel.csv": "THORR02/THORS02 percentage age distribution 2016-2025 by diagnosis and sex."
+ }
+}

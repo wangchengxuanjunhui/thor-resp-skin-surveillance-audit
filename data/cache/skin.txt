@@ -1,0 +1,524 @@
+ 
+Work-related skin disease 
+statistics, 2026 
+Data up to March 2026 
+Annual statistics 
+Published 19th November 2026 
+ 
+Work-related skin disease statistics, 2026 
+2 
+ 
+ 
+Work-related skin disease statistics, 2026 
+3 
+ 
+Table of Contents 
+Work-related skin disease summary 4 
+Introduction 6 
+Overall scale of occupational skin disease 7 
+Incidence of self-reported work-related skin disease 7 
+Prevalence of self-reported work-related skin disease 7 
+Specialist physician-diagnosed work-related skin disease 7 
+Cases assessed for Industrial Injuries Disablement Benefit (IIDB) 8 
+Trends in overall incidence of contact dermatitis 10 
+Trends in contact dermatitis in relation to specific agents 12 
+Dermatitis by causative agents 13 
+Dermatitis by occupation and industry 16 
+Occupation 16 
+Industry 17 
+Technical notes 19 
+Disease definitions 19 
+Data sources 20 
+References 21 
+Accredited Official Statistics 22 
+ 
+ 
+Work-related skin disease statistics, 2026 
+4 
+ 
+Work-related skin disease summary 
+The Labour Force Survey provides an indication of the overall scale of self-reported 
+work-related ‘skin problems’ but these estimates do not allow any assessment of 
+types of skin disease, causal agents, or variation by occupation and industry. While 
+such analyses can be made based on cases reported by dermatologists in The 
+Health and Occupation Reporting (THOR) network, this source underestimates the 
+overall incidence since only those cases serious enough to be seen by a 
+dermatologist and subsequently reported are included. 
+• There were an estimated 6,000 (95% Confidence Interval: 3,000-8,000) new 
+cases of self-reported ‘skin problems’ on average each year that were 
+caused or made worse by work according to the Labour Force Survey (LFS) 
+over the five years 2020/21-2025/26. 
+• THOR statistics for 2020 onwards were disrupted by the effects of the 
+coronavirus pandemic and must be treated with caution. 
+• Prior to the coronavirus pandemic the estimated rate of annual new cases of 
+work-related contact dermatitis seen by dermatologists in the THOR network 
+had been reducing. 
+• Statistical analysis which takes into account the reduced reporting from 2020 
+onwards, and other factors, suggests that the downward trend in the 
+incidence of contact dermatitis seen by dermatologists in THOR has 
+continued. 
+• Most cases of work-related skin disease reported by dermatologists 
+participating in THOR are work-related contact dermatitis caused by 
+exposure to allergens or irritants. 
+• ‘Soaps and cleaners’ and ‘Wet work’ are the most common causes of work-
+related contact dermatitis reported by dermatologists. 
+• Occupations with the highest rates are Beauticians and related occupations, 
+Cooks, Florists, Hairdressers and barbers and certain manufacturing and 
+health-care related occupations. 
+• There was an increase in the proportion of total cases during 2021-2025 that 
+were among nurses compared with 2010-2019. 
+Work-related skin disease statistics, 2026 
+5 
+ 
+• Other conditions reported in EPIDERM include contact urticaria, folliculitis, 
+acne, infective and mechanical skin disease, and skin cancer. 
+ 
+Work-related skin disease statistics, 2026 
+6 
+ 
+Introduction 
+Work-related skin diseases include any disorder of the skin caused by or made 
+worse by work or workplace activity. ‘Occupational skin disease’ describes those 
+cases that are directly caused by work. 
+There are a number of different types of work-related skin diseases, including 
+contact dermatitis, contact urticaria, folliculitis, acne, infective and mechanical skin 
+disease, and skin cancer (see the Technical note for further information about 
+disease characteristics). 
+Work-related skin disease can vary widely in severity from serious cases of 
+dermatitis, to minor skin irritation, which may not be recognised as an adverse 
+health outcome by the individual. Statistics are available based on a variety of 
+sources of data each with different strengths and weaknesses. 
+A key data source is the Health and Occupation Reporting (THOR) network 
+(‘EPIDERM’ scheme) in which dermatologists identify cases of occupational skin 
+disease seen in their clinics. THOR statistics for 2020 onwards were particularly 
+disrupted by the effects of the coronavirus pandemic [1]. Although estimates are 
+provided for these years, they must be treated with caution. 
+ 
+Work-related skin disease statistics, 2026 
+7 
+ 
+Overall scale of occupational skin 
+disease 
+The Labour Force Survey provides an indication of the overall scale of self-reported 
+work-related ‘skin problems’ but these estimates do not allow any assessment of 
+types of skin disease, causal agents, or variation by occupation and industry. While 
+cases reported by dermatologists in the EPIDERM scheme within THOR network do 
+provide a basis for such more detailed analyses, the scheme only includes those 
+cases serious enough to be seen by a dermatologist and subsequently reported. 
+Incidence of self-reported work-related skin disease 
+There were an estimated 6,000 (95% Confidence Interval: 3,000-8,000) new cases 
+of self-reported ‘skin problems’ on average each year that were caused or made 
+worse by work according to the Labour Force Survey (LFS) over the five years 
+2020/21-2025/26. 
+Prevalence of self-reported work-related skin disease 
+Estimates of the total number of people with occupational illnesses at any given time 
+(disease prevalence) in Great Britain may also be derived from self-reports made in 
+the Labour Force Survey (LFS). 
+• There are an estimated 18,000 (95% Confidence Interval: 10,000 to 27,000) 
+people working within the last year with skin problems they regarded as 
+caused or made worse by work. This is based on data from the LFS in 
+2023/24, 2024/25 and 2025/26 [Table-1: 
+www.hse.gov.uk/statistics/assets/docs/lfsilltyp.xlsx]. 
+• The LFS figures for the prevalence of self-reported skin problems caused or 
+made worse by work, whilst quite variable, have been broadly flat over the 
+last ten years. 
+Specialist physician-diagnosed work-related skin disease 
+Estimated numbers of annual case reports of skin disease by dermatologists within 
+the EPIDERM scheme within the THOR network include only those cases serious 
+enough to be seen by a skin disease specialist. 
+Work-related skin disease statistics, 2026 
+8 
+ 
+• There were 273 new diagnoses of skin disease in 2025 of which 257 were 
+contact dermatitis. In 2024 the figures were 262 and 246 respectively. These 
+figures were affected by the substantial reduction in reporting since the 
+coronavirus pandemic. 
+• Estimated number of new cases of skin disease from 2020 onwards are 
+substantially lower than the years up to and including 2019 and this may be 
+mainly due to disruption in reporting behaviour during and since the 
+coronavirus pandemic [1]. 
+– In 2019, there were an estimated 1,016 individuals with new cases of 
+work-related skin diseases within EPIDERM [Table THORS01 
+www.hse.gov.uk/statistics/assets/docs/thors01.xlsx] 
+– There were 1,019 new diagnoses among these individuals and of 
+these diagnoses, 876 (86%) were contact dermatitis, 22 (2%) were 
+other non-cancerous dermatoses, and the remaining 121 (12%) were 
+skin cancers. 
+– Of the 876 contact dermatitis diagnoses in 2019, 42% were among 
+men and 58% among women [Table THORS01 
+www.hse.gov.uk/statistics/assets/docs/thors01.xlsx]. 
+ 
+• Contact dermatitis often occurs at a young age, particularly among female 
+workers: 30% of reports to EPIDERM among women were aged less than 35 
+years compared with 25% among men [Table THORS02 
+www.hse.gov.uk/statistics/assets/docs/thors02.xlsx]. 
+Figures for EPIDERM will underestimate the true incidence of specialist physician-
+diagnosed work-related skin disease since not all eligible dermatologists are 
+included in the scheme, and some of those included do not report any cases. 
+Cases assessed for Industrial Injuries Disablement Benefit 
+(IIDB) 
+Assessments of new Industrial Injuries Disablement Benefit (IIDB) cases in 2020 
+were affected by the coronavirus pandemic and assessments may also have been 
+affected during 2021. 
+The coverage of the IIDB scheme is much more restricted than that of THOR and 
+typically identifies only the most severe cases of dermatitis. Annual numbers of 
+cases assessed for IIDB have been reducing over the last decade. There were 5 
+Work-related skin disease statistics, 2026 
+9 
+ 
+new cases assessed in 2025, with an annual average of 12 over the last 10 years. 
+Around 33% of IIDB cases are typically among women. [Table IIDB01 
+https://www.hse.gov.uk/statistics/assets/docs/iidb01.xlsx] 
+ 
+Work-related skin disease statistics, 2026 
+10 
+ 
+Trends in overall incidence of contact 
+dermatitis 
+Data from THOR (EPIDERM) can be used as the basis for inferences about time 
+trends in the annual incidence of work-related contact dermatitis. However, numbers 
+of estimated annual cases can be affected by various factors as well as true 
+changes in incidence, including the number and type of specialists participating in 
+the scheme and their reporting behaviour. The University of Manchester has 
+developed a statistical model to assess relative changes in annual incidence by 
+taking into account some of these effects, and this gives the best guide about year-
+on-year changes. 
+Figure 1A shows the annual incidence of dermatologist-diagnosed contact 
+dermatitis relative to that estimated for 2019 based on the statistical modelling by 
+the University of Manchester. A continuation of the downward trend seen in the 
+years before the coronavirus pandemic is suggested for the period 2020 to 2025. 
+However, there is uncertainty as to whether the full effects on reporting behaviour 
+during, and post-pandemic have been taken into account by the statistical model. 
+In addition to the uncertainty relating to post-pandemic reporting behaviour, there is 
+also some overall evidence of ‘reporting fatigue’ by dermatologists: a tendency to 
+report fewer cases than they should once they have been participating in the 
+scheme for some time. This effect is not shown in Figure 1A. Further data collection 
+is therefore needed to help assess whether the downward trend during the last few 
+years was as strong as suggested by the statistical model. 
+Figure 1B shows the estimated annual cases of contact dermatitis reported in THOR 
+without any adjustment for reporting patterns: the large reduction in cases from 
+2020 is evident. 
+Work-related skin disease statistics, 2026 
+11 
+ 
+Figure 1A: Estimated rate of annual new cases reported by dermatologists 
+relative to 2019 as reported by dermatologists to THOR (EPIDERM) 
+ 
+Note. Caution is needed in interpreting the trend in incidence beyond 2019 since it 
+is not clear whether the full effects reporting behaviour during, and post-pandemic 
+have been taken into account by the statistical model. 
+Figure 1B: Estimated number of cases reported by dermatologists to THOR 
+(EPIDERM) and IIDB cases 
+ 
+Note. Annual estimated numbers of new cases of dermatitis based on reporting to 
+
+Work-related skin disease statistics, 2026 
+12 
+ 
+THOR (EPIDERM) do not take account of factors affecting reporting behaviour, 
+whereas these are taken into account in the relative incidence figures shown Figure 
+1A. 
+Statistical modelling by the University of Manchester suggests: 
+• The estimated annual change in incidence of contact dermatitis over the 
+period 1996-2025 was -5.0% (95% Confidence Interval: -5.4%%, -4.6%). 
+• Analyses of data from 2010 to 2025, suggests that the annual decline in 
+contact dermatitis was larger at -9.3% (95% Confidence Interval: -10.4%, -
+8.1%). 
+• These estimates do not take account of reporting fatigue by dermatologists 
+since this can only be assessed for skin disease reporting overall and not for 
+specific disease types. Allowing for reporting fatigue reduced the size of the 
+estimated annual change in incidence of overall skin disease from -5.1% per 
+year to -4.4% per year over the long-term period 1996-2025. 
+Trends in contact dermatitis in relation to specific agents 
+While the statistical analyses of EPIDERM data by the University of Manchester 
+suggest that the overall incidence of contact dermatitis is likely to have reduced, this 
+is not necessarily the case for contact dermatitis caused by exposure to some 
+specific agents. 
+Analysis of trends by type of contact dermatitis indicates a steeper decline in the 
+incidence of allergic cases (-5.3% per year, 95% CI: -5.8%, -4.8%) over the period 
+1996-2025. compared to irritant cases (-4.5% per year, 95% CI: -5.1%, -4.1%). For 
+cases caused by irritants, the downward trend was more gradual in the early part of 
+the period, becoming steeper from 2013 onwards. Part of the explanation for a more 
+rapid fall in the incidence of allergic cases in the earlier part of the period may have 
+been a reduction in the use of powdered latex gloves, particularly among health 
+care workers [2]. Work by the University of Manchester suggested that this 
+coincided with an increase in irritant dermatitis incidence in these workers that may 
+have resulted from initiatives to increase in hand hygiene [3]. 
+Other past analyses by the University of Manchester have demonstrated the effect 
+of changes in exposure to specific agents: for example, a reduction in allergic 
+contact dermatitis due to chromates that was likely to have been a result of reduced 
+exposures in cement following the introduction of EU legislation in 2005 [4], and an 
+increase in the incidence of allergic contact dermatitis caused by acrylates among 
+beauticians [5]. 
+Work-related skin disease statistics, 2026 
+13 
+ 
+Dermatitis by causative agents 
+Analyses of THOR data for 1996-2025, show that 53% of cases of contact 
+dermatitis were allergic in nature, 60% were due to irritants (13% of cases had both 
+allergic and irritant components). 
+Dermatologists reporting to THOR identify the most likely causes of cases of skin 
+disease they see. Dermatologists may consider that more than one causative agent 
+was implicated in a particular case, and so some cases have multiple causative 
+agents recorded. 
+The causative agents recorded by dermatologists for contact dermatitis cases 
+reported in EPIDERM are shown in Table THORS06 
+[www.hse.gov.uk/statistics/assets/docs/thors06.xlsx]. 
+Figure 2A shows the annual average number of cases attributed to different 
+causative agents for contact dermatitis cases in THOR during three time periods 
+(the two 5-year periods 2010-2014 and 2015-2019 prior to the coronavirus 
+pandemic, and the period and 2021-2025). Figures for and 2021-2025 (grey bars in 
+Figure 2A) reflect much reduced levels of reporting due to the effects of the 
+coronavirus pandemic. Figure 2B therefore shows the average percentage of cases 
+attributable to different agents in the three times periods to aid comparisons over 
+time periods. 
+The three 5-year time periods were chosen to allow a comparison of pre-COVID  
+with post COVID years, when the reporting reduced to about 20% of the pre-COVID 
+level. 
+Contact with soaps and cleaners and working with wet hands – i.e. ‘wet work’ – 
+have consistently been the most commonly recorded causes in all time periods. 
+Other common causal agents include ‘Rubber chemicals and materials’, ‘Personal 
+protective equipment’ (including latex gloves), ‘Preservatives’, ‘Bleaches and 
+sterilisers’, and ‘Nickel’. 
+Note, there may be some degree of overlap between agent categories, with some 
+diagnoses being assigned more than one agent code. For example, some cases 
+caused by the use of latex gloves may appear in both the ‘Rubber chemicals and 
+materials’ and ‘Personal protective equipment’ categories. 
+Figure 2B suggests that ‘Soaps and cleaners’, ‘Wet work’, ‘Personal protective 
+equipment’, and ‘Bleaches and sterilisers’ were cited as causative agents in an 
+Work-related skin disease statistics, 2026 
+14 
+ 
+increased proportion of cases reported during 2021-2025. This may reflect 
+increased hygiene requirements introduced as a result of the coronavirus pandemic. 
+Table THORS06 shows that there has been an increase in the average number of 
+causative agents attributed to each case reported over time, with 2.2 agents per 
+case in 2021-2025 vs 1.8 per case during 2010-2019 and 1.6 per case during 2000-
+09. 
+Figure 2A: Contact dermatitis: causal agents most commonly reported to 
+THOR (EPIDERM) during 2010-2014, 2015-2019 and 2021-2025  
+ 
+
+Work-related skin disease statistics, 2026 
+15 
+ 
+Figure 2B: Contact dermatitis percentage: causal agents most commonly 
+reported to THOR (EPIDERM) during 2010-2014, 2015-2019 and 2021-2025 
+  
+ 
+
+Work-related skin disease statistics, 2026 
+16 
+ 
+Dermatitis by occupation and industry 
+Table THORS04 (https://www.hse.gov.uk/statistics/assets/docs/thors04.xlsx) shows 
+estimated cases and incidence rates by occupation and Table THORS05 
+(https://www.hse.gov.uk/statistics/assets/docs/thors05.xlsx) shows equivalent 
+statistics by industry. 
+Reduced levels of reporting by dermatologists within THOR during and following the 
+coronavirus pandemic poses a challenge assessing the occupations and industries 
+which currently have the highest incidence of dermatitis. Estimated annual average 
+cases and incidence rates presented in Tables THORS04 and THORS05 do not 
+take account of the statistical modelling to adjust for reporting patterns. In the 
+following sections we therefore refer to older data for the period 2010-2019 as well 
+as data for the most recent period, 2021-2025. 
+Incidence rates have been calculated for the period 2021-2025 but should be 
+viewed with caution. The proportions of total cases reported during the period by 
+occupation and industry are also shown, alongside equivalent proportions for the 
+10-year period, 2010-2019, prior to the coronavirus pandemic for comparison. 
+Occupation 
+There is considerable variation in the incidence of occupational dermatitis reported 
+to THOR by dermatologists between the major groupings of occupations. Prior to 
+the coronavirus pandemic, ‘Caring, Leisure and Other Service Occupations’ and 
+‘Skilled Trades Occupations’ had the highest incidence rates, and this continued to 
+be the case in the more recent period, 2021-2025. 
+‘Professional occupations’ accounted for a higher percentage of total cases during 
+2021-2025 (29% of cases) than during 2010-2019 (21% of cases). This was 
+particularly influenced by an increase in the proportion of cases among nurses (15% 
+in 2021-2025 vs 12% in 2010-2019), which are included within this group of 
+occupations. 
+More detailed statistics (for occupation unit groups) are subject to considerable 
+statistical uncertainty due to smaller number of actual reported cases, however, they 
+show that some occupations have much higher dermatitis incidence rates than any 
+of the major groupings of occupations. 
+The occupations with the highest rates of the period 2010-2019 were: 
+Work-related skin disease statistics, 2026 
+17 
+ 
+• Beauticians (75.4 cases per 100,000 workers per year), 
+• Cooks (68 cases per 100,000 workers per year), 
+• Florists (56.1 cases per 100,000 workers per year), 
+• Hairdressers and barbers (51.6 cases per 100,000 workers per year), and 
+• Metal working machine operatives (46.4 cases per 100,000 workers per 
+year), and 
+• Dental practitioners (32.9 cases per 100,000 workers per year). 
+Beauticians accounted for a higher percentage of total cases during 2021-2025 
+(8.3% of cases) than during 2010-2019 (6.1% of cases), whereas the proportion of 
+cases among cooks fell (1.4% of cases in 2021-2025 vs 5.2% in 2010-2019). 
+New cases were seen in all of these occupations in the most recent period, 2021-
+2025, suggesting an ongoing incidence of occupational contact dermatitis 
+associated work. However, for some of these groups – for example, dental 
+practitioners and florists – small numbers of actual reported cases mean that there 
+is uncertainty in the calculated incidence rates. 
+Caution must be applied when comparing incidence rates for successive time 
+periods for individual occupation major and unit groups. In addition to the issues 
+discussed under Trends in incidence above, the figures are subject to increased 
+statistical variation resulting from typically small numbers of actual reported cases 
+within specific groups. 
+Industry 
+Variations in the incidence of occupational dermatitis by industry are a reflection of 
+where the occupations with the highest rates are likely to predominate within the 
+industry classification. For example, the industry section with the highest annual 
+incidence of occupational dermatitis during 2017-2019 was ‘Other personal service 
+activities’ with a rate of 28.2 cases per 100,000 workers per year. The industry 
+division with the highest incidence rate – ‘Other personal service activities’ with a 
+rate of 28.2 cases per 100,000 workers per year – is a subgroup within this section 
+and includes the hairdressing and beauty treatment industries which, as the 
+statistics by occupation show, have particularly high rates of dermatitis. 
+The high incidence rates seen in the human health related industry sections and 
+divisions reflect the high rates among dentists and nurses, and a higher-than-
+Work-related skin disease statistics, 2026 
+18 
+ 
+average rate in the manufacturing industry also reflects high rates seen in the 
+various manufacturing associated occupations mentioned above. ‘Human health 
+and social work activities’ accounted for a higher percentage of total cases during 
+2021-2025 (31%) than during 2010-2019 (30%), this increase being driven by a 
+higher proportion of cases among nurses and health practitioners during the period 
+affected by the coronavirus pandemic. 
+Whilst these statistics can give insight into the types of workplaces and activities 
+where the burden of occupational dermatitis in the British workforce is highest, they 
+should be seen as minimal estimates of the absolute incidence in each setting. 
+Rates are calculated by using denominators from the Labour Force Survey (LFS) in 
+the relevant occupation or industrial sector. 
+ 
+Work-related skin disease statistics, 2026 
+19 
+ 
+Technical notes 
+Disease definitions 
+Work-related skin disease may be defined as any disorder of the skin which is 
+caused by or made worse by work or workplace activity. The term “occupational” 
+skin disease is usually reserved for those cases that are directly caused by work. 
+There are a number of skin diseases - so called ‘dermatoses’ - in which 
+occupational factors can play a role. These are discussed briefly below. The focus 
+of this document is on non-cancerous skin disease; occupational skin cancers are 
+covered separately – see www.hse.gov.uk/statistics/assets/docs/cancer.pdf. 
+The identification of specific cases of skin diseases as work-related will typically be 
+based on a consideration of when the disease first developed, whether the disease 
+improves away from the work environment and whether there is a plausible 
+causative agent present in the work environment which can be linked to the 
+expression of the disease [6]. 
+Contact dermatitis may be defined as inflammation of the skin resulting from contact 
+with a chemical or physical agent. There are two main forms of the disease. Irritant 
+contact dermatitis (ICD) includes a range of abnormal skin changes due to cell 
+damage by various irritants, and where the changes are non-immunological in 
+nature. In contrast, allergic contact dermatitis (ACD) occurs as an immunological 
+response to an allergen, and therefore only in those that develop such a reaction to 
+that specific agent. There is likely to be a delay between initial contact with the 
+allergen and manifestation of the condition, but, once sensitised, any further contact 
+with the allergen is likely to lead to the disease. 
+Contact urticaria is a transient immunological response of the skin which typically 
+occurs rapidly following exposure and may resolve soon after exposure ceases. 
+Other non-allergic chemically induced dermatoses include folliculitis and acne – 
+inflammation of the skin or hair follicles – and infective skin diseases resulting from 
+exposures to bacteria, fungi or viruses. 
+Mechanical skin disease is characterised by skin damage due to mechanical trauma 
+associated with particular occupations – for example, those involving repetitive tasks 
+– and skin neoplasia can result from occupational exposure to various chemical and 
+nonchemical carcinogens. 
+Work-related skin disease statistics, 2026 
+20 
+ 
+Data sources 
+Estimation of the overall scale of work-related diseases in Great Britain, trends in 
+incidence, and identification of high risk occupations and activities, relies on a 
+variety of sources of data each with different strengths and weaknesses. 
+A number of data sources provide information about the incidence of work-related 
+skin disease in Great Britain (i.e. the number of new cases occurring each year). 
+The Health and Occupation Research Network (THOR) includes a scheme known 
+as EPIDERM, in which dermatologists record any new cases of occupational skin 
+disease they see. Statistics are also available based on the Self-reported Work-
+related Illness (SWI) survey – a module of questions included annually in the 
+national Labour Force Survey (LFS) –and from assessments for Industrial Injury and 
+Disablement Benefit (IIDB). 
+Work-related skin disease can vary widely in severity from serious cases of 
+dermatitis, to minor skin irritation, which may not be recognised as an adverse 
+health outcome by the individual. 
+EPIDERM provides by far the largest numbers of actual reported cases of skin 
+disease and, though restricted to more severe cases and subject to a degree of 
+underreporting, provides a basis for detailed analyses such as by occupational 
+group or causal agent. 
+The Labour Force Survey (LFS) is the only current source of information about the 
+prevalence of occupational skin disease at any given time (i.e. the proportion of the 
+population currently with the disease). 
+ 
+Work-related skin disease statistics, 2026 
+21 
+ 
+References 
+1. Gittins M, Byrne L, McHale G, Wiggans R, Carder M, van Tongeren M (2026) 
+Time trends in the incidence of work-related disease in the UK, 1996-2025: 
+estimation from THOR surveillance data 
+research.manchester.ac.uk/en/publications/ 
+2. Turner S, McNamee R, Agius R, et al. (2012) Evaluating interventions aimed 
+at reducing occupational exposure to latex and rubber glove allergens. Occup 
+Environ Med. 69:925–931. 
+3. Stocks SJ, McNamee R, Turner S, Carder M, Agius R. (2015) The impact of 
+national level interventions to improve hygiene on the incidence of irritant 
+contact dermatitis in healthcare workers: changes in incidence from 1996 to 
+2012 and interrupted times series analysis. British Journal of Dermatology. 
+173(1):165-71. 
+4. Stocks SJ, McNamee R, Turner S, et al. (2012) Has European Union 
+legislation to reduce exposure to chromate in cement been effective in 
+reducing the incidence of allergic contact dermatitis attributed to chromate in 
+the UK? Occup Environ Med. 69:150-152. 
+5. Kwok C, Money A, Carder M, Turner S, Agius R, Orton D, and Wilkinson M 
+(2014) Occupational disease in Beauticians reported to The Health and 
+Occupation Research (THOR) network from 1996 to 2011. Clinical and 
+Experimental Dermatology. 39(5):590-595. 
+6. Beltrani V (1999) Occupational dermatoses. Annals of Allergy, Asthma and 
+Immunology. 83(6):607-613 
+ 
+Work-related skin disease statistics, 2026 
+22 
+ 
+Accredited Official Statistics 
+This publication is part of HSE’s suite of Accredited Official Statistics. HSE’s official 
+statistics practice is regulated by the Office for Statistics Regulation (OSR). 
+Accredited Official Statistics are a subset of official statistics that have been 
+independently reviewed by the OSR and confirmed to comply with the standards of 
+trustworthiness, quality and value in the Code of Practice for Statistics. Accredited 
+official statistics were previously called National Statistics (and still referenced as 
+such in Statistics and Registration Service Act 2007). See 
+https://uksa.statisticsauthority.gov.uk/about-the-authority/uk-statistical-system/types-
+of-official-statistics/ 
+From 7 June 2024 the Accredited Official Statistics badge has replaced the previous 
+National Statistics badge. These statistics were last reviewed by OSR in 2013. It is 
+Health and Safety Executive’s responsibility to maintain compliance with the 
+standards expected. If we become concerned about whether these statistics are still 
+meeting the appropriate standards, we will discuss any concerns with the OSR 
+promptly. Accredited Official Statistics status can be removed at any point when the 
+highest standards are not maintained, and reinstated when standards are restored. 
+Details of OSR reviews undertaken on these statistics, quality improvements, and 
+other information noting revisions, interpretation, user consultation and use of these 
+statistics is available from www.hse.gov.uk/statistics/about.htm 
+You are welcome to contact us directly with any comments about how we meet 
+these standards. Alternatively, you can contact OSR by emailing 
+regulation@statistics.gov.uk or via the OSR website. 
+An account of how the figures are used for statistical purposes can be found at 
+www.hse.gov.uk/statistics/sources.htm. 
+For information regarding the quality guidelines used for statistics within HSE see 
+www.hse.gov.uk/statistics/about/quality-guidelines.htm 
+A revisions policy and log can be seen at www.hse.gov.uk/statistics/about/revisions/ 
+Additional data tables can be found at www.hse.gov.uk/statistics/assets/docs/. 
+Lead Statistician: Lucy Darnton 
+Feedback on the content, relevance, accessibility and timeliness of these statistics 
+and any non-media enquiries should be directed to: Email: 
+Work-related skin disease statistics, 2026 
+23 
+ 
+statsfeedback@hse.gov.uk Journalists/media enquiries 
+only:www.hse.gov.uk/contact/contact.htm 
+ 
+ 

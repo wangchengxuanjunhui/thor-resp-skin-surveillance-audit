@@ -1,0 +1,120 @@
+{
+ "task": "B-25",
+ "stage": 2,
+ "generated_at": "2026-12-27T14:30:16",
+ "method": "Independent re-read of the 12 cached xlsx files via a self-written OOXML zip/XML parser (zipfile + xml.etree.ElementTree; no openpyxl, no pandas), independent recomputation of panels and key results, compared against results_stage2.json.",
+ "assertions_total": 9164,
+ "assertions_failed": 0,
+ "assertions_by_group": {
+  "parse": {
+   "total": 5,
+   "failed": 0
+  },
+  "panel_annual": {
+   "total": 385,
+   "failed": 0
+  },
+  "panel_category": {
+   "total": 1968,
+   "failed": 0
+  },
+  "panel_silicosis": {
+   "total": 27,
+   "failed": 0
+  },
+  "panel_three_year": {
+   "total": 4793,
+   "failed": 0
+  },
+  "panel_country": {
+   "total": 1233,
+   "failed": 0
+  },
+  "panel_age": {
+   "total": 462,
+   "failed": 0
+  },
+  "annual_changes": {
+   "total": 28,
+   "failed": 0
+  },
+  "annual_period_means": {
+   "total": 24,
+   "failed": 0
+  },
+  "annual_trends": {
+   "total": 36,
+   "failed": 0
+  },
+  "categories": {
+   "total": 20,
+   "failed": 0
+  },
+  "leave_one_out": {
+   "total": 18,
+   "failed": 0
+  },
+  "robustness_exclusions": {
+   "total": 4,
+   "failed": 0
+  },
+  "sex": {
+   "total": 6,
+   "failed": 0
+  },
+  "country": {
+   "total": 12,
+   "failed": 0
+  },
+  "country_audit": {
+   "total": 8,
+   "failed": 0
+  },
+  "age": {
+   "total": 6,
+   "failed": 0
+  },
+  "three_year": {
+   "total": 18,
+   "failed": 0
+  },
+  "three_year_top5": {
+   "total": 6,
+   "failed": 0
+  },
+  "three_year_agents": {
+   "total": 20,
+   "failed": 0
+  },
+  "silicosis": {
+   "total": 8,
+   "failed": 0
+  },
+  "reconciliation": {
+   "total": 36,
+   "failed": 0
+  },
+  "report_quotes": {
+   "total": 27,
+   "failed": 0
+  },
+  "external": {
+   "total": 10,
+   "failed": 0
+  },
+  "verdict": {
+   "total": 4,
+   "failed": 0
+  }
+ },
+ "failures": [],
+ "status": "PASS",
+ "files_checked": {
+  "annual_rows": 55,
+  "category_rows": 1968,
+  "silicosis_rows": 27,
+  "three_year_rows": 4793,
+  "country_rows": 1233,
+  "age_rows": 462
+ }
+}

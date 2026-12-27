@@ -1,0 +1,231 @@
+The Health and 
+Occupation Research 
+Network:
+35 years of occupational disease 
+data in the UK
+Professor Martie van Tongeren
+Martie.j.van-Tongeren@manchester.ac.uk
+1
+MacDonald and Harrington (1981) Early detection of 
+Occupational Hazards. J. Soc. Occup. Med. (1981) 
+31,93-98 
+“So far as we are aware, routine statistics of the type 
+now available have never been responsible for the 
+discovery of any new occupational disease” 
+“the detection of occupational hazards has often, 
+perhaps usually, depended on astute clinical 
+observation” 
+
+THOR network
+• The THOR network collects data occupational diseases, work
+related ill health and sickness absence, in order
+• To determine trends on occupational disease over time
+• Identify emerging issues
+• Established in 1989
+• THOR database holds ~130,000 cases of work-related
+diseases
+THOR
+The Health & Occupation Research network
+EPIDERM
+1993 - present
+Occupational Skin Surveillance
+Dermatologists
+SWORD
+1989 - present
+Surveillance of Work-related 
+and Occupational Respiratory Disease
+Chest Physicians
+OPRA
+1996 - present
+Occupational Physicians Reporting Activity
+Occupational Physicians
+THOR-GP
+2005 - present
+THOR in General Practice
+General Practitioners
+Number of reporters SWORD EPIDERM OPRA THOR-GP
+2024
+(core, sample)
+339
+(31, 308)
+100
+(17, 83)
+140
+(17, 123)
+108
+(0, 108)
+Number of cases SWORD EPIDERM OPRA THOR-GP
+Cases – Actual
+(Estimated)
+221
+(475)
+63
+(262)
+96
+(789)
+6
+Diagnoses – Actual
+(Estimated)
+244
+(519)
+68
+(299)
+129
+(1041)
+7
+
+THOR reporting
+➢ Physicians participate on either a monthly basis (core reporters) or for one 
+randomly selected month per year (sample reporters)
+➢ Report cases seen during their usual clinical practice that they believe to have been 
+‘caused or aggravated by work’
+➢ Reporting online using REDCAP
+➢ Data collection includes
+– Demographic information
+– Employment - occupation & industry
+– Suspected causal agent/task/event
+– Sickness absence (GPs)
+– Patient referrals (GPs)
+
+Work-Related Stress reporting in THOR
+7
+
+OPRA data 
+relative contribution by diagnostic 
+category and year
+8
+0%
+10%
+20%
+30%
+40%
+50%
+60%
+70%
+80%
+90%
+100%
+1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024
+Chest Skin Musculoskeleteal Audiological Mental ill-health Other
+Trends in Work-Related Stress in 
+OPRA
+9
+
+Mental-ill Health Occupations
+10%
+31%
+16%
+18%
+3%
+9%
+5%
+4%
+5%
+0% 5% 10% 15% 20% 25% 30% 35%
+Managers, directors and senior…
+Professional occupations
+Associate professional and…
+Administrative and secretarial…
+Skilled trades occupations
+Caring, leisure and other service…
+Sales and customer service…
+Process, plant and machine…
+Elementary occupations
+Occupations
+Nurses – 9%
+Teachers – 5%
+Other administrative occupations n.e.c –
+4%
+Medical practitioners – 4%
+Local government administrative 
+occupations – 3%
+Relative trends of reported Management 
+Standard domains 
+11
+HSE Management standards (introduced 2004)
+Demands – this includes issues such as workload, 
+work patterns and the work environment
+Control – how much say the person has in the way 
+they do their work
+Support – this includes the encouragement, 
+sponsorship and resources provided by the 
+organisation, line management and colleagues
+Relationships – this includes promoting positive 
+working to avoid conflict and dealing with 
+unacceptable behaviour
+Role – whether people understand their role within 
+the organisation and whether the organisation 
+ensures that they do not have conflicting roles
+Change – how organisational change (large or small) is 
+managed and communicated in the organisation
+
+Summary
+• THOR / OPRA reporting confirms the epidemic of work-related stress 
+and mental ill health
+• Strong increase in WRS in early 2000, after 2004 the trends plateaued  
+and evidence of reduction in reporting 
+• Data were only presented up to 2019 due to uncertainties provided 
+by the pandemic
+• Most frequently reported issues are related to excessive demands, 
+and problems in relationships at work (with ~20% reported WRS case 
+not linked to any of the MS domains)
+12
+SWORD data in action: silicosis 
+13
+ILD (pneumoconiosis) caused by 
+inhaling respirable crystalline silica 
+(RCS)
+Crystalline silica (free silicon 
+dioxide) is most abundant 
+mineral in Earth’s crust
+
+Silicosis cases reported to SWORD
+1996 - 2024
+Reporting period 1996 – 2017 2018 – 2024
+N 203 112
+Mean cases per year, n (SD) 9.3 (3.6) 16.3 (7.7)
+Age, years (range) 61.4 (24-89) 55.5 (24-89)
+Sex, male (%) 197 (97) 108 (95)
+Silicosis cases –
+by industry and age
+
+Artificial or engineered stone
+• Used in kitchens and bathroom surface 
+fabrication, fire surrounds
+• Composite made from crushed rock or 
+stone or quartz powder
+• Bonded with a resin or cement +/-
+pigments.
+• AKA ‘quartz’
+• brand names include Silestone, 
+Caezarstone.
+May have RCS content (>90%).
+
+Case reported to SWORD related to 
+working with Engineered Stone
+17
+
+Silicosis reporting in SWORD
+• Silicosis continues to be an important occupational health problem 
+(and is underreported)
+• Increase in silicosis cases in worktop fabricators over the last 2 years 
+(partly because physicians are encouraging the colleagues of those with silicosis to be examined)
+• Mean age of reported cases has declined, with cases with age <35 
+reported (stonemasons and worktop fabricators)
+18
+Summary
+• THOR reporting scheme provides a unique data source of medically verified 
+cases of work-related diseases in the UK
+• Data is used to 
+• Inform HSE annual statistics
+• Determine trends in disease cases over time and by agent, sector and 
+industry
+• Identify sentinel cases (cases of interest)
+• Reporting declined during the COVID pandemic and working hard to get back 
+up to pre-pandemic levels.
+Acknowledgements
+• All current and former reporters
+• THOR Team 
+• Prof Raymond Agius and all former THOR team members and 
+collaborators
+• HSE for funding SWORD and EPIDERM

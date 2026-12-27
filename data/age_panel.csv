@@ -1,0 +1,463 @@
+series,diagnosis,sex,age_bin,proportion
+sword,Asthma,Female,16-25,0.12
+sword,Asthma,Female,25-34,0.21
+sword,Asthma,Female,35-44,0.19
+sword,Asthma,Female,45-54,0.21
+sword,Asthma,Female,55-64,0.24
+sword,Asthma,Female,65+,0.02
+sword,Asthma,Female,Age missing,0.0
+sword,Inhalation accidents,Female,16-25,0.0
+sword,Inhalation accidents,Female,25-34,0.0
+sword,Inhalation accidents,Female,35-44,0.33
+sword,Inhalation accidents,Female,45-54,0.33
+sword,Inhalation accidents,Female,55-64,0.0
+sword,Inhalation accidents,Female,65+,0.33
+sword,Inhalation accidents,Female,Age missing,0.0
+sword,Hypersensitivity pneumonitis,Female,16-25,0.02
+sword,Hypersensitivity pneumonitis,Female,25-34,0.02
+sword,Hypersensitivity pneumonitis,Female,35-44,0.02
+sword,Hypersensitivity pneumonitis,Female,45-54,0.43
+sword,Hypersensitivity pneumonitis,Female,55-64,0.17
+sword,Hypersensitivity pneumonitis,Female,65+,0.33
+sword,Hypersensitivity pneumonitis,Female,Age missing,0.0
+sword,Bronchitis/emphysema (COPD),Female,16-25,0.0
+sword,Bronchitis/emphysema (COPD),Female,25-34,0.0
+sword,Bronchitis/emphysema (COPD),Female,35-44,0.0
+sword,Bronchitis/emphysema (COPD),Female,45-54,0.0
+sword,Bronchitis/emphysema (COPD),Female,55-64,0.0
+sword,Bronchitis/emphysema (COPD),Female,65+,1.0
+sword,Bronchitis/emphysema (COPD),Female,Age missing,0.0
+sword,Infectious disease,Female,16-25,0.0
+sword,Infectious disease,Female,25-34,0.0
+sword,Infectious disease,Female,35-44,0.0
+sword,Infectious disease,Female,45-54,0.5
+sword,Infectious disease,Female,55-64,0.0
+sword,Infectious disease,Female,65+,0.5
+sword,Infectious disease,Female,Age missing,0.0
+sword,Non-malignant pleural disease,Female,16-25,0.0
+sword,Non-malignant pleural disease,Female,25-34,0.0
+sword,Non-malignant pleural disease,Female,35-44,0.0
+sword,Non-malignant pleural disease,Female,45-54,0.0
+sword,Non-malignant pleural disease,Female,55-64,0.23
+sword,Non-malignant pleural disease,Female,65+,0.77
+sword,Non-malignant pleural disease,Female,Age missing,0.0
+sword,Mesothelioma,Female,16-25,0.0
+sword,Mesothelioma,Female,25-34,0.01
+sword,Mesothelioma,Female,35-44,0.0
+sword,Mesothelioma,Female,45-54,0.0
+sword,Mesothelioma,Female,55-64,0.15
+sword,Mesothelioma,Female,65+,0.84
+sword,Mesothelioma,Female,Age missing,0.0
+sword,Lung cancer,Female,16-25,0.0
+sword,Lung cancer,Female,25-34,0.0
+sword,Lung cancer,Female,35-44,0.0
+sword,Lung cancer,Female,45-54,0.0
+sword,Lung cancer,Female,55-64,0.0
+sword,Lung cancer,Female,65+,1.0
+sword,Lung cancer,Female,Age missing,0.0
+sword,Pneumoconiosis,Female,16-25,0.0
+sword,Pneumoconiosis,Female,25-34,0.0
+sword,Pneumoconiosis,Female,35-44,0.0
+sword,Pneumoconiosis,Female,45-54,0.0
+sword,Pneumoconiosis,Female,55-64,0.12
+sword,Pneumoconiosis,Female,65+,0.85
+sword,Pneumoconiosis,Female,Age missing,0.04
+sword,Other respiratory disease,Female,16-25,0.22
+sword,Other respiratory disease,Female,25-34,0.38
+sword,Other respiratory disease,Female,35-44,0.11
+sword,Other respiratory disease,Female,45-54,0.18
+sword,Other respiratory disease,Female,55-64,0.08
+sword,Other respiratory disease,Female,65+,0.02
+sword,Other respiratory disease,Female,Age missing,0.0
+sword,Total number of diagnoses,Female,16-25,0.1
+sword,Total number of diagnoses,Female,25-34,0.18
+sword,Total number of diagnoses,Female,35-44,0.14
+sword,Total number of diagnoses,Female,45-54,0.17
+sword,Total number of diagnoses,Female,55-64,0.21
+sword,Total number of diagnoses,Female,65+,0.21
+sword,Total number of diagnoses,Female,Age missing,0.0
+sword,Total number of individuals,Female,16-25,0.08
+sword,Total number of individuals,Female,25-34,0.14
+sword,Total number of individuals,Female,35-44,0.09
+sword,Total number of individuals,Female,45-54,0.14
+sword,Total number of individuals,Female,55-64,0.18
+sword,Total number of individuals,Female,65+,0.36
+sword,Total number of individuals,Female,Age missing,0.0
+sword,Asthma,Male,16-25,0.03
+sword,Asthma,Male,25-34,0.16
+sword,Asthma,Male,35-44,0.16
+sword,Asthma,Male,45-54,0.27
+sword,Asthma,Male,55-64,0.3
+sword,Asthma,Male,65+,0.06
+sword,Asthma,Male,Age missing,0.02
+sword,Inhalation accidents,Male,16-25,0.0
+sword,Inhalation accidents,Male,25-34,0.61
+sword,Inhalation accidents,Male,35-44,0.25
+sword,Inhalation accidents,Male,45-54,0.03
+sword,Inhalation accidents,Male,55-64,0.07
+sword,Inhalation accidents,Male,65+,0.03
+sword,Inhalation accidents,Male,Age missing,0.0
+sword,Hypersensitivity pneumonitis,Male,16-25,0.0
+sword,Hypersensitivity pneumonitis,Male,25-34,0.01
+sword,Hypersensitivity pneumonitis,Male,35-44,0.11
+sword,Hypersensitivity pneumonitis,Male,45-54,0.16
+sword,Hypersensitivity pneumonitis,Male,55-64,0.4
+sword,Hypersensitivity pneumonitis,Male,65+,0.32
+sword,Hypersensitivity pneumonitis,Male,Age missing,0.0
+sword,Bronchitis/emphysema (COPD),Male,16-25,0.0
+sword,Bronchitis/emphysema (COPD),Male,25-34,0.01
+sword,Bronchitis/emphysema (COPD),Male,35-44,0.02
+sword,Bronchitis/emphysema (COPD),Male,45-54,0.04
+sword,Bronchitis/emphysema (COPD),Male,55-64,0.19
+sword,Bronchitis/emphysema (COPD),Male,65+,0.74
+sword,Bronchitis/emphysema (COPD),Male,Age missing,0.0
+sword,Infectious disease,Male,16-25,0.0
+sword,Infectious disease,Male,25-34,0.0
+sword,Infectious disease,Male,35-44,0.06
+sword,Infectious disease,Male,45-54,0.81
+sword,Infectious disease,Male,55-64,0.13
+sword,Infectious disease,Male,65+,0.0
+sword,Infectious disease,Male,Age missing,0.0
+sword,Non-malignant pleural disease,Male,16-25,0.0
+sword,Non-malignant pleural disease,Male,25-34,0.0
+sword,Non-malignant pleural disease,Male,35-44,0.0
+sword,Non-malignant pleural disease,Male,45-54,0.01
+sword,Non-malignant pleural disease,Male,55-64,0.11
+sword,Non-malignant pleural disease,Male,65+,0.87
+sword,Non-malignant pleural disease,Male,Age missing,0.02
+sword,Mesothelioma,Male,16-25,0.0
+sword,Mesothelioma,Male,25-34,0.0
+sword,Mesothelioma,Male,35-44,0.0
+sword,Mesothelioma,Male,45-54,0.01
+sword,Mesothelioma,Male,55-64,0.04
+sword,Mesothelioma,Male,65+,0.95
+sword,Mesothelioma,Male,Age missing,0.01
+sword,Lung cancer,Male,16-25,0.0
+sword,Lung cancer,Male,25-34,0.0
+sword,Lung cancer,Male,35-44,0.0
+sword,Lung cancer,Male,45-54,0.0
+sword,Lung cancer,Male,55-64,0.05
+sword,Lung cancer,Male,65+,0.95
+sword,Lung cancer,Male,Age missing,0.0
+sword,Pneumoconiosis,Male,16-25,0.0
+sword,Pneumoconiosis,Male,25-34,0.01
+sword,Pneumoconiosis,Male,35-44,0.04
+sword,Pneumoconiosis,Male,45-54,0.06
+sword,Pneumoconiosis,Male,55-64,0.07
+sword,Pneumoconiosis,Male,65+,0.81
+sword,Pneumoconiosis,Male,Age missing,0.01
+sword,Other respiratory disease,Male,16-25,0.03
+sword,Other respiratory disease,Male,25-34,0.11
+sword,Other respiratory disease,Male,35-44,0.18
+sword,Other respiratory disease,Male,45-54,0.11
+sword,Other respiratory disease,Male,55-64,0.25
+sword,Other respiratory disease,Male,65+,0.32
+sword,Other respiratory disease,Male,Age missing,0.0
+sword,Total number of diagnoses,Male,16-25,0.01
+sword,Total number of diagnoses,Male,25-34,0.05
+sword,Total number of diagnoses,Male,35-44,0.06
+sword,Total number of diagnoses,Male,45-54,0.09
+sword,Total number of diagnoses,Male,55-64,0.15
+sword,Total number of diagnoses,Male,65+,0.64
+sword,Total number of diagnoses,Male,Age missing,0.01
+sword,Total number of individuals,Male,16-25,0.0
+sword,Total number of individuals,Male,25-34,0.03
+sword,Total number of individuals,Male,35-44,0.04
+sword,Total number of individuals,Male,45-54,0.06
+sword,Total number of individuals,Male,55-64,0.12
+sword,Total number of individuals,Male,65+,0.74
+sword,Total number of individuals,Male,Age missing,0.01
+sword,Asthma,Total,16-25,0.06
+sword,Asthma,Total,25-34,0.17
+sword,Asthma,Total,35-44,0.17
+sword,Asthma,Total,45-54,0.25
+sword,Asthma,Total,55-64,0.29
+sword,Asthma,Total,65+,0.05
+sword,Asthma,Total,Age missing,0.01
+sword,Inhalation accidents,Total,16-25,0.0
+sword,Inhalation accidents,Total,25-34,0.59
+sword,Inhalation accidents,Total,35-44,0.26
+sword,Inhalation accidents,Total,45-54,0.04
+sword,Inhalation accidents,Total,55-64,0.07
+sword,Inhalation accidents,Total,65+,0.04
+sword,Inhalation accidents,Total,Age missing,0.0
+sword,Hypersensitivity pneumonitis,Total,16-25,0.01
+sword,Hypersensitivity pneumonitis,Total,25-34,0.02
+sword,Hypersensitivity pneumonitis,Total,35-44,0.09
+sword,Hypersensitivity pneumonitis,Total,45-54,0.22
+sword,Hypersensitivity pneumonitis,Total,55-64,0.35
+sword,Hypersensitivity pneumonitis,Total,65+,0.32
+sword,Hypersensitivity pneumonitis,Total,Age missing,0.0
+sword,Bronchitis/emphysema (COPD),Total,16-25,0.0
+sword,Bronchitis/emphysema (COPD),Total,25-34,0.01
+sword,Bronchitis/emphysema (COPD),Total,35-44,0.02
+sword,Bronchitis/emphysema (COPD),Total,45-54,0.04
+sword,Bronchitis/emphysema (COPD),Total,55-64,0.19
+sword,Bronchitis/emphysema (COPD),Total,65+,0.74
+sword,Bronchitis/emphysema (COPD),Total,Age missing,0.0
+sword,Infectious disease,Total,16-25,0.0
+sword,Infectious disease,Total,25-34,0.0
+sword,Infectious disease,Total,35-44,0.06
+sword,Infectious disease,Total,45-54,0.77
+sword,Infectious disease,Total,55-64,0.11
+sword,Infectious disease,Total,65+,0.06
+sword,Infectious disease,Total,Age missing,0.0
+sword,Non-malignant pleural disease,Total,16-25,0.0
+sword,Non-malignant pleural disease,Total,25-34,0.0
+sword,Non-malignant pleural disease,Total,35-44,0.0
+sword,Non-malignant pleural disease,Total,45-54,0.01
+sword,Non-malignant pleural disease,Total,55-64,0.11
+sword,Non-malignant pleural disease,Total,65+,0.86
+sword,Non-malignant pleural disease,Total,Age missing,0.02
+sword,Mesothelioma,Total,16-25,0.0
+sword,Mesothelioma,Total,25-34,0.0
+sword,Mesothelioma,Total,35-44,0.0
+sword,Mesothelioma,Total,45-54,0.01
+sword,Mesothelioma,Total,55-64,0.05
+sword,Mesothelioma,Total,65+,0.94
+sword,Mesothelioma,Total,Age missing,0.01
+sword,Lung cancer,Total,16-25,0.0
+sword,Lung cancer,Total,25-34,0.0
+sword,Lung cancer,Total,35-44,0.0
+sword,Lung cancer,Total,45-54,0.0
+sword,Lung cancer,Total,55-64,0.05
+sword,Lung cancer,Total,65+,0.95
+sword,Lung cancer,Total,Age missing,0.0
+sword,Pneumoconiosis,Total,16-25,0.0
+sword,Pneumoconiosis,Total,25-34,0.01
+sword,Pneumoconiosis,Total,35-44,0.04
+sword,Pneumoconiosis,Total,45-54,0.06
+sword,Pneumoconiosis,Total,55-64,0.07
+sword,Pneumoconiosis,Total,65+,0.81
+sword,Pneumoconiosis,Total,Age missing,0.01
+sword,Other respiratory disease,Total,16-25,0.08
+sword,Other respiratory disease,Total,25-34,0.19
+sword,Other respiratory disease,Total,35-44,0.16
+sword,Other respiratory disease,Total,45-54,0.13
+sword,Other respiratory disease,Total,55-64,0.21
+sword,Other respiratory disease,Total,65+,0.24
+sword,Other respiratory disease,Total,Age missing,0.0
+sword,Total number of diagnoses,Total,16-25,0.02
+sword,Total number of diagnoses,Total,25-34,0.07
+sword,Total number of diagnoses,Total,35-44,0.07
+sword,Total number of diagnoses,Total,45-54,0.1
+sword,Total number of diagnoses,Total,55-64,0.15
+sword,Total number of diagnoses,Total,65+,0.58
+sword,Total number of diagnoses,Total,Age missing,0.01
+sword,Total number of individuals,Total,16-25,0.01
+sword,Total number of individuals,Total,25-34,0.04
+sword,Total number of individuals,Total,35-44,0.04
+sword,Total number of individuals,Total,45-54,0.07
+sword,Total number of individuals,Total,55-64,0.13
+sword,Total number of individuals,Total,65+,0.7
+sword,Total number of individuals,Total,Age missing,0.01
+epiderm,Contact dermatitis,Female,16-25,0.25
+epiderm,Contact dermatitis,Female,25-34,0.3
+epiderm,Contact dermatitis,Female,35-44,0.16
+epiderm,Contact dermatitis,Female,45-54,0.17
+epiderm,Contact dermatitis,Female,55-64,0.09
+epiderm,Contact dermatitis,Female,65+,0.01
+epiderm,Contact dermatitis,Female,Age missing,0.01
+epiderm,Contact urticaria,Female,16-25,0.42
+epiderm,Contact urticaria,Female,25-34,0.27
+epiderm,Contact urticaria,Female,35-44,0.12
+epiderm,Contact urticaria,Female,45-54,0.09
+epiderm,Contact urticaria,Female,55-64,0.0
+epiderm,Contact urticaria,Female,65+,0.0
+epiderm,Contact urticaria,Female,Age missing,0.09
+epiderm,Folliculitis/acne,Female,16-25,0.67
+epiderm,Folliculitis/acne,Female,25-34,0.17
+epiderm,Folliculitis/acne,Female,35-44,0.17
+epiderm,Folliculitis/acne,Female,45-54,0.0
+epiderm,Folliculitis/acne,Female,55-64,0.0
+epiderm,Folliculitis/acne,Female,65+,0.0
+epiderm,Folliculitis/acne,Female,Age missing,0.0
+epiderm,Infective,Female,16-25,0.25
+epiderm,Infective,Female,25-34,0.25
+epiderm,Infective,Female,35-44,0.0
+epiderm,Infective,Female,45-54,0.25
+epiderm,Infective,Female,55-64,0.0
+epiderm,Infective,Female,65+,0.0
+epiderm,Infective,Female,Age missing,0.25
+epiderm,Mechanical – traumatic,Female,16-25,0.67
+epiderm,Mechanical – traumatic,Female,25-34,0.0
+epiderm,Mechanical – traumatic,Female,35-44,0.0
+epiderm,Mechanical – traumatic,Female,45-54,0.33
+epiderm,Mechanical – traumatic,Female,55-64,0.0
+epiderm,Mechanical – traumatic,Female,65+,0.0
+epiderm,Mechanical – traumatic,Female,Age missing,0.0
+epiderm,Nail,Female,16-25,0.25
+epiderm,Nail,Female,25-34,0.25
+epiderm,Nail,Female,35-44,0.25
+epiderm,Nail,Female,45-54,0.25
+epiderm,Nail,Female,55-64,0.0
+epiderm,Nail,Female,65+,0.0
+epiderm,Nail,Female,Age missing,0.0
+epiderm,Neoplasia,Female,16-25,0.0
+epiderm,Neoplasia,Female,25-34,0.0
+epiderm,Neoplasia,Female,35-44,0.0
+epiderm,Neoplasia,Female,45-54,0.2
+epiderm,Neoplasia,Female,55-64,0.2
+epiderm,Neoplasia,Female,65+,0.6
+epiderm,Neoplasia,Female,Age missing,0.0
+epiderm,Other skin disease,Female,16-25,0.09
+epiderm,Other skin disease,Female,25-34,0.27
+epiderm,Other skin disease,Female,35-44,0.09
+epiderm,Other skin disease,Female,45-54,0.18
+epiderm,Other skin disease,Female,55-64,0.18
+epiderm,Other skin disease,Female,65+,0.09
+epiderm,Other skin disease,Female,Age missing,0.09
+epiderm,Total number of diagnoses,Female,16-25,0.26
+epiderm,Total number of diagnoses,Female,25-34,0.29
+epiderm,Total number of diagnoses,Female,35-44,0.16
+epiderm,Total number of diagnoses,Female,45-54,0.17
+epiderm,Total number of diagnoses,Female,55-64,0.09
+epiderm,Total number of diagnoses,Female,65+,0.01
+epiderm,Total number of diagnoses,Female,Age missing,0.01
+epiderm,Total number of individuals,Female,16-25,0.26
+epiderm,Total number of individuals,Female,25-34,0.3
+epiderm,Total number of individuals,Female,35-44,0.16
+epiderm,Total number of individuals,Female,45-54,0.17
+epiderm,Total number of individuals,Female,55-64,0.09
+epiderm,Total number of individuals,Female,65+,0.01
+epiderm,Total number of individuals,Female,Age missing,0.01
+epiderm,Contact dermatitis,Male,16-25,0.13
+epiderm,Contact dermatitis,Male,25-34,0.25
+epiderm,Contact dermatitis,Male,35-44,0.22
+epiderm,Contact dermatitis,Male,45-54,0.19
+epiderm,Contact dermatitis,Male,55-64,0.17
+epiderm,Contact dermatitis,Male,65+,0.04
+epiderm,Contact dermatitis,Male,Age missing,0.0
+epiderm,Contact urticaria,Male,16-25,0.0
+epiderm,Contact urticaria,Male,25-34,0.42
+epiderm,Contact urticaria,Male,35-44,0.42
+epiderm,Contact urticaria,Male,45-54,0.17
+epiderm,Contact urticaria,Male,55-64,0.0
+epiderm,Contact urticaria,Male,65+,0.0
+epiderm,Contact urticaria,Male,Age missing,0.0
+epiderm,Folliculitis/acne,Male,16-25,0.0
+epiderm,Folliculitis/acne,Male,25-34,0.5
+epiderm,Folliculitis/acne,Male,35-44,0.5
+epiderm,Folliculitis/acne,Male,45-54,0.0
+epiderm,Folliculitis/acne,Male,55-64,0.0
+epiderm,Folliculitis/acne,Male,65+,0.0
+epiderm,Folliculitis/acne,Male,Age missing,0.0
+epiderm,Infective,Male,16-25,0.0
+epiderm,Infective,Male,25-34,0.0
+epiderm,Infective,Male,35-44,0.5
+epiderm,Infective,Male,45-54,0.0
+epiderm,Infective,Male,55-64,0.0
+epiderm,Infective,Male,65+,0.5
+epiderm,Infective,Male,Age missing,0.0
+epiderm,Mechanical – traumatic,Male,16-25,0.0
+epiderm,Mechanical – traumatic,Male,25-34,0.17
+epiderm,Mechanical – traumatic,Male,35-44,0.17
+epiderm,Mechanical – traumatic,Male,45-54,0.17
+epiderm,Mechanical – traumatic,Male,55-64,0.33
+epiderm,Mechanical – traumatic,Male,65+,0.17
+epiderm,Mechanical – traumatic,Male,Age missing,0.0
+epiderm,Nail,Male,16-25,0.0
+epiderm,Nail,Male,25-34,0.0
+epiderm,Nail,Male,35-44,0.0
+epiderm,Nail,Male,45-54,1.0
+epiderm,Nail,Male,55-64,0.0
+epiderm,Nail,Male,65+,0.0
+epiderm,Nail,Male,Age missing,0.0
+epiderm,Neoplasia,Male,16-25,0.0
+epiderm,Neoplasia,Male,25-34,0.01
+epiderm,Neoplasia,Male,35-44,0.01
+epiderm,Neoplasia,Male,45-54,0.06
+epiderm,Neoplasia,Male,55-64,0.13
+epiderm,Neoplasia,Male,65+,0.79
+epiderm,Neoplasia,Male,Age missing,0.0
+epiderm,Other skin disease,Male,16-25,0.19
+epiderm,Other skin disease,Male,25-34,0.31
+epiderm,Other skin disease,Male,35-44,0.06
+epiderm,Other skin disease,Male,45-54,0.19
+epiderm,Other skin disease,Male,55-64,0.06
+epiderm,Other skin disease,Male,65+,0.19
+epiderm,Other skin disease,Male,Age missing,0.0
+epiderm,Total number of diagnoses,Male,16-25,0.11
+epiderm,Total number of diagnoses,Male,25-34,0.22
+epiderm,Total number of diagnoses,Male,35-44,0.18
+epiderm,Total number of diagnoses,Male,45-54,0.17
+epiderm,Total number of diagnoses,Male,55-64,0.16
+epiderm,Total number of diagnoses,Male,65+,0.16
+epiderm,Total number of diagnoses,Male,Age missing,0.0
+epiderm,Total number of individuals,Male,16-25,0.11
+epiderm,Total number of individuals,Male,25-34,0.21
+epiderm,Total number of individuals,Male,35-44,0.18
+epiderm,Total number of individuals,Male,45-54,0.16
+epiderm,Total number of individuals,Male,55-64,0.16
+epiderm,Total number of individuals,Male,65+,0.16
+epiderm,Total number of individuals,Male,Age missing,0.0
+epiderm,Contact dermatitis,Total,16-25,0.21
+epiderm,Contact dermatitis,Total,25-34,0.28
+epiderm,Contact dermatitis,Total,35-44,0.18
+epiderm,Contact dermatitis,Total,45-54,0.18
+epiderm,Contact dermatitis,Total,55-64,0.12
+epiderm,Contact dermatitis,Total,65+,0.02
+epiderm,Contact dermatitis,Total,Age missing,0.01
+epiderm,Contact urticaria,Total,16-25,0.31
+epiderm,Contact urticaria,Total,25-34,0.31
+epiderm,Contact urticaria,Total,35-44,0.2
+epiderm,Contact urticaria,Total,45-54,0.11
+epiderm,Contact urticaria,Total,55-64,0.0
+epiderm,Contact urticaria,Total,65+,0.0
+epiderm,Contact urticaria,Total,Age missing,0.07
+epiderm,Folliculitis/acne,Total,16-25,0.5
+epiderm,Folliculitis/acne,Total,25-34,0.25
+epiderm,Folliculitis/acne,Total,35-44,0.25
+epiderm,Folliculitis/acne,Total,45-54,0.0
+epiderm,Folliculitis/acne,Total,55-64,0.0
+epiderm,Folliculitis/acne,Total,65+,0.0
+epiderm,Folliculitis/acne,Total,Age missing,0.0
+epiderm,Infective,Total,16-25,0.17
+epiderm,Infective,Total,25-34,0.17
+epiderm,Infective,Total,35-44,0.17
+epiderm,Infective,Total,45-54,0.17
+epiderm,Infective,Total,55-64,0.0
+epiderm,Infective,Total,65+,0.17
+epiderm,Infective,Total,Age missing,0.17
+epiderm,Mechanical – traumatic,Total,16-25,0.22
+epiderm,Mechanical – traumatic,Total,25-34,0.11
+epiderm,Mechanical – traumatic,Total,35-44,0.11
+epiderm,Mechanical – traumatic,Total,45-54,0.22
+epiderm,Mechanical – traumatic,Total,55-64,0.22
+epiderm,Mechanical – traumatic,Total,65+,0.11
+epiderm,Mechanical – traumatic,Total,Age missing,0.0
+epiderm,Nail,Total,16-25,0.2
+epiderm,Nail,Total,25-34,0.2
+epiderm,Nail,Total,35-44,0.2
+epiderm,Nail,Total,45-54,0.4
+epiderm,Nail,Total,55-64,0.0
+epiderm,Nail,Total,65+,0.0
+epiderm,Nail,Total,Age missing,0.0
+epiderm,Neoplasia,Total,16-25,0.0
+epiderm,Neoplasia,Total,25-34,0.01
+epiderm,Neoplasia,Total,35-44,0.01
+epiderm,Neoplasia,Total,45-54,0.06
+epiderm,Neoplasia,Total,55-64,0.14
+epiderm,Neoplasia,Total,65+,0.78
+epiderm,Neoplasia,Total,Age missing,0.0
+epiderm,Other skin disease,Total,16-25,0.15
+epiderm,Other skin disease,Total,25-34,0.3
+epiderm,Other skin disease,Total,35-44,0.07
+epiderm,Other skin disease,Total,45-54,0.19
+epiderm,Other skin disease,Total,55-64,0.11
+epiderm,Other skin disease,Total,65+,0.15
+epiderm,Other skin disease,Total,Age missing,0.04
+epiderm,Total number of diagnoses,Total,16-25,0.2
+epiderm,Total number of diagnoses,Total,25-34,0.26
+epiderm,Total number of diagnoses,Total,35-44,0.17
+epiderm,Total number of diagnoses,Total,45-54,0.17
+epiderm,Total number of diagnoses,Total,55-64,0.12
+epiderm,Total number of diagnoses,Total,65+,0.07
+epiderm,Total number of diagnoses,Total,Age missing,0.01
+epiderm,Total number of individuals,Total,16-25,0.2
+epiderm,Total number of individuals,Total,25-34,0.26
+epiderm,Total number of individuals,Total,35-44,0.17
+epiderm,Total number of individuals,Total,45-54,0.17
+epiderm,Total number of individuals,Total,55-64,0.12
+epiderm,Total number of individuals,Total,65+,0.07
+epiderm,Total number of individuals,Total,Age missing,0.01

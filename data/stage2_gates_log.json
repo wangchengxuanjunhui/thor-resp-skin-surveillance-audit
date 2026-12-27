@@ -1,0 +1,70 @@
+{
+ "task": "B-25",
+ "generated": "2026-12-27",
+ "docs": {
+  "分析计划.md": {
+   "writing_check": {
+    "returncode": 0,
+    "tail": "字数: 3891\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+    "passed": true
+   },
+   "gate_text": {
+    "returncode": 0,
+    "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-THOR职业病监测审计\\分析计划.md（4411 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n",
+    "fail": 0,
+    "warn": 0,
+    "passed": true
+   },
+   "writing_gate": {
+    "returncode": 0,
+    "tail": "0  超长句：阶段 2 以四个一级亚类（Asbestosis、Silicosis (Total…\n\n## 被密度门控压掉的项（不报，供知情）\n- 过渡词密度：3 次，0.68/千字 — 未达密度门控\n\n## 段落 AI 率\n- P1 [GREEN] 11.0（59 字）\n- P2 [GREEN] 16.8（123 字）\n- P3 [GREEN] 3.7（11 字）\n- P4 [GREEN] 13.0（241 字）\n- P5 [GREEN] 15.0（110 字）\n- P6 [GREEN] 4.7（14 字）\n- P7 [GREEN] 3.7（11 字）\n- P8 [GREEN] 28.5（143 字）\n- P9 [GREEN] 10.5（42 字）\n- P10 [GREEN] 13.0（124 字）\n- P11 [GREEN] 4.3（13 字）\n- P12 [GREEN] 13.3（70 字）\n- P13 [GREEN] 36.7（43 字）\n- P14 [GREEN] 10.0（73 字）\n- P15 [GREEN] 6.0（18 字）\n- P16 [GREEN] 15.7（38 字）\n- P17 [GREEN] 13.3（75 字）\n- P18 [GREEN] 10.7（86 字）\n- P19 [GREEN] 6.0（109 字）\n- P20 [GREEN] 5.7（17 字）\n- P21 [GREEN] 8.2（48 字）\n- P22 [GREEN] 14.5（111 字）\n- P23 [GREEN] 22.9（112 字）\n- P24 [GREEN] 31.0（53 字）\n- P25 [GREEN] 36.1（96 字）\n- P26 [GREEN] 8.5（94 字）\n- P27 [GREEN] 17.5（51 字）\n- P28 [GREEN] 4.0（12 字）\n- P29 [GREEN] 6.0（18 字）\n- P30 [GREEN] 16.0（121 字）\n- P31 [GREEN] 23.9（80 字）\n- P32 [GREEN] 12.5（82 字）\n- P33 [GREEN] 6.0（67 字）\n- P34 [GREEN] 12.5（92 字）\n- P35 [GREEN] 4.5（60 字）\n- P36 [GREEN] 14.4（69 字）\n- P37 [GREEN] 15.5（88 字）\n- P38 [GREEN] 6.7（20 字）\n- P39 [GREEN] 6.7（20 字）\n- P40 [GREEN] 23.0（69 字）\n- P41 [GREEN] 6.7（20 字）\n- P42 [GREEN] 13.9（25 字）\n- P43 [GREEN] 10.0（34 字）\n- P44 [GREEN] 13.9（43 字）\n- P45 [GREEN] 10.7（35 字）\n- P46 [GREEN] 10.8（41 字）\n- P47 [GREEN] 10.0（49 字）\n- P48 [GREEN] 10.0（43 字）\n- P49 [GREEN] 7.0（21 字）\n- P50 [GREEN] 10.8（39 字）\n- P51 [GREEN] 12.2（45 字）\n- P52 [GREEN] 12.3（47 字）\n- P53 [GREEN] 12.5（54 字）\n- P54 [GREEN] 10.0（52 字）\n- P55 [GREEN] 20.5（59 字）\n- P56 [GREEN] 5.7（17 字）\n- P57 [GREEN] 7.0（21 字）\n- P58 [GREEN] 7.3（22 字）\n- P59 [GREEN] 7.0（21 字）\n- P60 [GREEN] 18.0（34 字）\n- P61 [GREEN] 7.8（62 字）\n- P62 [GREEN] 4.0（12 字）\n- P63 [GREEN] 16.3（27 字）\n- P64 [GREEN] 16.0（86 字）\n- P65 [GREEN] 10.9（34 字）\n- P66 [GREEN] 10.7（33 字）\n- P67 [GREEN] 6.7（20 字）\n- P68 [GREEN] 5.0（15 字）\n- P69 [GREEN] 10.6（32 字）\n- P70 [GREEN] 20.0（83 字）\n- P71 [GREEN] 6.0（18 字）\n- P72 [GREEN] 11.5（206 字）\n- P73 [GREEN] 2.7（8 字）\n- P74 [GREEN] 12.5（166 字）\n\n\n============================================================\n\n",
+    "ai_rate": 48.0,
+    "verdict": "PASS",
+    "passed": true
+   }
+  },
+  "数据字典.md": {
+   "writing_check": {
+    "returncode": 0,
+    "tail": "字数: 6565\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+    "passed": true
+   },
+   "gate_text": {
+    "returncode": 0,
+    "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-THOR职业病监测审计\\数据字典.md（7582 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n",
+    "fail": 0,
+    "warn": 0,
+    "passed": true
+   },
+   "writing_gate": {
+    "returncode": 0,
+    "tail": "- P57 [GREEN] 6.7（20 字）\n- P58 [GREEN] 23.0（65 字）\n- P59 [GREEN] 23.0（73 字）\n- P60 [GREEN] 33.0（48 字）\n- P61 [GREEN] 28.0（53 字）\n- P62 [GREEN] 14.5（68 字）\n- P63 [GREEN] 23.0（70 字）\n- P64 [GREEN] 23.0（130 字）\n- P65 [GREEN] 23.0（68 字）\n- P66 [GREEN] 44.7（37 字）\n- P67 [GREEN] 10.6（28 字）\n- P68 [GREEN] 3.7（11 字）\n- P69 [GREEN] 31.6（59 字）\n- P70 [GREEN] 30.5（149 字）\n- P71 [GREEN] 23.0（51 字）\n- P72 [GREEN] 23.0（48 字）\n- P73 [GREEN] 3.7（41 字）\n- P74 [GREEN] 0.0（31 字）\n- P75 [GREEN] 8.7（26 字）\n- P76 [GREEN] 10.0（38 字）\n- P77 [GREEN] 24.8（36 字）\n- P78 [GREEN] 10.0（36 字）\n- P79 [GREEN] 1.0（70 字）\n- P80 [GREEN] 23.0（69 字）\n- P81 [GREEN] 6.0（86 字）\n- P82 [GREEN] 16.4（104 字）\n- P83 [GREEN] 44.7（34 字）\n- P84 [GREEN] 3.7（11 字）\n- P85 [GREEN] 9.3（28 字）\n- P86 [GREEN] 18.0（38 字）\n- P87 [GREEN] 9.7（29 字）\n- P88 [GREEN] 23.0（77 字）\n- P89 [GREEN] 7.0（21 字）\n- P90 [GREEN] 10.0（41 字）\n- P91 [GREEN] 6.0（18 字）\n- P92 [GREEN] 19.5（60 字）\n- P93 [GREEN] 34.2（28 字）\n- P94 [GREEN] 3.7（11 字）\n- P95 [GREEN] 9.3（28 字）\n- P96 [GREEN] 6.3（19 字）\n- P97 [GREEN] 9.7（29 字）\n- P98 [GREEN] 23.0（59 字）\n- P99 [GREEN] 29.5（44 字）\n- P100 [GREEN] 44.7（38 字）\n- P101 [GREEN] 3.7（11 字）\n- P102 [GREEN] 4.7（14 字）\n- P103 [GREEN] 7.3（22 字）\n- P104 [GREEN] 5.0（15 字）\n- P105 [GREEN] 9.7（29 字）\n- P106 [GREEN] 9.3（28 字）\n- P107 [GREEN] 8.0（24 字）\n- P108 [GREEN] 9.7（29 字）\n- P109 [GREEN] 8.3（25 字）\n- P110 [GREEN] 24.0（133 字）\n- P111 [GREEN] 9.3（28 字）\n- P112 [GREEN] 12.5（94 字）\n- P113 [GREEN] 4.3（13 字）\n- P114 [GREEN] 20.5（69 字）\n- P115 [GREEN] 29.0（268 字）\n- P116 [GREEN] 19.0（205 字）\n- P117 [GREEN] 23.0（92 字）\n- P118 [GREEN] 24.0（107 字）\n- P119 [GREEN] 3.7（11 字）\n- P120 [GREEN] 20.7（45 字）\n- P121 [GREEN] 8.0（73 字）\n- P122 [GREEN] 4.9（77 字）\n- P123 [GREEN] 36.2（64 字）\n- P124 [GREEN] 11.3（47 字）\n- P125 [GREEN] 9.9（60 字）\n- P126 [GREEN] 22.5（137 字）\n- P127 [GREEN] 3.3（10 字）\n- P128 [GREEN] 13.0（92 字）\n- P129 [GREEN] 13.0（97 字）\n- P130 [GREEN] 13.0（105 字）\n- P131 [GREEN] 13.0（92 字）\n- P132 [GREEN] 13.0（76 字）\n- P133 [GREEN] 32.9（32 字）\n\n\n============================================================\n\n",
+    "ai_rate": 49.6,
+    "verdict": "PASS",
+    "passed": true
+   }
+  },
+  "结果.md": {
+   "writing_check": {
+    "returncode": 0,
+    "tail": "字数: 15356\n引号对数: 2\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+    "passed": true
+   },
+   "gate_text": {
+    "returncode": 0,
+    "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-THOR职业病监测审计\\结果.md（18613 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n",
+    "fail": 0,
+    "warn": 0,
+    "passed": true
+   },
+   "writing_gate": {
+    "returncode": 0,
+    "tail": "[GREEN] 19.7（208 字）\n- P152 [GREEN] 8.0（24 字）\n- P153 [GREEN] 10.0（41 字）\n- P154 [GREEN] 22.6（102 字）\n- P155 [GREEN] 19.5（102 字）\n- P156 [GREEN] 9.0（131 字）\n- P157 [GREEN] 14.5（91 字）\n- P158 [GREEN] 6.7（20 字）\n- P159 [GREEN] 5.0（15 字）\n- P160 [GREEN] 24.5（173 字）\n- P161 [GREEN] 11.0（166 字）\n- P162 [GREEN] 14.0（88 字）\n- P163 [GREEN] 17.0（119 字）\n- P164 [GREEN] 11.3（70 字）\n- P165 [GREEN] 12.5（95 字）\n- P166 [GREEN] 5.7（17 字）\n- P167 [GREEN] 6.3（19 字）\n- P168 [GREEN] 16.0（100 字）\n- P169 [GREEN] 21.0（125 字）\n- P170 [GREEN] 41.0（115 字）\n- P171 [GREEN] 19.5（123 字）\n- P172 [GREEN] 11.0（62 字）\n- P173 [GREEN] 21.0（129 字）\n- P174 [GREEN] 9.5（71 字）\n- P175 [GREEN] 5.0（15 字）\n- P176 [GREEN] 9.7（29 字）\n- P177 [GREEN] 10.0（51 字）\n- P178 [GREEN] 10.0（51 字）\n- P179 [GREEN] 15.0（83 字）\n- P180 [GREEN] 10.0（60 字）\n- P181 [GREEN] 21.0（68 字）\n- P182 [GREEN] 10.0（52 字）\n- P183 [GREEN] 10.0（71 字）\n- P184 [GREEN] 10.0（66 字）\n- P185 [GREEN] 10.0（71 字）\n- P186 [GREEN] 10.0（51 字）\n- P187 [GREEN] 10.0（57 字）\n- P188 [GREEN] 20.0（297 字）\n- P189 [GREEN] 5.0（15 字）\n- P190 [GREEN] 8.0（24 字）\n- P191 [GREEN] 9.5（434 字）\n- P192 [GREEN] 8.3（25 字）\n- P193 [GREEN] 7.9（393 字）\n- P194 [GREEN] 8.0（24 字）\n- P195 [GREEN] 17.0（252 字）\n- P196 [GREEN] 10.0（37 字）\n- P197 [GREEN] 6.6（448 字）\n- P198 [GREEN] 10.0（40 字）\n- P199 [GREEN] 18.2（271 字）\n- P200 [GREEN] 7.0（21 字）\n- P201 [GREEN] 3.7（11 字）\n- P202 [GREEN] 4.3（13 字）\n- P203 [GREEN] 11.0（57 字）\n- P204 [GREEN] 12.2（45 字）\n- P205 [GREEN] 11.5（30 字）\n- P206 [GREEN] 8.0（24 字）\n- P207 [GREEN] 8.0（24 字）\n- P208 [GREEN] 10.8（38 字）\n- P209 [GREEN] 8.0（24 字）\n- P210 [GREEN] 5.3（16 字）\n- P211 [GREEN] 10.0（39 字）\n- P212 [GREEN] 19.0（61 字）\n- P213 [GREEN] 11.0（52 字）\n- P214 [GREEN] 11.0（73 字）\n- P215 [GREEN] 11.0（52 字）\n- P216 [GREEN] 10.2（29 字）\n- P217 [GREEN] 10.0（37 字）\n- P218 [GREEN] 11.0（51 字）\n- P219 [GREEN] 13.0（76 字）\n- P220 [GREEN] 4.0（12 字）\n- P221 [GREEN] 23.0（76 字）\n- P222 [GREEN] 23.0（52 字）\n- P223 [GREEN] 16.0（63 字）\n- P224 [GREEN] 10.0（47 字）\n- P225 [GREEN] 1.0（76 字）\n\n\n============================================================\n\n",
+    "ai_rate": 38.6,
+    "verdict": "PASS",
+    "passed": true
+   }
+  }
+ },
+ "all_passed": true
+}

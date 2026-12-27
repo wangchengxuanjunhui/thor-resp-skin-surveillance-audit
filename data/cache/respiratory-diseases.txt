@@ -1,0 +1,394 @@
+ 
+Occupational Lung Disease 
+statistics in Great Britain, 
+2026 
+Data up to March 2026 
+Annual statistics 
+Published 19th November 2026 
+ 
+Occupational Lung Disease statistics in Great Britain, 2026 
+2 
+ 
+ 
+Occupational Lung Disease statistics in Great Britain, 2026 
+3 
+ 
+Table of Contents 
+Occupational Lung Disease Summary 4 
+Introduction 8 
+Data Sources 9 
+Overall scale of occupational lung disease 10 
+Mortality 10 
+Prevalence of self-reported breathing or lung problems 11 
+New cases occurring each year: disease incidence 11 
+Trends 13 
+Mortality 13 
+Self-reported work-related breathing or lung problems 13 
+Trends in incidence based on reporting to THOR 15 
+Causes of self-reported respiratory disease 16 
+References 17 
+Accredited Official Statistics 18 
+ 
+ 
+Occupational Lung Disease statistics in Great Britain, 2026 
+4 
+ 
+Occupational Lung Disease Summary 
+A range of lung diseases can be caused by exposures in the workplace including 
+very serious diseases, such as cancer, pneumoconiosis and Chronic Obstructive 
+Pulmonary Disease (COPD), which can often be fatal. 
+Occupational Lung Diseases typically have a long latency (they take a long time to 
+develop following exposure to the agent that caused them). Therefore, current 
+deaths largely reflect the effect of past working conditions. 
+There are currently an estimated 11,000 occupational lung disease deaths each 
+year linked to past exposures at work (based on death certificates and 
+epidemiological estimation of the effects of occupational exposures). 
+Part of this estimate comprises deaths due to past exposure to asbestos. In 2024 
+there were 2146 mesothelioma deaths (counted directly from national mortality data) 
+and a similar estimated number of asbestos-related lung cancer deaths. 
+Estimates of ‘breathing or lung problems’ caused or made worse by work each year 
+based on the Labour Force Survey (LFS) averaged over the last three years show 
+that there were: 
+• 22,000 new cases each year among those who had worked in the previous 
+year; 
+• 55,000 new or long-standing cases among those who worked in the previous 
+year; and 
+• 127,000 new or long-standing cases among those who have ever worked 
+Occupational Lung Disease statistics in Great Britain, 2026 
+5 
+ 
+Occupational lung disease contributing to estimated current annual deaths 
+ 
+
+Occupational Lung Disease statistics in Great Britain, 2026 
+6 
+ 
+Estimated rate of annual new cases of occupational asthma relative to 2019 
+reported by chest physicians to THOR 
+ 
+Note. Caution is needed in interpreting the trend in incidence beyond 2019 since it 
+is not clear whether the full effects reporting behaviour since the start of the 
+coronavirus pandemic have been taken into account by the statistical model. 
+Mesothelioma in Great Britain: annual actual and predicted deaths 
+ 
+Note. Shaded regions represent 95% confidence intervals. 
+
+Occupational Lung Disease statistics in Great Britain, 2026 
+7 
+ 
+More information about Occupational Lung Disease: 
+More detailed information on asbestos-related disease 
+Work-related asthma in Great Britain 
+Work-related Chronic Obstructive Pulmonary Disease (COPD) in Great Britain 
+Silicosis and coal worker’s pneumoconiosis 
+More detailed information on other occupational lung disease 
+ 
+Occupational Lung Disease statistics in Great Britain, 2026 
+8 
+ 
+Introduction 
+This document gives an overview of the latest statistical evidence about 
+Occupational Lung Disease (OLD) in Great Britain. More detailed statistical 
+commentaries relating to specific diseases are also available. 
+A range of lung diseases can be caused by exposures in the workplace, including: 
+• Respiratory cancers, including lung cancer and mesothelioma 
+• Chronic Obstructive Pulmonary Disease (COPD) 
+• Silicosis, asbestosis and other forms of pneumoconiosis 
+• Occupational asthma 
+• Diffuse pleural thickening and pleural plaques 
+• Hypersensitivity pneumonitis and byssinosis 
+Many of these are serious diseases which can often lead to early mortality or 
+substantial disability. Most are “long-latency” diseases, meaning they start to 
+develop many years after the workplace exposures that caused them or contributed. 
+Some exceptions are occupational asthma, accelerated silicosis and allergic 
+alveolitis which can develop more quickly. 
+Current and recently occurring cases of long-latency diseases are mainly a 
+reflection of past workplace conditions. However, many of the causative agents can 
+still be present in workplaces and thus constitute a potential on-going hazard. 
+Occupational Lung Disease statistics in Great Britain, 2026 
+9 
+ 
+Data Sources 
+Statistics for occupational lung disease can be derived from a number of data 
+sources. No particular source is best for estimating the overall disease burden and 
+time trends in occupational lung disease. A range of data sources can be used to 
+provide evidence about this depending on the particular disease type. 
+The main data sources are as follows: 
+National mortality data (death 
+certificates) 
+Annual deaths from specific diseases known to be 
+strongly associated with certain exposures – for 
+example, mesothelioma (due to asbestos) and 
+pneumoconiosis (due to dusts like silica and coal) 
+Cases reporting by chest 
+physicians within The Health 
+and Occupation Reporting 
+(THOR) network 
+Shorter latency diseases such as asthma and 
+hypersensitivity pneumonitis or where cases can 
+be readily attributed to work on a case-by-case 
+basis 
+Cases assessed for Industrial 
+Injuries Disablement Benefit 
+(IIDB) 
+Diseases arising from circumstances where the 
+link to work is sufficiently strong (using a balance 
+of probabilities argument, or the clinical features 
+of cases) for state-based no-fault compensation 
+to be awarded 
+Self-reporting of ‘breathing or 
+lung problems’ in the Labour 
+Force Survey (LFS) 
+Survey-based measure of the overall scale and 
+trends for the broadest definition of occupational 
+lung disease using self-reports 
+Attributable Fraction (AF) 
+estimation using 
+epidemiological data 
+Diseases for which attributing individual cases to 
+workplace exposures is difficult because they are 
+often caused by both occupational and non-
+occupational factors – for example, many cancers 
+and COPD 
+ 
+Occupational Lung Disease statistics in Great Britain, 2026 
+10 
+ 
+Overall scale of occupational lung 
+disease 
+Mortality 
+Occupational lung diseases are often serious and can lead to early mortality. The 
+table provides a summary of the latest information about the current scale of annual 
+mortality due such diseases. 
+• For some diseases such as mesothelioma, pneumoconiosis, byssinosis, and 
+certain types of hypersensitivity pneumonitis, counts of annual deaths can be 
+obtained from routinely available national mortality records. 
+• For conditions caused by a variety of occupational and non-occupational 
+exposures, such as lung cancer and COPD, annual deaths can be estimated 
+based on Attributable Fractions derived from epidemiological research. 
+Table 1: Estimated current annual mortality from occupational lung diseases 
+in Great Britain 
+Disease Estimated annual 
+deaths 
+Basis for estimate 
+Mesothelioma 2,200 (19%) Annual figure from death 
+certificates 
+Asbestos-related lung cancer 2,200 (19%) Estimated from epidemiological 
+information 
+Lung cancer due to other agents 2,600 (23%) Estimated from epidemiological 
+information 
+COPD 4,000 (36%) Estimated from epidemiological 
+information 
+Other (pneumoconiosis and 
+hypersensitivity pneumonitis) 
+300 (3%) Current annual scale from death 
+certificates 
+Total 11,000 (100%)  
+¹Assuming 97% of male and 82.5% of female mesothelioma deaths attributed to past 
+occupational asbestos exposures 
+²Deaths where these diseases were identified as the underlying cause of death 
+Occupational Lung Disease statistics in Great Britain, 2026 
+11 
+ 
+Prevalence of self-reported breathing or lung problems 
+Although some occupational lung diseases – particularly cancers like mesothelioma 
+and lung cancer – are often rapidly fatal following the onset of symptoms, other 
+diseases such as COPD and asthma may persist and progress over a period of 
+many years. An important source of information that will tend to include cases of 
+these chronic conditions is based on self-reported cases under the category 
+‘breathing or lung problems’ within the Labour Force Survey (LFS). 
+Based on a three-year average from the LFS in 2023/24, 2024/25 and 2025/26: 
+• An estimated 55,000 people who worked in the last 12 months currently have 
+breathing or lung problems they regard as caused or made worse by work 
+(95% Confidence Interval: 42,000 to 68,000) [see Table lfsilltyp ‘Table-1’: 
+www.hse.gov.uk/statistics/assets/docs/lfsilltyp.xlsx] 
+• An estimated 127,000 people who have ever worked currently have breathing 
+or lung problems they regard as caused or made worse by work (95% 
+Confidence Interval:109,000 to 146,000). 
+Here, annual prevalence refers to the number who said they were ill at some point 
+during the previous 12 months. For respiratory diseases this is broadly equivalent to 
+the number currently suffering from such conditions as estimated in each survey 
+year. 
+A limitation of the LFS is that it will tend to identify only those cases of disease 
+where the individuals can make the link between their own ill health and work. 
+Individuals with occupational COPD or cancer may not always recognise their 
+disease as being due to workplace exposures since the role of occupation may be 
+overlooked in light of other common causes such as smoking. 
+New cases occurring each year: disease incidence 
+The LFS also provides information about the incidence of ‘breathing or lung 
+problems’. However, many cases of diseases that are difficult to attribute to 
+occupation – such as COPD – or that are relatively rare in the general population as 
+a whole – such as cancer – may not be identified by this survey. 
+Data based on reporting of individual cases of disease within the THOR and IIDB 
+schemes can provide more detailed information about specific conditions but tend to 
+substantially underestimate the incidence. 
+Occupational Lung Disease statistics in Great Britain, 2026 
+12 
+ 
+Where diseases are usually rapidly fatal, such as mesothelioma and asbestos-
+related lung cancer, annual incidence approximates closely to annual mortality, as 
+set out in Table 1 above. 
+The latest statistics show: 
+• There are currently an estimated 22,000 new cases of breathing and lung 
+problems each year (95% confidence interval: 14,000 – 29,000) where 
+individuals regarded their condition as being caused or made worse by work 
+based on data from the LFS in 2023/24, 2024/25 and 2025/26. [see Table 
+lfsilltyp ‘Table-2’: www.hse.gov.uk/statistics/assets/docs/lfsilltyp.xlsx] 
+• In 2025, there were 504 new cases of occupational respiratory disease 
+recorded by consultant chest physicians within the THOR scheme [See Table 
+THORR01: www.hse.gov.uk/statistics/assets/docs/thorr01.xlsx].This 
+represents a substantial underestimate of the annual incidence: for example, 
+many cases of mesothelioma and asbestos related lung cancer are not 
+referred to chest physicians, and for other diseases, the scheme will tend to 
+identify only the more severe cases that are referred to specialists. 
+• For cases reported to THOR in 2025, 60% of diagnoses were asbestos-
+related conditions (mesothelioma, non-malignant pleural and asbestosis), 
+10% were other long-latency diseases such as lung cancer, non-asbestos 
+related pneumoconiosis and COPD, and 30% were cases of shorter latency 
+disease (such as occupational asthma and hypersensitivity pneumonitis). 
+[See Table THORR01 www.hse.gov.uk/statistics/assets/docs/thorr01.xlsx.] 
+• In 2025, out of the overall IIDB total of 3,695 new cases, there were 3,045 
+new cases of occupational lung diseases assessed for Industrial Injuries 
+Disablement Benefit (IIDB), of which 2,800 (92%) were diseases associated 
+with past asbestos exposure. [See Table IIDB01 
+www.hse.gov.uk/statistics/assets/docs/iidb01.xlsx] 
+More detailed information from the THOR and IIDB schemes are available in the 
+statistical summaries for specific diseases. 
+ 
+Occupational Lung Disease statistics in Great Britain, 2026 
+13 
+ 
+Trends 
+Mortality 
+Overall trends in annual mortality due to occupational respiratory diseases are 
+difficult to assess for a number of reasons. These include the fact that different 
+patterns are evident for different diseases, and because the estimates of the scale 
+of mortality for some diseases using epidemiological information are not sufficiently 
+precise to allow the assessment of year-on year-changes. 
+Recent trends in mortality from long latency disease reflect the effects of changes in 
+exposure in the past. For example, the persisting burden of annual deaths from the 
+asbestos-related cancer mesothelioma and asbestosis is largely a legacy of heavy 
+exposures to asbestos in the 1960s and 1970s (Table MESO01 
+www.hse.gov.uk/statistics/assets/docs/meso01.xlsx and ASIS01 
+www.hse.gov.uk/statistics/assets/docs/asis01.xlsx). 
+In contrast, deaths from coal worker’s pneumoconiosis are now falling. Trends in 
+mortality from work-related COPD overall cannot be assessed with any precision 
+using current evidence about the causes of this disease. 
+Self-reported work-related breathing or lung problems 
+Figure 1 below shows the annual prevalence rates for self-reported work-related 
+breathing or lung problems since 2001/02 for those working in the last 12 months. 
+The rate reduced from around 200 cases per 100,000 workers in the early 2000s, 
+with an estimated 160 cases per 100,000 based on the latest three Labour Force 
+Surveys. This rate averaged over the last three surveys is equivalent to 55,000 
+prevalent cases (95% Confidence Interval: 42,000 to 68,000). 
+Occupational Lung Disease statistics in Great Britain, 2026 
+14 
+ 
+Figure 1: Self-reported work-related breathing or lung problems for those 
+working in the last 12 months 
+ 
+Chart notes: 
+• No ill health data was collected in 2002/03 and 2011/12. 
+• Data for 2019/20 to 2021/22 includes the effects of the coronavirus 
+pandemic, shown inside the shaded grey column. Part of the estimates of 
+breathing or lung problems for these years is likely to be COVID-19 arising 
+from infection at work. 
+Figure 2 below shows the annual prevalence rates for self-reported work-related 
+breathing or lung problems since 2001/02 among those who have ever worked. The 
+rate reduced from 388 cases per 100,000 workers in the early 2000s but has 
+remained broadly constant over the last 10 years, with an estimated 254 cases per 
+100,000 based on the latest three Labour Force Surveys. This rate averaged over 
+the last three surveys is equivalent to 127,000 prevalent cases (95% Confidence 
+Interval: 109,000 to 146,000) 
+
+Occupational Lung Disease statistics in Great Britain, 2026 
+15 
+ 
+Figure 2: Self-reported work-related breathing or lung problems for those who 
+ever worked 
+ 
+Chart notes: 
+• No ill health data was collected in 2002/03 and 2011/12. 
+• Data for 2019/20 to 2021/22 includes the effects of the coronavirus 
+pandemic, shown inside the shaded grey column. Part of the estimates of 
+breathing or lung problems for these years is likely to be COVID-19 arising 
+from infection at work. 
+Assessment of trends in the incidence of self-reported work-related breathing or 
+lung problems are hampered by uncertainty arising from small numbers of sample 
+cases in the Labour Force Survey. 
+Trends in incidence based on reporting to THOR 
+An assessment of trends in the incidence of specific occupational respiratory 
+diseases based statistical modelling of reports to the THOR scheme is available 
+separately [1]. Evidence about trends for occupational asthma based on THOR 
+reporting are also discussed in the work-related asthma statistical summary. 
+
+Occupational Lung Disease statistics in Great Britain, 2026 
+16 
+ 
+Causes of self-reported respiratory disease 
+The LFS in 2009/10, 2010/11 and 2011/12 asked those who reported having 
+breathing or lung problems caused or made worse by work to identify, in general 
+terms, what it was about work that was contributing to their ill health. 
+Based on those currently with breathing and lung problems and who had ever 
+worked, the following factors were identified as causing or making their ill-health 
+worse: 
+• “Airborne materials from spray painting or manufacturing foam products” (in 
+13% of cases), 
+• “Dusts from flour, grain/cereal, animal feed or straw” (7% of cases), 
+• “Airborne materials while welding, soldering, or cutting/grinding metals” (10% 
+of cases), 
+• “Dusts from stone, cement, brick or concrete” (nearly 20% of cases), 
+• “General work environment (uncomfortable – hot/cold/damp/wet/dry/etc)” 
+(20% of cases). 
+ 
+Occupational Lung Disease statistics in Great Britain, 2026 
+17 
+ 
+References 
+1. Gittins M, Byrne L, McHale G, Carder M, Wiggins R, Nuttall D, van Tongeren 
+M (2026) Time trends in the incidence of work-related disease in the UK, 
+1996-2025: estimation from THOR surveillance data. 
+https://research.manchester.ac.uk/en/publications/  
+ 
+Occupational Lung Disease statistics in Great Britain, 2026 
+18 
+ 
+Accredited Official Statistics 
+This publication is part of HSE’s suite of Accredited Official Statistics. HSE’s official 
+statistics practice is regulated by the Office for Statistics Regulation (OSR). 
+Accredited Official Statistics are a subset of official statistics that have been 
+independently reviewed by the OSR and confirmed to comply with the standards of 
+trustworthiness, quality and value in the Code of Practice for Statistics. Accredited 
+official statistics were previously called National Statistics (and still referenced as 
+such in Statistics and Registration Service Act 2007). See 
+https://uksa.statisticsauthority.gov.uk/about-the-authority/uk-statistical-system/types-
+of-official-statistics/ 
+From 7 June 2024 the Accredited Official Statistics badge has replaced the previous 
+National Statistics badge. These statistics were last reviewed by OSR in 2013. It is 
+Health and Safety Executive’s responsibility to maintain compliance with the 
+standards expected. If we become concerned about whether these statistics are still 
+meeting the appropriate standards, we will discuss any concerns with the OSR 
+promptly. Accredited Official Statistics status can be removed at any point when the 
+highest standards are not maintained, and reinstated when standards are restored. 
+Details of OSR reviews undertaken on these statistics, quality improvements, and 
+other information noting revisions, interpretation, user consultation and use of these 
+statistics is available from www.hse.gov.uk/statistics/about.htm 
+You are welcome to contact us directly with any comments about how we meet 
+these standards. Alternatively, you can contact OSR by emailing 
+regulation@statistics.gov.uk or via the OSR website. 
+An account of how the figures are used for statistical purposes can be found at 
+www.hse.gov.uk/statistics/sources.htm. 
+For information regarding the quality guidelines used for statistics within HSE see 
+www.hse.gov.uk/statistics/about/quality-guidelines.htm 
+A revisions policy and log can be seen at www.hse.gov.uk/statistics/about/revisions/ 
+Additional data tables can be found at www.hse.gov.uk/statistics/assets/docs/. 
+Lead Statistician: Lucy Darnton 
+Feedback on the content, relevance, accessibility and timeliness of these statistics 
+and any non-media enquiries should be directed to: Email: 
+Occupational Lung Disease statistics in Great Britain, 2026 
+19 
+ 
+statsfeedback@hse.gov.uk Journalists/media enquiries 
+only:www.hse.gov.uk/contact/contact.htm 
+ 
+Accredited Official Statistics mark 

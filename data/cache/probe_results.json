@@ -1,0 +1,436 @@
+[
+ {
+  "name": "NIOSH_WHC_home",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/",
+  "status": 200,
+  "final_url": "https://wwwn.cdc.gov/NIOSH-WHC/",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 111662,
+  "elapsed": 2.57
+ },
+ {
+  "name": "NIOSH_WHC_charts",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/charts",
+  "status": 404,
+  "final_url": "https://wwwn.cdc.gov/NIOSH-WHC/charts",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 3173,
+  "elapsed": 0.52
+ },
+ {
+  "name": "NIOSH_WHC_noms",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/noms-cod/illness",
+  "status": 200,
+  "final_url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/noms-cod/illness",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 247869,
+  "elapsed": 1.08
+ },
+ {
+  "name": "NIOSH_WHC_bls_ch",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-ch/injury",
+  "status": 200,
+  "final_url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-ch/injury",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 519099,
+  "elapsed": 1.55
+ },
+ {
+  "name": "NIOSH_WHC_bls_cb",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-cb/injury",
+  "status": 200,
+  "final_url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-cb/injury",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 529992,
+  "elapsed": 1.39
+ },
+ {
+  "name": "NIOSH_WHC_bls_ii",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-ii/injury",
+  "status": 200,
+  "final_url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-ii/injury",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 173878,
+  "elapsed": 1.09
+ },
+ {
+  "name": "NIOSH_WHC_ables",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure",
+  "status": 200,
+  "final_url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 100258,
+  "elapsed": 1.43
+ },
+ {
+  "name": "NIOSH_WHC_ohs",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ohs-oi/illness",
+  "status": 503,
+  "final_url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ohs-oi/illness",
+  "content_type": "text/html",
+  "bytes": 413,
+  "elapsed": 1.16
+ },
+ {
+  "name": "NIOSH_WHC_brfss",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/brfss-absent/absenteeism",
+  "status": 404,
+  "final_url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/brfss-absent/absenteeism",
+  "content_type": "text/html",
+  "bytes": 1245,
+  "elapsed": 0.5
+ },
+ {
+  "name": "NIOSH_WHC_nhis",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/nhis-oi/illness",
+  "status": 503,
+  "final_url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/nhis-oi/illness",
+  "content_type": "text/html",
+  "bytes": 413,
+  "elapsed": 0.97
+ },
+ {
+  "name": "NIOSH_FACE",
+  "url": "https://www.cdc.gov/niosh/face/",
+  "status": 403,
+  "final_url": "https://www.cdc.gov/niosh/face/",
+  "content_type": "text/html",
+  "bytes": 384,
+  "elapsed": 0.96
+ },
+ {
+  "name": "Eurostat_hsw_pb5",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb5?format=JSON&lang=EN",
+  "status": 200,
+  "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb5?format=JSON&lang=EN",
+  "content_type": "application/json",
+  "bytes": 464888,
+  "elapsed": 19.58,
+  "json_keys": [
+   "version",
+   "class",
+   "label",
+   "source",
+   "updated",
+   "value",
+   "status",
+   "id",
+   "size",
+   "dimension",
+   "extension"
+  ]
+ },
+ {
+  "name": "Eurostat_hsw_pb1",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb1?format=JSON&lang=EN",
+  "status": 200,
+  "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb1?format=JSON&lang=EN",
+  "content_type": "application/json",
+  "bytes": 114094,
+  "elapsed": 8.46,
+  "json_keys": [
+   "version",
+   "class",
+   "label",
+   "source",
+   "updated",
+   "value",
+   "status",
+   "id",
+   "size",
+   "dimension",
+   "extension"
+  ]
+ },
+ {
+  "name": "Eurostat_hsw_pb7",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb7?format=JSON&lang=EN",
+  "status": 200,
+  "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb7?format=JSON&lang=EN",
+  "content_type": "application/json",
+  "bytes": 124185,
+  "elapsed": 4.07,
+  "json_keys": [
+   "version",
+   "class",
+   "label",
+   "source",
+   "updated",
+   "value",
+   "status",
+   "id",
+   "size",
+   "dimension",
+   "extension"
+  ]
+ },
+ {
+  "name": "Eurostat_hsw_pb2",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb2?format=JSON&lang=EN",
+  "status": 200,
+  "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb2?format=JSON&lang=EN",
+  "content_type": "application/json",
+  "bytes": 230579,
+  "elapsed": 3.1,
+  "json_keys": [
+   "version",
+   "class",
+   "label",
+   "source",
+   "updated",
+   "value",
+   "status",
+   "id",
+   "size",
+   "dimension",
+   "extension"
+  ]
+ },
+ {
+  "name": "Eurostat_hsw_pb3",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb3?format=JSON&lang=EN",
+  "status": 200,
+  "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb3?format=JSON&lang=EN",
+  "content_type": "application/json",
+  "bytes": 22483,
+  "elapsed": 1.14,
+  "json_keys": [
+   "version",
+   "class",
+   "label",
+   "source",
+   "updated",
+   "value",
+   "status",
+   "id",
+   "size",
+   "dimension",
+   "extension"
+  ]
+ },
+ {
+  "name": "Eurostat_hsw_pb4",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb4?format=JSON&lang=EN",
+  "status": 200,
+  "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb4?format=JSON&lang=EN",
+  "content_type": "application/json",
+  "bytes": 14171,
+  "elapsed": 0.88,
+  "json_keys": [
+   "version",
+   "class",
+   "label",
+   "source",
+   "updated",
+   "value",
+   "status",
+   "id",
+   "size",
+   "dimension",
+   "extension"
+  ]
+ },
+ {
+  "name": "Eurostat_hsw_pb6",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb6?format=JSON&lang=EN",
+  "status": 404,
+  "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_pb6?format=JSON&lang=EN",
+  "content_type": "application/json",
+  "bytes": 131,
+  "elapsed": 0.81
+ },
+ {
+  "name": "Eurostat_hsw_abs",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_abs?format=JSON&lang=EN",
+  "status": 404,
+  "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_abs?format=JSON&lang=EN",
+  "content_type": "application/json",
+  "bytes": 131,
+  "elapsed": 0.79
+ },
+ {
+  "name": "Eurostat_hsw_mi01",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_mi01?format=JSON&lang=EN",
+  "status": 200,
+  "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_mi01?format=JSON&lang=EN",
+  "content_type": "application/json",
+  "bytes": 1950784,
+  "elapsed": 38.28,
+  "json_keys": [
+   "version",
+   "class",
+   "label",
+   "source",
+   "updated",
+   "value",
+   "status",
+   "id",
+   "size",
+   "dimension",
+   "extension"
+  ]
+ },
+ {
+  "name": "Eurostat_hsw_mi02",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_mi02?format=JSON&lang=EN",
+  "status": 200,
+  "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_mi02?format=JSON&lang=EN",
+  "content_type": "application/json",
+  "bytes": 7773048,
+  "elapsed": 134.1,
+  "json_keys": [
+   "version",
+   "class",
+   "label",
+   "source",
+   "updated",
+   "value",
+   "status",
+   "id",
+   "size",
+   "dimension",
+   "extension"
+  ]
+ },
+ {
+  "name": "StatsNZ_injury",
+  "url": "https://www.stats.govt.nz/themes/labour-market/injury-statistics/",
+  "status": 404,
+  "final_url": "https://www.stats.govt.nz/themes/labour-market/injury-statistics/",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 150737,
+  "elapsed": 2.92
+ },
+ {
+  "name": "StatsNZ_workinj",
+  "url": "https://www.stats.govt.nz/assets/Uploads/Labour-market-statistics/Injury-statistics/",
+  "status": 403,
+  "final_url": "https://www.stats.govt.nz/assets/Uploads/Labour-market-statistics/Injury-statistics/",
+  "content_type": "text/html; charset=iso-8859-1",
+  "bytes": 333,
+  "elapsed": 1.64
+ },
+ {
+  "name": "ACC_NZ_data",
+  "url": "https://www.acc.co.nz/about-us/data-and-statistics/",
+  "status": 200,
+  "final_url": "https://www.acc.co.nz/about-us/data-and-statistics/",
+  "content_type": "text/html",
+  "bytes": 212,
+  "elapsed": 0.72
+ },
+ {
+  "name": "ESDC_CA_injury",
+  "url": "https://www.canada.ca/en/employment-social-development/services/health-safety/reports/occupational-injuries-illnesses.html",
+  "error": "HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=25)"
+ },
+ {
+  "name": "EUOSHA_esener",
+  "url": "https://osha.europa.eu/en/data-and-evidence/esener",
+  "error": "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
+ },
+ {
+  "name": "HSE_stats",
+  "url": "https://www.hse.gov.uk/statistics/",
+  "status": 200,
+  "final_url": "https://www.hse.gov.uk/statistics/",
+  "content_type": "text/html",
+  "bytes": 38109,
+  "elapsed": 1.9
+ },
+ {
+  "name": "HK_labour_stats",
+  "url": "https://www.labour.gov.hk/eng/stat/",
+  "status": 404,
+  "final_url": "https://www.labour.gov.hk/eng/stat/",
+  "content_type": "text/html",
+  "bytes": 9018,
+  "elapsed": 1.37
+ },
+ {
+  "name": "Singapore_WSH",
+  "url": "https://www.mom.gov.sg/workplace-safety-and-health/reporting-and-recording/workplace-safety-and-health-statistics",
+  "status": 404,
+  "final_url": "https://www.mom.gov.sg/workplace-safety-and-health/reporting-and-recording/workplace-safety-and-health-statistics",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 11241,
+  "elapsed": 1.36
+ },
+ {
+  "name": "Japan_MHLW",
+  "url": "https://www.mhlw.go.jp/english/",
+  "status": 403,
+  "final_url": "https://www.mhlw.go.jp/english/",
+  "content_type": "text/html",
+  "bytes": 351,
+  "elapsed": 2.1
+ },
+ {
+  "name": "SafeWorkAU",
+  "url": "https://www.safeworkaustralia.gov.au/data-and-research",
+  "error": "HTTPSConnectionPool(host='www.safeworkaustralia.gov.au', port=443): Read timed out. (read timeout=25)"
+ },
+ {
+  "name": "WorkSafeNZ",
+  "url": "https://www.worksafe.govt.nz/",
+  "status": 200,
+  "final_url": "https://www.worksafe.govt.nz/",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 358401,
+  "elapsed": 2.36
+ },
+ {
+  "name": "BLS_CFOI",
+  "url": "https://www.bls.gov/iif/oshcfoi1.htm",
+  "status": 403,
+  "final_url": "https://www.bls.gov/iif/oshcfoi1.htm",
+  "content_type": "text/html",
+  "bytes": 387,
+  "elapsed": 1.56
+ },
+ {
+  "name": "OSHA_SIR",
+  "url": "https://www.osha.gov/severe-injury-reports",
+  "status": 403,
+  "final_url": "https://www.osha.gov/severe-injury-reports",
+  "content_type": "text/html",
+  "bytes": 919,
+  "elapsed": 4.08
+ },
+ {
+  "name": "data_cdc",
+  "url": "https://data.cdc.gov/",
+  "status": 403,
+  "final_url": "https://data.cdc.gov/",
+  "content_type": "text/html",
+  "bytes": 520,
+  "elapsed": 3.71
+ },
+ {
+  "name": "WHO_GHO",
+  "url": "https://www.who.int/data/gho",
+  "status": 200,
+  "final_url": "https://www.who.int/data/gho",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 256258,
+  "elapsed": 1.18
+ },
+ {
+  "name": "NTSB_data",
+  "url": "https://data.ntsb.gov/",
+  "status": 200,
+  "final_url": "https://www.ntsb.gov/safety/data/Pages/Data_Stats.aspx",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 69860,
+  "elapsed": 5.26
+ },
+ {
+  "name": "FRA_safetydata",
+  "url": "https://safetydata.fra.dot.gov/",
+  "status": 200,
+  "final_url": "https://safetydata.fra.dot.gov/OfficeofSafety/default.aspx",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 27624,
+  "elapsed": 19.78
+ }
+]

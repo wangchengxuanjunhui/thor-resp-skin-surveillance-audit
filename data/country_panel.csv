@@ -1,0 +1,1234 @@
+series,country,sex,code,diagnosis,period,value
+sword,England,Female,A,Asthma,1999-2001,125
+sword,England,Female,A,Asthma,2002-2004,91
+sword,England,Female,A,Asthma,2005-2007,100
+sword,England,Female,A,Asthma,2008-2010,71
+sword,England,Female,A,Asthma,2011-2013,39
+sword,England,Female,A,Asthma,2014-2016,41
+sword,England,Female,A,Asthma,2017-2019,46
+sword,England,Female,A,Asthma,2020-2022,9
+sword,England,Female,A,Asthma,2023-2025,14
+sword,England,Female,B,Inhalation accidents,1999-2001,7
+sword,England,Female,B,Inhalation accidents,2002-2004,7
+sword,England,Female,B,Inhalation accidents,2005-2007,6
+sword,England,Female,B,Inhalation accidents,2008-2010,1
+sword,England,Female,B,Inhalation accidents,2011-2013,0
+sword,England,Female,B,Inhalation accidents,2014-2016,0
+sword,England,Female,B,Inhalation accidents,2017-2019,0
+sword,England,Female,B,Inhalation accidents,2020-2022,0
+sword,England,Female,B,Inhalation accidents,2023-2025,0
+sword,England,Female,C,Hypersensitivity pneumonitis,1999-2001,9
+sword,England,Female,C,Hypersensitivity pneumonitis,2002-2004,5
+sword,England,Female,C,Hypersensitivity pneumonitis,2005-2007,5
+sword,England,Female,C,Hypersensitivity pneumonitis,2008-2010,10
+sword,England,Female,C,Hypersensitivity pneumonitis,2011-2013,17
+sword,England,Female,C,Hypersensitivity pneumonitis,2014-2016,2
+sword,England,Female,C,Hypersensitivity pneumonitis,2017-2019,10
+sword,England,Female,C,Hypersensitivity pneumonitis,2020-2022,0
+sword,England,Female,C,Hypersensitivity pneumonitis,2023-2025,1
+sword,England,Female,D,Bronchitis/emphysema (COPD),1999-2001,1
+sword,England,Female,D,Bronchitis/emphysema (COPD),2002-2004,1
+sword,England,Female,D,Bronchitis/emphysema (COPD),2005-2007,1
+sword,England,Female,D,Bronchitis/emphysema (COPD),2008-2010,5
+sword,England,Female,D,Bronchitis/emphysema (COPD),2011-2013,0
+sword,England,Female,D,Bronchitis/emphysema (COPD),2014-2016,0
+sword,England,Female,D,Bronchitis/emphysema (COPD),2017-2019,0
+sword,England,Female,D,Bronchitis/emphysema (COPD),2020-2022,0
+sword,England,Female,D,Bronchitis/emphysema (COPD),2023-2025,0
+sword,England,Female,E,Infectious disease,1999-2001,21
+sword,England,Female,E,Infectious disease,2002-2004,13
+sword,England,Female,E,Infectious disease,2005-2007,12
+sword,England,Female,E,Infectious disease,2008-2010,5
+sword,England,Female,E,Infectious disease,2011-2013,5
+sword,England,Female,E,Infectious disease,2014-2016,8
+sword,England,Female,E,Infectious disease,2017-2019,0
+sword,England,Female,E,Infectious disease,2020-2022,1
+sword,England,Female,E,Infectious disease,2023-2025,0
+sword,England,Female,F,Non-malignant pleural disease [1],1999-2001,22
+sword,England,Female,F,Non-malignant pleural disease [1],2002-2004,25
+sword,England,Female,F,Non-malignant pleural disease [1],2005-2007,16
+sword,England,Female,F,Non-malignant pleural disease [1],2008-2010,19
+sword,England,Female,F,Non-malignant pleural disease [1],2011-2013,23
+sword,England,Female,F,Non-malignant pleural disease [1],2014-2016,15
+sword,England,Female,F,Non-malignant pleural disease [1],2017-2019,5
+sword,England,Female,F,Non-malignant pleural disease [1],2020-2022,0
+sword,England,Female,F,Non-malignant pleural disease [1],2023-2025,9
+sword,England,Female,G,Mesothelioma,1999-2001,47
+sword,England,Female,G,Mesothelioma,2002-2004,29
+sword,England,Female,G,Mesothelioma,2005-2007,49
+sword,England,Female,G,Mesothelioma,2008-2010,32
+sword,England,Female,G,Mesothelioma,2011-2013,37
+sword,England,Female,G,Mesothelioma,2014-2016,29
+sword,England,Female,G,Mesothelioma,2017-2019,27
+sword,England,Female,G,Mesothelioma,2020-2022,6
+sword,England,Female,G,Mesothelioma,2023-2025,18
+sword,England,Female,H,Lung cancer,1999-2001,0
+sword,England,Female,H,Lung cancer,2002-2004,4
+sword,England,Female,H,Lung cancer,2005-2007,6
+sword,England,Female,H,Lung cancer,2008-2010,0
+sword,England,Female,H,Lung cancer,2011-2013,0
+sword,England,Female,H,Lung cancer,2014-2016,0
+sword,England,Female,H,Lung cancer,2017-2019,0
+sword,England,Female,H,Lung cancer,2020-2022,0
+sword,England,Female,H,Lung cancer,2023-2025,0
+sword,England,Female,I,Pneumoconiosis,1999-2001,1
+sword,England,Female,I,Pneumoconiosis,2002-2004,0
+sword,England,Female,I,Pneumoconiosis,2005-2007,4
+sword,England,Female,I,Pneumoconiosis,2008-2010,2
+sword,England,Female,I,Pneumoconiosis,2011-2013,4
+sword,England,Female,I,Pneumoconiosis,2014-2016,0
+sword,England,Female,I,Pneumoconiosis,2017-2019,0
+sword,England,Female,I,Pneumoconiosis,2020-2022,5
+sword,England,Female,I,Pneumoconiosis,2023-2025,3
+sword,England,Female,J,Other respiratory disease,1999-2001,26
+sword,England,Female,J,Other respiratory disease,2002-2004,14
+sword,England,Female,J,Other respiratory disease,2005-2007,11
+sword,England,Female,J,Other respiratory disease,2008-2010,18
+sword,England,Female,J,Other respiratory disease,2011-2013,15
+sword,England,Female,J,Other respiratory disease,2014-2016,17
+sword,England,Female,J,Other respiratory disease,2017-2019,9
+sword,England,Female,J,Other respiratory disease,2020-2022,9
+sword,England,Female,J,Other respiratory disease,2023-2025,10
+sword,England,Female,R,Total number of diagnoses,1999-2001,260
+sword,England,Female,R,Total number of diagnoses,2002-2004,189
+sword,England,Female,R,Total number of diagnoses,2005-2007,210
+sword,England,Female,R,Total number of diagnoses,2008-2010,162
+sword,England,Female,R,Total number of diagnoses,2011-2013,140
+sword,England,Female,R,Total number of diagnoses,2014-2016,113
+sword,England,Female,R,Total number of diagnoses,2017-2019,102
+sword,England,Female,R,Total number of diagnoses,2020-2022,30
+sword,England,Female,R,Total number of diagnoses,2023-2025,56
+sword,England,Female,T,Total number of individuals,1999-2001,252
+sword,England,Female,T,Total number of individuals,2002-2004,182
+sword,England,Female,T,Total number of individuals,2005-2007,204
+sword,England,Female,T,Total number of individuals,2008-2010,158
+sword,England,Female,T,Total number of individuals,2011-2013,132
+sword,England,Female,T,Total number of individuals,2014-2016,109
+sword,England,Female,T,Total number of individuals,2017-2019,98
+sword,England,Female,T,Total number of individuals,2020-2022,28
+sword,England,Female,T,Total number of individuals,2023-2025,56
+sword,England,Male,A,Asthma,1999-2001,305
+sword,England,Male,A,Asthma,2002-2004,242
+sword,England,Male,A,Asthma,2005-2007,206
+sword,England,Male,A,Asthma,2008-2010,131
+sword,England,Male,A,Asthma,2011-2013,125
+sword,England,Male,A,Asthma,2014-2016,76
+sword,England,Male,A,Asthma,2017-2019,110
+sword,England,Male,A,Asthma,2020-2022,35
+sword,England,Male,A,Asthma,2023-2025,46
+sword,England,Male,B,Inhalation accidents,1999-2001,37
+sword,England,Male,B,Inhalation accidents,2002-2004,32
+sword,England,Male,B,Inhalation accidents,2005-2007,11
+sword,England,Male,B,Inhalation accidents,2008-2010,21
+sword,England,Male,B,Inhalation accidents,2011-2013,2
+sword,England,Male,B,Inhalation accidents,2014-2016,14
+sword,England,Male,B,Inhalation accidents,2017-2019,5
+sword,England,Male,B,Inhalation accidents,2020-2022,3
+sword,England,Male,B,Inhalation accidents,2023-2025,1
+sword,England,Male,C,Hypersensitivity pneumonitis,1999-2001,17
+sword,England,Male,C,Hypersensitivity pneumonitis,2002-2004,24
+sword,England,Male,C,Hypersensitivity pneumonitis,2005-2007,31
+sword,England,Male,C,Hypersensitivity pneumonitis,2008-2010,33
+sword,England,Male,C,Hypersensitivity pneumonitis,2011-2013,19
+sword,England,Male,C,Hypersensitivity pneumonitis,2014-2016,9
+sword,England,Male,C,Hypersensitivity pneumonitis,2017-2019,18
+sword,England,Male,C,Hypersensitivity pneumonitis,2020-2022,3
+sword,England,Male,C,Hypersensitivity pneumonitis,2023-2025,23
+sword,England,Male,D,Bronchitis/emphysema (COPD),1999-2001,84
+sword,England,Male,D,Bronchitis/emphysema (COPD),2002-2004,41
+sword,England,Male,D,Bronchitis/emphysema (COPD),2005-2007,22
+sword,England,Male,D,Bronchitis/emphysema (COPD),2008-2010,28
+sword,England,Male,D,Bronchitis/emphysema (COPD),2011-2013,23
+sword,England,Male,D,Bronchitis/emphysema (COPD),2014-2016,16
+sword,England,Male,D,Bronchitis/emphysema (COPD),2017-2019,13
+sword,England,Male,D,Bronchitis/emphysema (COPD),2020-2022,14
+sword,England,Male,D,Bronchitis/emphysema (COPD),2023-2025,6
+sword,England,Male,E,Infectious disease,1999-2001,19
+sword,England,Male,E,Infectious disease,2002-2004,2
+sword,England,Male,E,Infectious disease,2005-2007,13
+sword,England,Male,E,Infectious disease,2008-2010,12
+sword,England,Male,E,Infectious disease,2011-2013,20
+sword,England,Male,E,Infectious disease,2014-2016,8
+sword,England,Male,E,Infectious disease,2017-2019,1
+sword,England,Male,E,Infectious disease,2020-2022,5
+sword,England,Male,E,Infectious disease,2023-2025,0
+sword,England,Male,F,Non-malignant pleural disease [1],1999-2001,871
+sword,England,Male,F,Non-malignant pleural disease [1],2002-2004,847
+sword,England,Male,F,Non-malignant pleural disease [1],2005-2007,1039
+sword,England,Male,F,Non-malignant pleural disease [1],2008-2010,854
+sword,England,Male,F,Non-malignant pleural disease [1],2011-2013,656
+sword,England,Male,F,Non-malignant pleural disease [1],2014-2016,511
+sword,England,Male,F,Non-malignant pleural disease [1],2017-2019,349
+sword,England,Male,F,Non-malignant pleural disease [1],2020-2022,117
+sword,England,Male,F,Non-malignant pleural disease [1],2023-2025,101
+sword,England,Male,G,Mesothelioma,1999-2001,766
+sword,England,Male,G,Mesothelioma,2002-2004,704
+sword,England,Male,G,Mesothelioma,2005-2007,586
+sword,England,Male,G,Mesothelioma,2008-2010,424
+sword,England,Male,G,Mesothelioma,2011-2013,450
+sword,England,Male,G,Mesothelioma,2014-2016,292
+sword,England,Male,G,Mesothelioma,2017-2019,221
+sword,England,Male,G,Mesothelioma,2020-2022,67
+sword,England,Male,G,Mesothelioma,2023-2025,107
+sword,England,Male,H,Lung cancer,1999-2001,119
+sword,England,Male,H,Lung cancer,2002-2004,85
+sword,England,Male,H,Lung cancer,2005-2007,70
+sword,England,Male,H,Lung cancer,2008-2010,64
+sword,England,Male,H,Lung cancer,2011-2013,67
+sword,England,Male,H,Lung cancer,2014-2016,73
+sword,England,Male,H,Lung cancer,2017-2019,44
+sword,England,Male,H,Lung cancer,2020-2022,4
+sword,England,Male,H,Lung cancer,2023-2025,2
+sword,England,Male,I,Pneumoconiosis,1999-2001,229
+sword,England,Male,I,Pneumoconiosis,2002-2004,111
+sword,England,Male,I,Pneumoconiosis,2005-2007,163
+sword,England,Male,I,Pneumoconiosis,2008-2010,136
+sword,England,Male,I,Pneumoconiosis,2011-2013,164
+sword,England,Male,I,Pneumoconiosis,2014-2016,196
+sword,England,Male,I,Pneumoconiosis,2017-2019,151
+sword,England,Male,I,Pneumoconiosis,2020-2022,86
+sword,England,Male,I,Pneumoconiosis,2023-2025,124
+sword,England,Male,J,Other respiratory disease,1999-2001,51
+sword,England,Male,J,Other respiratory disease,2002-2004,85
+sword,England,Male,J,Other respiratory disease,2005-2007,38
+sword,England,Male,J,Other respiratory disease,2008-2010,52
+sword,England,Male,J,Other respiratory disease,2011-2013,74
+sword,England,Male,J,Other respiratory disease,2014-2016,58
+sword,England,Male,J,Other respiratory disease,2017-2019,38
+sword,England,Male,J,Other respiratory disease,2020-2022,12
+sword,England,Male,J,Other respiratory disease,2023-2025,27
+sword,England,Male,R,Total number of diagnoses,1999-2001,2498
+sword,England,Male,R,Total number of diagnoses,2002-2004,2173
+sword,England,Male,R,Total number of diagnoses,2005-2007,2179
+sword,England,Male,R,Total number of diagnoses,2008-2010,1756
+sword,England,Male,R,Total number of diagnoses,2011-2013,1602
+sword,England,Male,R,Total number of diagnoses,2014-2016,1252
+sword,England,Male,R,Total number of diagnoses,2017-2019,951
+sword,England,Male,R,Total number of diagnoses,2020-2022,347
+sword,England,Male,R,Total number of diagnoses,2023-2025,436
+sword,England,Male,T,Total number of individuals,1999-2001,2419
+sword,England,Male,T,Total number of individuals,2002-2004,2098
+sword,England,Male,T,Total number of individuals,2005-2007,2135
+sword,England,Male,T,Total number of individuals,2008-2010,1678
+sword,England,Male,T,Total number of individuals,2011-2013,1514
+sword,England,Male,T,Total number of individuals,2014-2016,1158
+sword,England,Male,T,Total number of individuals,2017-2019,875
+sword,England,Male,T,Total number of individuals,2020-2022,303
+sword,England,Male,T,Total number of individuals,2023-2025,394
+sword,England,Total,A,Asthma,1999-2001,442
+sword,England,Total,A,Asthma,2002-2004,334
+sword,England,Total,A,Asthma,2005-2007,306
+sword,England,Total,A,Asthma,2008-2010,202
+sword,England,Total,A,Asthma,2011-2013,165
+sword,England,Total,A,Asthma,2014-2016,117
+sword,England,Total,A,Asthma,2017-2019,156
+sword,England,Total,A,Asthma,2020-2022,44
+sword,England,Total,A,Asthma,2023-2025,61
+sword,England,Total,B,Inhalation accidents,1999-2001,44
+sword,England,Total,B,Inhalation accidents,2002-2004,39
+sword,England,Total,B,Inhalation accidents,2005-2007,21
+sword,England,Total,B,Inhalation accidents,2008-2010,22
+sword,England,Total,B,Inhalation accidents,2011-2013,2
+sword,England,Total,B,Inhalation accidents,2014-2016,14
+sword,England,Total,B,Inhalation accidents,2017-2019,6
+sword,England,Total,B,Inhalation accidents,2020-2022,3
+sword,England,Total,B,Inhalation accidents,2023-2025,1
+sword,England,Total,C,Hypersensitivity pneumonitis,1999-2001,26
+sword,England,Total,C,Hypersensitivity pneumonitis,2002-2004,29
+sword,England,Total,C,Hypersensitivity pneumonitis,2005-2007,36
+sword,England,Total,C,Hypersensitivity pneumonitis,2008-2010,43
+sword,England,Total,C,Hypersensitivity pneumonitis,2011-2013,36
+sword,England,Total,C,Hypersensitivity pneumonitis,2014-2016,11
+sword,England,Total,C,Hypersensitivity pneumonitis,2017-2019,29
+sword,England,Total,C,Hypersensitivity pneumonitis,2020-2022,4
+sword,England,Total,C,Hypersensitivity pneumonitis,2023-2025,24
+sword,England,Total,D,Bronchitis/emphysema (COPD),1999-2001,85
+sword,England,Total,D,Bronchitis/emphysema (COPD),2002-2004,42
+sword,England,Total,D,Bronchitis/emphysema (COPD),2005-2007,54
+sword,England,Total,D,Bronchitis/emphysema (COPD),2008-2010,33
+sword,England,Total,D,Bronchitis/emphysema (COPD),2011-2013,23
+sword,England,Total,D,Bronchitis/emphysema (COPD),2014-2016,16
+sword,England,Total,D,Bronchitis/emphysema (COPD),2017-2019,13
+sword,England,Total,D,Bronchitis/emphysema (COPD),2020-2022,14
+sword,England,Total,D,Bronchitis/emphysema (COPD),2023-2025,6
+sword,England,Total,E,Infectious disease,1999-2001,41
+sword,England,Total,E,Infectious disease,2002-2004,14
+sword,England,Total,E,Infectious disease,2005-2007,29
+sword,England,Total,E,Infectious disease,2008-2010,17
+sword,England,Total,E,Infectious disease,2011-2013,25
+sword,England,Total,E,Infectious disease,2014-2016,16
+sword,England,Total,E,Infectious disease,2017-2019,1
+sword,England,Total,E,Infectious disease,2020-2022,6
+sword,England,Total,E,Infectious disease,2023-2025,0
+sword,England,Total,F,Non-malignant pleural disease [1],1999-2001,921
+sword,England,Total,F,Non-malignant pleural disease [1],2002-2004,872
+sword,England,Total,F,Non-malignant pleural disease [1],2005-2007,1107
+sword,England,Total,F,Non-malignant pleural disease [1],2008-2010,885
+sword,England,Total,F,Non-malignant pleural disease [1],2011-2013,682
+sword,England,Total,F,Non-malignant pleural disease [1],2014-2016,526
+sword,England,Total,F,Non-malignant pleural disease [1],2017-2019,354
+sword,England,Total,F,Non-malignant pleural disease [1],2020-2022,117
+sword,England,Total,F,Non-malignant pleural disease [1],2023-2025,111
+sword,England,Total,G,Mesothelioma,1999-2001,817
+sword,England,Total,G,Mesothelioma,2002-2004,732
+sword,England,Total,G,Mesothelioma,2005-2007,655
+sword,England,Total,G,Mesothelioma,2008-2010,477
+sword,England,Total,G,Mesothelioma,2011-2013,488
+sword,England,Total,G,Mesothelioma,2014-2016,321
+sword,England,Total,G,Mesothelioma,2017-2019,247
+sword,England,Total,G,Mesothelioma,2020-2022,72
+sword,England,Total,G,Mesothelioma,2023-2025,124
+sword,England,Total,H,Lung cancer,1999-2001,124
+sword,England,Total,H,Lung cancer,2002-2004,90
+sword,England,Total,H,Lung cancer,2005-2007,88
+sword,England,Total,H,Lung cancer,2008-2010,64
+sword,England,Total,H,Lung cancer,2011-2013,67
+sword,England,Total,H,Lung cancer,2014-2016,73
+sword,England,Total,H,Lung cancer,2017-2019,48
+sword,England,Total,H,Lung cancer,2020-2022,4
+sword,England,Total,H,Lung cancer,2023-2025,2
+sword,England,Total,I,Pneumoconiosis,1999-2001,230
+sword,England,Total,I,Pneumoconiosis,2002-2004,111
+sword,England,Total,I,Pneumoconiosis,2005-2007,168
+sword,England,Total,I,Pneumoconiosis,2008-2010,137
+sword,England,Total,I,Pneumoconiosis,2011-2013,168
+sword,England,Total,I,Pneumoconiosis,2014-2016,196
+sword,England,Total,I,Pneumoconiosis,2017-2019,151
+sword,England,Total,I,Pneumoconiosis,2020-2022,92
+sword,England,Total,I,Pneumoconiosis,2023-2025,127
+sword,England,Total,J,Other respiratory disease,1999-2001,77
+sword,England,Total,J,Other respiratory disease,2002-2004,104
+sword,England,Total,J,Other respiratory disease,2005-2007,49
+sword,England,Total,J,Other respiratory disease,2008-2010,70
+sword,England,Total,J,Other respiratory disease,2011-2013,89
+sword,England,Total,J,Other respiratory disease,2014-2016,75
+sword,England,Total,J,Other respiratory disease,2017-2019,47
+sword,England,Total,J,Other respiratory disease,2020-2022,21
+sword,England,Total,J,Other respiratory disease,2023-2025,37
+sword,England,Total,R,Total number of diagnoses,1999-2001,2806
+sword,England,Total,R,Total number of diagnoses,2002-2004,2367
+sword,England,Total,R,Total number of diagnoses,2005-2007,2513
+sword,England,Total,R,Total number of diagnoses,2008-2010,1950
+sword,England,Total,R,Total number of diagnoses,2011-2013,1746
+sword,England,Total,R,Total number of diagnoses,2014-2016,1366
+sword,England,Total,R,Total number of diagnoses,2017-2019,1052
+sword,England,Total,R,Total number of diagnoses,2020-2022,377
+sword,England,Total,R,Total number of diagnoses,2023-2025,493
+sword,England,Total,T,Total number of individuals,1999-2001,2716
+sword,England,Total,T,Total number of individuals,2002-2004,2284
+sword,England,Total,T,Total number of individuals,2005-2007,2462
+sword,England,Total,T,Total number of individuals,2008-2010,1868
+sword,England,Total,T,Total number of individuals,2011-2013,1650
+sword,England,Total,T,Total number of individuals,2014-2016,1267
+sword,England,Total,T,Total number of individuals,2017-2019,973
+sword,England,Total,T,Total number of individuals,2020-2022,331
+sword,England,Total,T,Total number of individuals,2023-2025,450
+sword,Scotland,Female,A,Asthma,1999-2001,19
+sword,Scotland,Female,A,Asthma,2002-2004,11
+sword,Scotland,Female,A,Asthma,2005-2007,3
+sword,Scotland,Female,A,Asthma,2008-2010,9
+sword,Scotland,Female,A,Asthma,2011-2013,0
+sword,Scotland,Female,A,Asthma,2014-2016,4
+sword,Scotland,Female,A,Asthma,2017-2019,2
+sword,Scotland,Female,A,Asthma,2020-2022,0
+sword,Scotland,Female,A,Asthma,2023-2025,5
+sword,Scotland,Female,B,Inhalation accidents,1999-2001,0
+sword,Scotland,Female,B,Inhalation accidents,2002-2004,0
+sword,Scotland,Female,B,Inhalation accidents,2005-2007,0
+sword,Scotland,Female,B,Inhalation accidents,2008-2010,0
+sword,Scotland,Female,B,Inhalation accidents,2011-2013,0
+sword,Scotland,Female,B,Inhalation accidents,2014-2016,0
+sword,Scotland,Female,B,Inhalation accidents,2017-2019,0
+sword,Scotland,Female,B,Inhalation accidents,2020-2022,0
+sword,Scotland,Female,B,Inhalation accidents,2023-2025,0
+sword,Scotland,Female,C,Hypersensitivity pneumonitis,1999-2001,0
+sword,Scotland,Female,C,Hypersensitivity pneumonitis,2002-2004,0
+sword,Scotland,Female,C,Hypersensitivity pneumonitis,2005-2007,0
+sword,Scotland,Female,C,Hypersensitivity pneumonitis,2008-2010,0
+sword,Scotland,Female,C,Hypersensitivity pneumonitis,2011-2013,0
+sword,Scotland,Female,C,Hypersensitivity pneumonitis,2014-2016,0
+sword,Scotland,Female,C,Hypersensitivity pneumonitis,2017-2019,0
+sword,Scotland,Female,C,Hypersensitivity pneumonitis,2020-2022,0
+sword,Scotland,Female,C,Hypersensitivity pneumonitis,2023-2025,0
+sword,Scotland,Female,D,Bronchitis/emphysema (COPD),1999-2001,0
+sword,Scotland,Female,D,Bronchitis/emphysema (COPD),2002-2004,0
+sword,Scotland,Female,D,Bronchitis/emphysema (COPD),2005-2007,0
+sword,Scotland,Female,D,Bronchitis/emphysema (COPD),2008-2010,0
+sword,Scotland,Female,D,Bronchitis/emphysema (COPD),2011-2013,0
+sword,Scotland,Female,D,Bronchitis/emphysema (COPD),2014-2016,0
+sword,Scotland,Female,D,Bronchitis/emphysema (COPD),2017-2019,0
+sword,Scotland,Female,D,Bronchitis/emphysema (COPD),2020-2022,0
+sword,Scotland,Female,D,Bronchitis/emphysema (COPD),2023-2025,0
+sword,Scotland,Female,E,Infectious disease,1999-2001,0
+sword,Scotland,Female,E,Infectious disease,2002-2004,0
+sword,Scotland,Female,E,Infectious disease,2005-2007,0
+sword,Scotland,Female,E,Infectious disease,2008-2010,0
+sword,Scotland,Female,E,Infectious disease,2011-2013,0
+sword,Scotland,Female,E,Infectious disease,2014-2016,0
+sword,Scotland,Female,E,Infectious disease,2017-2019,0
+sword,Scotland,Female,E,Infectious disease,2020-2022,0
+sword,Scotland,Female,E,Infectious disease,2023-2025,0
+sword,Scotland,Female,F,Non-malignant pleural disease [1],1999-2001,8
+sword,Scotland,Female,F,Non-malignant pleural disease [1],2002-2004,0
+sword,Scotland,Female,F,Non-malignant pleural disease [1],2005-2007,0
+sword,Scotland,Female,F,Non-malignant pleural disease [1],2008-2010,1
+sword,Scotland,Female,F,Non-malignant pleural disease [1],2011-2013,1
+sword,Scotland,Female,F,Non-malignant pleural disease [1],2014-2016,0
+sword,Scotland,Female,F,Non-malignant pleural disease [1],2017-2019,0
+sword,Scotland,Female,F,Non-malignant pleural disease [1],2020-2022,0
+sword,Scotland,Female,F,Non-malignant pleural disease [1],2023-2025,0
+sword,Scotland,Female,G,Mesothelioma,1999-2001,0
+sword,Scotland,Female,G,Mesothelioma,2002-2004,1
+sword,Scotland,Female,G,Mesothelioma,2005-2007,0
+sword,Scotland,Female,G,Mesothelioma,2008-2010,1
+sword,Scotland,Female,G,Mesothelioma,2011-2013,0
+sword,Scotland,Female,G,Mesothelioma,2014-2016,0
+sword,Scotland,Female,G,Mesothelioma,2017-2019,1
+sword,Scotland,Female,G,Mesothelioma,2020-2022,0
+sword,Scotland,Female,G,Mesothelioma,2023-2025,0
+sword,Scotland,Female,H,Lung cancer,1999-2001,0
+sword,Scotland,Female,H,Lung cancer,2002-2004,0
+sword,Scotland,Female,H,Lung cancer,2005-2007,0
+sword,Scotland,Female,H,Lung cancer,2008-2010,0
+sword,Scotland,Female,H,Lung cancer,2011-2013,0
+sword,Scotland,Female,H,Lung cancer,2014-2016,0
+sword,Scotland,Female,H,Lung cancer,2017-2019,0
+sword,Scotland,Female,H,Lung cancer,2020-2022,0
+sword,Scotland,Female,H,Lung cancer,2023-2025,0
+sword,Scotland,Female,I,Pneumoconiosis,1999-2001,0
+sword,Scotland,Female,I,Pneumoconiosis,2002-2004,0
+sword,Scotland,Female,I,Pneumoconiosis,2005-2007,4
+sword,Scotland,Female,I,Pneumoconiosis,2008-2010,0
+sword,Scotland,Female,I,Pneumoconiosis,2011-2013,0
+sword,Scotland,Female,I,Pneumoconiosis,2014-2016,0
+sword,Scotland,Female,I,Pneumoconiosis,2017-2019,0
+sword,Scotland,Female,I,Pneumoconiosis,2020-2022,0
+sword,Scotland,Female,I,Pneumoconiosis,2023-2025,0
+sword,Scotland,Female,J,Other respiratory disease,1999-2001,1
+sword,Scotland,Female,J,Other respiratory disease,2002-2004,1
+sword,Scotland,Female,J,Other respiratory disease,2005-2007,0
+sword,Scotland,Female,J,Other respiratory disease,2008-2010,0
+sword,Scotland,Female,J,Other respiratory disease,2011-2013,0
+sword,Scotland,Female,J,Other respiratory disease,2014-2016,4
+sword,Scotland,Female,J,Other respiratory disease,2017-2019,0
+sword,Scotland,Female,J,Other respiratory disease,2020-2022,0
+sword,Scotland,Female,J,Other respiratory disease,2023-2025,4
+sword,Scotland,Female,R,Total number of diagnoses,1999-2001,32
+sword,Scotland,Female,R,Total number of diagnoses,2002-2004,13
+sword,Scotland,Female,R,Total number of diagnoses,2005-2007,8
+sword,Scotland,Female,R,Total number of diagnoses,2008-2010,10
+sword,Scotland,Female,R,Total number of diagnoses,2011-2013,13
+sword,Scotland,Female,R,Total number of diagnoses,2014-2016,8
+sword,Scotland,Female,R,Total number of diagnoses,2017-2019,3
+sword,Scotland,Female,R,Total number of diagnoses,2020-2022,0
+sword,Scotland,Female,R,Total number of diagnoses,2023-2025,10
+sword,Scotland,Female,T,Total number of individuals,1999-2001,32
+sword,Scotland,Female,T,Total number of individuals,2002-2004,13
+sword,Scotland,Female,T,Total number of individuals,2005-2007,8
+sword,Scotland,Female,T,Total number of individuals,2008-2010,10
+sword,Scotland,Female,T,Total number of individuals,2011-2013,13
+sword,Scotland,Female,T,Total number of individuals,2014-2016,8
+sword,Scotland,Female,T,Total number of individuals,2017-2019,3
+sword,Scotland,Female,T,Total number of individuals,2020-2022,0
+sword,Scotland,Female,T,Total number of individuals,2023-2025,10
+sword,Scotland,Male,A,Asthma,1999-2001,40
+sword,Scotland,Male,A,Asthma,2002-2004,17
+sword,Scotland,Male,A,Asthma,2005-2007,31
+sword,Scotland,Male,A,Asthma,2008-2010,18
+sword,Scotland,Male,A,Asthma,2011-2013,6
+sword,Scotland,Male,A,Asthma,2014-2016,1
+sword,Scotland,Male,A,Asthma,2017-2019,6
+sword,Scotland,Male,A,Asthma,2020-2022,1
+sword,Scotland,Male,A,Asthma,2023-2025,1
+sword,Scotland,Male,B,Inhalation accidents,1999-2001,1
+sword,Scotland,Male,B,Inhalation accidents,2002-2004,1
+sword,Scotland,Male,B,Inhalation accidents,2005-2007,0
+sword,Scotland,Male,B,Inhalation accidents,2008-2010,0
+sword,Scotland,Male,B,Inhalation accidents,2011-2013,0
+sword,Scotland,Male,B,Inhalation accidents,2014-2016,0
+sword,Scotland,Male,B,Inhalation accidents,2017-2019,0
+sword,Scotland,Male,B,Inhalation accidents,2020-2022,0
+sword,Scotland,Male,B,Inhalation accidents,2023-2025,0
+sword,Scotland,Male,C,Hypersensitivity pneumonitis,1999-2001,4
+sword,Scotland,Male,C,Hypersensitivity pneumonitis,2002-2004,1
+sword,Scotland,Male,C,Hypersensitivity pneumonitis,2005-2007,0
+sword,Scotland,Male,C,Hypersensitivity pneumonitis,2008-2010,0
+sword,Scotland,Male,C,Hypersensitivity pneumonitis,2011-2013,8
+sword,Scotland,Male,C,Hypersensitivity pneumonitis,2014-2016,0
+sword,Scotland,Male,C,Hypersensitivity pneumonitis,2017-2019,4
+sword,Scotland,Male,C,Hypersensitivity pneumonitis,2020-2022,0
+sword,Scotland,Male,C,Hypersensitivity pneumonitis,2023-2025,0
+sword,Scotland,Male,D,Bronchitis/emphysema (COPD),1999-2001,0
+sword,Scotland,Male,D,Bronchitis/emphysema (COPD),2002-2004,0
+sword,Scotland,Male,D,Bronchitis/emphysema (COPD),2005-2007,5
+sword,Scotland,Male,D,Bronchitis/emphysema (COPD),2008-2010,2
+sword,Scotland,Male,D,Bronchitis/emphysema (COPD),2011-2013,1
+sword,Scotland,Male,D,Bronchitis/emphysema (COPD),2014-2016,5
+sword,Scotland,Male,D,Bronchitis/emphysema (COPD),2017-2019,4
+sword,Scotland,Male,D,Bronchitis/emphysema (COPD),2020-2022,0
+sword,Scotland,Male,D,Bronchitis/emphysema (COPD),2023-2025,1
+sword,Scotland,Male,E,Infectious disease,1999-2001,0
+sword,Scotland,Male,E,Infectious disease,2002-2004,0
+sword,Scotland,Male,E,Infectious disease,2005-2007,1
+sword,Scotland,Male,E,Infectious disease,2008-2010,0
+sword,Scotland,Male,E,Infectious disease,2011-2013,0
+sword,Scotland,Male,E,Infectious disease,2014-2016,0
+sword,Scotland,Male,E,Infectious disease,2017-2019,0
+sword,Scotland,Male,E,Infectious disease,2020-2022,0
+sword,Scotland,Male,E,Infectious disease,2023-2025,0
+sword,Scotland,Male,F,Non-malignant pleural disease [1],1999-2001,91
+sword,Scotland,Male,F,Non-malignant pleural disease [1],2002-2004,90
+sword,Scotland,Male,F,Non-malignant pleural disease [1],2005-2007,78
+sword,Scotland,Male,F,Non-malignant pleural disease [1],2008-2010,62
+sword,Scotland,Male,F,Non-malignant pleural disease [1],2011-2013,52
+sword,Scotland,Male,F,Non-malignant pleural disease [1],2014-2016,37
+sword,Scotland,Male,F,Non-malignant pleural disease [1],2017-2019,58
+sword,Scotland,Male,F,Non-malignant pleural disease [1],2020-2022,9
+sword,Scotland,Male,F,Non-malignant pleural disease [1],2023-2025,22
+sword,Scotland,Male,G,Mesothelioma,1999-2001,48
+sword,Scotland,Male,G,Mesothelioma,2002-2004,74
+sword,Scotland,Male,G,Mesothelioma,2005-2007,54
+sword,Scotland,Male,G,Mesothelioma,2008-2010,47
+sword,Scotland,Male,G,Mesothelioma,2011-2013,43
+sword,Scotland,Male,G,Mesothelioma,2014-2016,9
+sword,Scotland,Male,G,Mesothelioma,2017-2019,22
+sword,Scotland,Male,G,Mesothelioma,2020-2022,9
+sword,Scotland,Male,G,Mesothelioma,2023-2025,6
+sword,Scotland,Male,H,Lung cancer,1999-2001,0
+sword,Scotland,Male,H,Lung cancer,2002-2004,10
+sword,Scotland,Male,H,Lung cancer,2005-2007,8
+sword,Scotland,Male,H,Lung cancer,2008-2010,15
+sword,Scotland,Male,H,Lung cancer,2011-2013,7
+sword,Scotland,Male,H,Lung cancer,2014-2016,10
+sword,Scotland,Male,H,Lung cancer,2017-2019,9
+sword,Scotland,Male,H,Lung cancer,2020-2022,0
+sword,Scotland,Male,H,Lung cancer,2023-2025,0
+sword,Scotland,Male,I,Pneumoconiosis,1999-2001,20
+sword,Scotland,Male,I,Pneumoconiosis,2002-2004,18
+sword,Scotland,Male,I,Pneumoconiosis,2005-2007,8
+sword,Scotland,Male,I,Pneumoconiosis,2008-2010,6
+sword,Scotland,Male,I,Pneumoconiosis,2011-2013,34
+sword,Scotland,Male,I,Pneumoconiosis,2014-2016,21
+sword,Scotland,Male,I,Pneumoconiosis,2017-2019,27
+sword,Scotland,Male,I,Pneumoconiosis,2020-2022,4
+sword,Scotland,Male,I,Pneumoconiosis,2023-2025,24
+sword,Scotland,Male,J,Other respiratory disease,1999-2001,2
+sword,Scotland,Male,J,Other respiratory disease,2002-2004,1
+sword,Scotland,Male,J,Other respiratory disease,2005-2007,4
+sword,Scotland,Male,J,Other respiratory disease,2008-2010,2
+sword,Scotland,Male,J,Other respiratory disease,2011-2013,1
+sword,Scotland,Male,J,Other respiratory disease,2014-2016,17
+sword,Scotland,Male,J,Other respiratory disease,2017-2019,0
+sword,Scotland,Male,J,Other respiratory disease,2020-2022,0
+sword,Scotland,Male,J,Other respiratory disease,2023-2025,5
+sword,Scotland,Male,R,Total number of diagnoses,1999-2001,209
+sword,Scotland,Male,R,Total number of diagnoses,2002-2004,217
+sword,Scotland,Male,R,Total number of diagnoses,2005-2007,187
+sword,Scotland,Male,R,Total number of diagnoses,2008-2010,151
+sword,Scotland,Male,R,Total number of diagnoses,2011-2013,153
+sword,Scotland,Male,R,Total number of diagnoses,2014-2016,100
+sword,Scotland,Male,R,Total number of diagnoses,2017-2019,130
+sword,Scotland,Male,R,Total number of diagnoses,2020-2022,23
+sword,Scotland,Male,R,Total number of diagnoses,2023-2025,68
+sword,Scotland,Male,T,Total number of individuals,1999-2001,204
+sword,Scotland,Male,T,Total number of individuals,2002-2004,205
+sword,Scotland,Male,T,Total number of individuals,2005-2007,181
+sword,Scotland,Male,T,Total number of individuals,2008-2010,143
+sword,Scotland,Male,T,Total number of individuals,2011-2013,148
+sword,Scotland,Male,T,Total number of individuals,2014-2016,96
+sword,Scotland,Male,T,Total number of individuals,2017-2019,113
+sword,Scotland,Male,T,Total number of individuals,2020-2022,15
+sword,Scotland,Male,T,Total number of individuals,2023-2025,51
+sword,Scotland,Total,A,Asthma,1999-2001,59
+sword,Scotland,Total,A,Asthma,2002-2004,28
+sword,Scotland,Total,A,Asthma,2005-2007,33
+sword,Scotland,Total,A,Asthma,2008-2010,26
+sword,Scotland,Total,A,Asthma,2011-2013,6
+sword,Scotland,Total,A,Asthma,2014-2016,5
+sword,Scotland,Total,A,Asthma,2017-2019,8
+sword,Scotland,Total,A,Asthma,2020-2022,1
+sword,Scotland,Total,A,Asthma,2023-2025,7
+sword,Scotland,Total,B,Inhalation accidents,1999-2001,1
+sword,Scotland,Total,B,Inhalation accidents,2002-2004,1
+sword,Scotland,Total,B,Inhalation accidents,2005-2007,0
+sword,Scotland,Total,B,Inhalation accidents,2008-2010,0
+sword,Scotland,Total,B,Inhalation accidents,2011-2013,0
+sword,Scotland,Total,B,Inhalation accidents,2014-2016,0
+sword,Scotland,Total,B,Inhalation accidents,2017-2019,0
+sword,Scotland,Total,B,Inhalation accidents,2020-2022,0
+sword,Scotland,Total,B,Inhalation accidents,2023-2025,0
+sword,Scotland,Total,C,Hypersensitivity pneumonitis,1999-2001,8
+sword,Scotland,Total,C,Hypersensitivity pneumonitis,2002-2004,1
+sword,Scotland,Total,C,Hypersensitivity pneumonitis,2005-2007,1
+sword,Scotland,Total,C,Hypersensitivity pneumonitis,2008-2010,0
+sword,Scotland,Total,C,Hypersensitivity pneumonitis,2011-2013,8
+sword,Scotland,Total,C,Hypersensitivity pneumonitis,2014-2016,0
+sword,Scotland,Total,C,Hypersensitivity pneumonitis,2017-2019,4
+sword,Scotland,Total,C,Hypersensitivity pneumonitis,2020-2022,0
+sword,Scotland,Total,C,Hypersensitivity pneumonitis,2023-2025,0
+sword,Scotland,Total,D,Bronchitis/emphysema (COPD),1999-2001,0
+sword,Scotland,Total,D,Bronchitis/emphysema (COPD),2002-2004,0
+sword,Scotland,Total,D,Bronchitis/emphysema (COPD),2005-2007,5
+sword,Scotland,Total,D,Bronchitis/emphysema (COPD),2008-2010,2
+sword,Scotland,Total,D,Bronchitis/emphysema (COPD),2011-2013,5
+sword,Scotland,Total,D,Bronchitis/emphysema (COPD),2014-2016,5
+sword,Scotland,Total,D,Bronchitis/emphysema (COPD),2017-2019,4
+sword,Scotland,Total,D,Bronchitis/emphysema (COPD),2020-2022,0
+sword,Scotland,Total,D,Bronchitis/emphysema (COPD),2023-2025,1
+sword,Scotland,Total,E,Infectious disease,1999-2001,0
+sword,Scotland,Total,E,Infectious disease,2002-2004,0
+sword,Scotland,Total,E,Infectious disease,2005-2007,1
+sword,Scotland,Total,E,Infectious disease,2008-2010,0
+sword,Scotland,Total,E,Infectious disease,2011-2013,8
+sword,Scotland,Total,E,Infectious disease,2014-2016,0
+sword,Scotland,Total,E,Infectious disease,2017-2019,0
+sword,Scotland,Total,E,Infectious disease,2020-2022,0
+sword,Scotland,Total,E,Infectious disease,2023-2025,0
+sword,Scotland,Total,F,Non-malignant pleural disease [1],1999-2001,99
+sword,Scotland,Total,F,Non-malignant pleural disease [1],2002-2004,90
+sword,Scotland,Total,F,Non-malignant pleural disease [1],2005-2007,78
+sword,Scotland,Total,F,Non-malignant pleural disease [1],2008-2010,63
+sword,Scotland,Total,F,Non-malignant pleural disease [1],2011-2013,53
+sword,Scotland,Total,F,Non-malignant pleural disease [1],2014-2016,37
+sword,Scotland,Total,F,Non-malignant pleural disease [1],2017-2019,58
+sword,Scotland,Total,F,Non-malignant pleural disease [1],2020-2022,9
+sword,Scotland,Total,F,Non-malignant pleural disease [1],2023-2025,22
+sword,Scotland,Total,G,Mesothelioma,1999-2001,48
+sword,Scotland,Total,G,Mesothelioma,2002-2004,75
+sword,Scotland,Total,G,Mesothelioma,2005-2007,54
+sword,Scotland,Total,G,Mesothelioma,2008-2010,48
+sword,Scotland,Total,G,Mesothelioma,2011-2013,43
+sword,Scotland,Total,G,Mesothelioma,2014-2016,9
+sword,Scotland,Total,G,Mesothelioma,2017-2019,23
+sword,Scotland,Total,G,Mesothelioma,2020-2022,9
+sword,Scotland,Total,G,Mesothelioma,2023-2025,6
+sword,Scotland,Total,H,Lung cancer,1999-2001,0
+sword,Scotland,Total,H,Lung cancer,2002-2004,10
+sword,Scotland,Total,H,Lung cancer,2005-2007,8
+sword,Scotland,Total,H,Lung cancer,2008-2010,15
+sword,Scotland,Total,H,Lung cancer,2011-2013,7
+sword,Scotland,Total,H,Lung cancer,2014-2016,10
+sword,Scotland,Total,H,Lung cancer,2017-2019,9
+sword,Scotland,Total,H,Lung cancer,2020-2022,0
+sword,Scotland,Total,H,Lung cancer,2023-2025,0
+sword,Scotland,Total,I,Pneumoconiosis,1999-2001,20
+sword,Scotland,Total,I,Pneumoconiosis,2002-2004,18
+sword,Scotland,Total,I,Pneumoconiosis,2005-2007,12
+sword,Scotland,Total,I,Pneumoconiosis,2008-2010,6
+sword,Scotland,Total,I,Pneumoconiosis,2011-2013,34
+sword,Scotland,Total,I,Pneumoconiosis,2014-2016,29
+sword,Scotland,Total,I,Pneumoconiosis,2017-2019,27
+sword,Scotland,Total,I,Pneumoconiosis,2020-2022,4
+sword,Scotland,Total,I,Pneumoconiosis,2023-2025,24
+sword,Scotland,Total,J,Other respiratory disease,1999-2001,2
+sword,Scotland,Total,J,Other respiratory disease,2002-2004,2
+sword,Scotland,Total,J,Other respiratory disease,2005-2007,4
+sword,Scotland,Total,J,Other respiratory disease,2008-2010,2
+sword,Scotland,Total,J,Other respiratory disease,2011-2013,1
+sword,Scotland,Total,J,Other respiratory disease,2014-2016,21
+sword,Scotland,Total,J,Other respiratory disease,2017-2019,0
+sword,Scotland,Total,J,Other respiratory disease,2020-2022,0
+sword,Scotland,Total,J,Other respiratory disease,2023-2025,10
+sword,Scotland,Total,R,Total number of diagnoses,1999-2001,241
+sword,Scotland,Total,R,Total number of diagnoses,2002-2004,230
+sword,Scotland,Total,R,Total number of diagnoses,2005-2007,196
+sword,Scotland,Total,R,Total number of diagnoses,2008-2010,162
+sword,Scotland,Total,R,Total number of diagnoses,2011-2013,165
+sword,Scotland,Total,R,Total number of diagnoses,2014-2016,116
+sword,Scotland,Total,R,Total number of diagnoses,2017-2019,133
+sword,Scotland,Total,R,Total number of diagnoses,2020-2022,23
+sword,Scotland,Total,R,Total number of diagnoses,2023-2025,78
+sword,Scotland,Total,T,Total number of individuals,1999-2001,236
+sword,Scotland,Total,T,Total number of individuals,2002-2004,218
+sword,Scotland,Total,T,Total number of individuals,2005-2007,189
+sword,Scotland,Total,T,Total number of individuals,2008-2010,153
+sword,Scotland,Total,T,Total number of individuals,2011-2013,160
+sword,Scotland,Total,T,Total number of individuals,2014-2016,112
+sword,Scotland,Total,T,Total number of individuals,2017-2019,117
+sword,Scotland,Total,T,Total number of individuals,2020-2022,15
+sword,Scotland,Total,T,Total number of individuals,2023-2025,60
+sword,Wales,Female,A,Asthma,1999-2001,14
+sword,Wales,Female,A,Asthma,2002-2004,6
+sword,Wales,Female,A,Asthma,2005-2007,16
+sword,Wales,Female,A,Asthma,2008-2010,4
+sword,Wales,Female,A,Asthma,2011-2013,4
+sword,Wales,Female,A,Asthma,2014-2016,0
+sword,Wales,Female,A,Asthma,2017-2019,5
+sword,Wales,Female,A,Asthma,2020-2022,0
+sword,Wales,Female,A,Asthma,2023-2025,1
+sword,Wales,Female,B,Inhalation accidents,1999-2001,0
+sword,Wales,Female,B,Inhalation accidents,2002-2004,0
+sword,Wales,Female,B,Inhalation accidents,2005-2007,0
+sword,Wales,Female,B,Inhalation accidents,2008-2010,0
+sword,Wales,Female,B,Inhalation accidents,2011-2013,0
+sword,Wales,Female,B,Inhalation accidents,2014-2016,0
+sword,Wales,Female,B,Inhalation accidents,2017-2019,0
+sword,Wales,Female,B,Inhalation accidents,2020-2022,0
+sword,Wales,Female,B,Inhalation accidents,2023-2025,0
+sword,Wales,Female,C,Hypersensitivity pneumonitis,1999-2001,0
+sword,Wales,Female,C,Hypersensitivity pneumonitis,2002-2004,0
+sword,Wales,Female,C,Hypersensitivity pneumonitis,2005-2007,0
+sword,Wales,Female,C,Hypersensitivity pneumonitis,2008-2010,0
+sword,Wales,Female,C,Hypersensitivity pneumonitis,2011-2013,0
+sword,Wales,Female,C,Hypersensitivity pneumonitis,2014-2016,0
+sword,Wales,Female,C,Hypersensitivity pneumonitis,2017-2019,0
+sword,Wales,Female,C,Hypersensitivity pneumonitis,2020-2022,0
+sword,Wales,Female,C,Hypersensitivity pneumonitis,2023-2025,0
+sword,Wales,Female,D,Bronchitis/emphysema (COPD),1999-2001,0
+sword,Wales,Female,D,Bronchitis/emphysema (COPD),2002-2004,0
+sword,Wales,Female,D,Bronchitis/emphysema (COPD),2005-2007,0
+sword,Wales,Female,D,Bronchitis/emphysema (COPD),2008-2010,0
+sword,Wales,Female,D,Bronchitis/emphysema (COPD),2011-2013,0
+sword,Wales,Female,D,Bronchitis/emphysema (COPD),2014-2016,0
+sword,Wales,Female,D,Bronchitis/emphysema (COPD),2017-2019,0
+sword,Wales,Female,D,Bronchitis/emphysema (COPD),2020-2022,0
+sword,Wales,Female,D,Bronchitis/emphysema (COPD),2023-2025,0
+sword,Wales,Female,E,Infectious disease,1999-2001,0
+sword,Wales,Female,E,Infectious disease,2002-2004,0
+sword,Wales,Female,E,Infectious disease,2005-2007,0
+sword,Wales,Female,E,Infectious disease,2008-2010,0
+sword,Wales,Female,E,Infectious disease,2011-2013,0
+sword,Wales,Female,E,Infectious disease,2014-2016,0
+sword,Wales,Female,E,Infectious disease,2017-2019,0
+sword,Wales,Female,E,Infectious disease,2020-2022,0
+sword,Wales,Female,E,Infectious disease,2023-2025,0
+sword,Wales,Female,F,Non-malignant pleural disease [1],1999-2001,0
+sword,Wales,Female,F,Non-malignant pleural disease [1],2002-2004,0
+sword,Wales,Female,F,Non-malignant pleural disease [1],2005-2007,0
+sword,Wales,Female,F,Non-malignant pleural disease [1],2008-2010,0
+sword,Wales,Female,F,Non-malignant pleural disease [1],2011-2013,0
+sword,Wales,Female,F,Non-malignant pleural disease [1],2014-2016,0
+sword,Wales,Female,F,Non-malignant pleural disease [1],2017-2019,0
+sword,Wales,Female,F,Non-malignant pleural disease [1],2020-2022,0
+sword,Wales,Female,F,Non-malignant pleural disease [1],2023-2025,0
+sword,Wales,Female,G,Mesothelioma,1999-2001,5
+sword,Wales,Female,G,Mesothelioma,2002-2004,1
+sword,Wales,Female,G,Mesothelioma,2005-2007,0
+sword,Wales,Female,G,Mesothelioma,2008-2010,0
+sword,Wales,Female,G,Mesothelioma,2011-2013,4
+sword,Wales,Female,G,Mesothelioma,2014-2016,0
+sword,Wales,Female,G,Mesothelioma,2017-2019,4
+sword,Wales,Female,G,Mesothelioma,2020-2022,0
+sword,Wales,Female,G,Mesothelioma,2023-2025,0
+sword,Wales,Female,I,Pneumoconiosis,1999-2001,0
+sword,Wales,Female,I,Pneumoconiosis,2002-2004,0
+sword,Wales,Female,I,Pneumoconiosis,2005-2007,0
+sword,Wales,Female,I,Pneumoconiosis,2008-2010,0
+sword,Wales,Female,I,Pneumoconiosis,2011-2013,0
+sword,Wales,Female,I,Pneumoconiosis,2014-2016,0
+sword,Wales,Female,I,Pneumoconiosis,2017-2019,0
+sword,Wales,Female,I,Pneumoconiosis,2020-2022,0
+sword,Wales,Female,I,Pneumoconiosis,2023-2025,0
+sword,Wales,Female,J,Other respiratory disease,1999-2001,0
+sword,Wales,Female,J,Other respiratory disease,2002-2004,0
+sword,Wales,Female,J,Other respiratory disease,2005-2007,0
+sword,Wales,Female,J,Other respiratory disease,2008-2010,0
+sword,Wales,Female,J,Other respiratory disease,2011-2013,0
+sword,Wales,Female,J,Other respiratory disease,2014-2016,0
+sword,Wales,Female,J,Other respiratory disease,2017-2019,0
+sword,Wales,Female,J,Other respiratory disease,2020-2022,0
+sword,Wales,Female,J,Other respiratory disease,2023-2025,0
+sword,Wales,Female,R,Total number of diagnoses,1999-2001,22
+sword,Wales,Female,R,Total number of diagnoses,2002-2004,7
+sword,Wales,Female,R,Total number of diagnoses,2005-2007,21
+sword,Wales,Female,R,Total number of diagnoses,2008-2010,5
+sword,Wales,Female,R,Total number of diagnoses,2011-2013,9
+sword,Wales,Female,R,Total number of diagnoses,2014-2016,1
+sword,Wales,Female,R,Total number of diagnoses,2017-2019,9
+sword,Wales,Female,R,Total number of diagnoses,2020-2022,0
+sword,Wales,Female,R,Total number of diagnoses,2023-2025,1
+sword,Wales,Female,T,Total number of individuals,1999-2001,18
+sword,Wales,Female,T,Total number of individuals,2002-2004,7
+sword,Wales,Female,T,Total number of individuals,2005-2007,21
+sword,Wales,Female,T,Total number of individuals,2008-2010,5
+sword,Wales,Female,T,Total number of individuals,2011-2013,9
+sword,Wales,Female,T,Total number of individuals,2014-2016,1
+sword,Wales,Female,T,Total number of individuals,2017-2019,9
+sword,Wales,Female,T,Total number of individuals,2020-2022,0
+sword,Wales,Female,T,Total number of individuals,2023-2025,1
+sword,Wales,Male,A,Asthma,1999-2001,11
+sword,Wales,Male,A,Asthma,2002-2004,11
+sword,Wales,Male,A,Asthma,2005-2007,3
+sword,Wales,Male,A,Asthma,2008-2010,2
+sword,Wales,Male,A,Asthma,2011-2013,4
+sword,Wales,Male,A,Asthma,2014-2016,2
+sword,Wales,Male,A,Asthma,2017-2019,12
+sword,Wales,Male,A,Asthma,2020-2022,0
+sword,Wales,Male,A,Asthma,2023-2025,3
+sword,Wales,Male,B,Inhalation accidents,1999-2001,0
+sword,Wales,Male,B,Inhalation accidents,2002-2004,1
+sword,Wales,Male,B,Inhalation accidents,2005-2007,1
+sword,Wales,Male,B,Inhalation accidents,2008-2010,8
+sword,Wales,Male,B,Inhalation accidents,2011-2013,4
+sword,Wales,Male,B,Inhalation accidents,2014-2016,4
+sword,Wales,Male,B,Inhalation accidents,2017-2019,0
+sword,Wales,Male,B,Inhalation accidents,2020-2022,0
+sword,Wales,Male,B,Inhalation accidents,2023-2025,0
+sword,Wales,Male,C,Hypersensitivity pneumonitis,1999-2001,1
+sword,Wales,Male,C,Hypersensitivity pneumonitis,2002-2004,4
+sword,Wales,Male,C,Hypersensitivity pneumonitis,2005-2007,0
+sword,Wales,Male,C,Hypersensitivity pneumonitis,2008-2010,8
+sword,Wales,Male,C,Hypersensitivity pneumonitis,2011-2013,0
+sword,Wales,Male,C,Hypersensitivity pneumonitis,2014-2016,0
+sword,Wales,Male,C,Hypersensitivity pneumonitis,2017-2019,1
+sword,Wales,Male,C,Hypersensitivity pneumonitis,2020-2022,0
+sword,Wales,Male,C,Hypersensitivity pneumonitis,2023-2025,0
+sword,Wales,Male,D,Bronchitis/emphysema (COPD),1999-2001,0
+sword,Wales,Male,D,Bronchitis/emphysema (COPD),2002-2004,0
+sword,Wales,Male,D,Bronchitis/emphysema (COPD),2005-2007,8
+sword,Wales,Male,D,Bronchitis/emphysema (COPD),2008-2010,0
+sword,Wales,Male,D,Bronchitis/emphysema (COPD),2011-2013,4
+sword,Wales,Male,D,Bronchitis/emphysema (COPD),2014-2016,0
+sword,Wales,Male,D,Bronchitis/emphysema (COPD),2017-2019,0
+sword,Wales,Male,D,Bronchitis/emphysema (COPD),2020-2022,0
+sword,Wales,Male,D,Bronchitis/emphysema (COPD),2023-2025,0
+sword,Wales,Male,E,Infectious disease,1999-2001,0
+sword,Wales,Male,E,Infectious disease,2002-2004,0
+sword,Wales,Male,E,Infectious disease,2005-2007,0
+sword,Wales,Male,E,Infectious disease,2008-2010,0
+sword,Wales,Male,E,Infectious disease,2011-2013,0
+sword,Wales,Male,E,Infectious disease,2014-2016,0
+sword,Wales,Male,E,Infectious disease,2017-2019,0
+sword,Wales,Male,E,Infectious disease,2020-2022,0
+sword,Wales,Male,E,Infectious disease,2023-2025,0
+sword,Wales,Male,F,Non-malignant pleural disease [1],1999-2001,43
+sword,Wales,Male,F,Non-malignant pleural disease [1],2002-2004,84
+sword,Wales,Male,F,Non-malignant pleural disease [1],2005-2007,105
+sword,Wales,Male,F,Non-malignant pleural disease [1],2008-2010,21
+sword,Wales,Male,F,Non-malignant pleural disease [1],2011-2013,46
+sword,Wales,Male,F,Non-malignant pleural disease [1],2014-2016,20
+sword,Wales,Male,F,Non-malignant pleural disease [1],2017-2019,26
+sword,Wales,Male,F,Non-malignant pleural disease [1],2020-2022,0
+sword,Wales,Male,F,Non-malignant pleural disease [1],2023-2025,0
+sword,Wales,Male,G,Mesothelioma,1999-2001,65
+sword,Wales,Male,G,Mesothelioma,2002-2004,41
+sword,Wales,Male,G,Mesothelioma,2005-2007,49
+sword,Wales,Male,G,Mesothelioma,2008-2010,43
+sword,Wales,Male,G,Mesothelioma,2011-2013,30
+sword,Wales,Male,G,Mesothelioma,2014-2016,14
+sword,Wales,Male,G,Mesothelioma,2017-2019,17
+sword,Wales,Male,G,Mesothelioma,2020-2022,12
+sword,Wales,Male,G,Mesothelioma,2023-2025,6
+sword,Wales,Male,H,Lung cancer,1999-2001,0
+sword,Wales,Male,H,Lung cancer,2002-2004,12
+sword,Wales,Male,H,Lung cancer,2005-2007,0
+sword,Wales,Male,H,Lung cancer,2008-2010,4
+sword,Wales,Male,H,Lung cancer,2011-2013,4
+sword,Wales,Male,H,Lung cancer,2014-2016,0
+sword,Wales,Male,H,Lung cancer,2017-2019,0
+sword,Wales,Male,H,Lung cancer,2020-2022,0
+sword,Wales,Male,H,Lung cancer,2023-2025,0
+sword,Wales,Male,I,Pneumoconiosis,1999-2001,19
+sword,Wales,Male,I,Pneumoconiosis,2002-2004,10
+sword,Wales,Male,I,Pneumoconiosis,2005-2007,18
+sword,Wales,Male,I,Pneumoconiosis,2008-2010,11
+sword,Wales,Male,I,Pneumoconiosis,2011-2013,17
+sword,Wales,Male,I,Pneumoconiosis,2014-2016,0
+sword,Wales,Male,I,Pneumoconiosis,2017-2019,4
+sword,Wales,Male,I,Pneumoconiosis,2020-2022,0
+sword,Wales,Male,I,Pneumoconiosis,2023-2025,2
+sword,Wales,Male,J,Other respiratory disease,1999-2001,0
+sword,Wales,Male,J,Other respiratory disease,2002-2004,1
+sword,Wales,Male,J,Other respiratory disease,2005-2007,8
+sword,Wales,Male,J,Other respiratory disease,2008-2010,1
+sword,Wales,Male,J,Other respiratory disease,2011-2013,0
+sword,Wales,Male,J,Other respiratory disease,2014-2016,0
+sword,Wales,Male,J,Other respiratory disease,2017-2019,0
+sword,Wales,Male,J,Other respiratory disease,2020-2022,0
+sword,Wales,Male,J,Other respiratory disease,2023-2025,0
+sword,Wales,Male,R,Total number of diagnoses,1999-2001,152
+sword,Wales,Male,R,Total number of diagnoses,2002-2004,184
+sword,Wales,Male,R,Total number of diagnoses,2005-2007,197
+sword,Wales,Male,R,Total number of diagnoses,2008-2010,98
+sword,Wales,Male,R,Total number of diagnoses,2011-2013,111
+sword,Wales,Male,R,Total number of diagnoses,2014-2016,40
+sword,Wales,Male,R,Total number of diagnoses,2017-2019,61
+sword,Wales,Male,R,Total number of diagnoses,2020-2022,17
+sword,Wales,Male,R,Total number of diagnoses,2023-2025,12
+sword,Wales,Male,T,Total number of individuals,1999-2001,152
+sword,Wales,Male,T,Total number of individuals,2002-2004,173
+sword,Wales,Male,T,Total number of individuals,2005-2007,188
+sword,Wales,Male,T,Total number of individuals,2008-2010,93
+sword,Wales,Male,T,Total number of individuals,2011-2013,111
+sword,Wales,Male,T,Total number of individuals,2014-2016,40
+sword,Wales,Male,T,Total number of individuals,2017-2019,61
+sword,Wales,Male,T,Total number of individuals,2020-2022,17
+sword,Wales,Male,T,Total number of individuals,2023-2025,11
+sword,Wales,Total,A,Asthma,1999-2001,25
+sword,Wales,Total,A,Asthma,2002-2004,17
+sword,Wales,Total,A,Asthma,2005-2007,19
+sword,Wales,Total,A,Asthma,2008-2010,6
+sword,Wales,Total,A,Asthma,2011-2013,8
+sword,Wales,Total,A,Asthma,2014-2016,2
+sword,Wales,Total,A,Asthma,2017-2019,17
+sword,Wales,Total,A,Asthma,2020-2022,1
+sword,Wales,Total,A,Asthma,2023-2025,4
+sword,Wales,Total,B,Inhalation accidents,1999-2001,0
+sword,Wales,Total,B,Inhalation accidents,2002-2004,1
+sword,Wales,Total,B,Inhalation accidents,2005-2007,1
+sword,Wales,Total,B,Inhalation accidents,2008-2010,8
+sword,Wales,Total,B,Inhalation accidents,2011-2013,4
+sword,Wales,Total,B,Inhalation accidents,2014-2016,4
+sword,Wales,Total,B,Inhalation accidents,2017-2019,0
+sword,Wales,Total,B,Inhalation accidents,2020-2022,0
+sword,Wales,Total,B,Inhalation accidents,2023-2025,0
+sword,Wales,Total,C,Hypersensitivity pneumonitis,1999-2001,1
+sword,Wales,Total,C,Hypersensitivity pneumonitis,2002-2004,4
+sword,Wales,Total,C,Hypersensitivity pneumonitis,2005-2007,0
+sword,Wales,Total,C,Hypersensitivity pneumonitis,2008-2010,8
+sword,Wales,Total,C,Hypersensitivity pneumonitis,2011-2013,0
+sword,Wales,Total,C,Hypersensitivity pneumonitis,2014-2016,0
+sword,Wales,Total,C,Hypersensitivity pneumonitis,2017-2019,1
+sword,Wales,Total,C,Hypersensitivity pneumonitis,2020-2022,0
+sword,Wales,Total,C,Hypersensitivity pneumonitis,2023-2025,0
+sword,Wales,Total,D,Bronchitis/emphysema (COPD),1999-2001,0
+sword,Wales,Total,D,Bronchitis/emphysema (COPD),2002-2004,0
+sword,Wales,Total,D,Bronchitis/emphysema (COPD),2005-2007,8
+sword,Wales,Total,D,Bronchitis/emphysema (COPD),2008-2010,0
+sword,Wales,Total,D,Bronchitis/emphysema (COPD),2011-2013,4
+sword,Wales,Total,D,Bronchitis/emphysema (COPD),2014-2016,0
+sword,Wales,Total,D,Bronchitis/emphysema (COPD),2017-2019,0
+sword,Wales,Total,D,Bronchitis/emphysema (COPD),2020-2022,0
+sword,Wales,Total,D,Bronchitis/emphysema (COPD),2023-2025,0
+sword,Wales,Total,E,Infectious disease,1999-2001,0
+sword,Wales,Total,E,Infectious disease,2002-2004,0
+sword,Wales,Total,E,Infectious disease,2005-2007,8
+sword,Wales,Total,E,Infectious disease,2008-2010,0
+sword,Wales,Total,E,Infectious disease,2011-2013,0
+sword,Wales,Total,E,Infectious disease,2014-2016,0
+sword,Wales,Total,E,Infectious disease,2017-2019,0
+sword,Wales,Total,E,Infectious disease,2020-2022,0
+sword,Wales,Total,E,Infectious disease,2023-2025,0
+sword,Wales,Total,F,Non-malignant pleural disease [1],1999-2001,43
+sword,Wales,Total,F,Non-malignant pleural disease [1],2002-2004,84
+sword,Wales,Total,F,Non-malignant pleural disease [1],2005-2007,105
+sword,Wales,Total,F,Non-malignant pleural disease [1],2008-2010,21
+sword,Wales,Total,F,Non-malignant pleural disease [1],2011-2013,46
+sword,Wales,Total,F,Non-malignant pleural disease [1],2014-2016,20
+sword,Wales,Total,F,Non-malignant pleural disease [1],2017-2019,26
+sword,Wales,Total,F,Non-malignant pleural disease [1],2020-2022,0
+sword,Wales,Total,F,Non-malignant pleural disease [1],2023-2025,0
+sword,Wales,Total,G,Mesothelioma,1999-2001,70
+sword,Wales,Total,G,Mesothelioma,2002-2004,42
+sword,Wales,Total,G,Mesothelioma,2005-2007,49
+sword,Wales,Total,G,Mesothelioma,2008-2010,43
+sword,Wales,Total,G,Mesothelioma,2011-2013,34
+sword,Wales,Total,G,Mesothelioma,2014-2016,14
+sword,Wales,Total,G,Mesothelioma,2017-2019,21
+sword,Wales,Total,G,Mesothelioma,2020-2022,12
+sword,Wales,Total,G,Mesothelioma,2023-2025,6
+sword,Wales,Total,H,Lung cancer,1999-2001,0
+sword,Wales,Total,H,Lung cancer,2002-2004,12
+sword,Wales,Total,H,Lung cancer,2005-2007,0
+sword,Wales,Total,H,Lung cancer,2008-2010,4
+sword,Wales,Total,H,Lung cancer,2011-2013,4
+sword,Wales,Total,H,Lung cancer,2014-2016,0
+sword,Wales,Total,H,Lung cancer,2017-2019,0
+sword,Wales,Total,H,Lung cancer,2020-2022,0
+sword,Wales,Total,H,Lung cancer,2023-2025,0
+sword,Wales,Total,I,Pneumoconiosis,1999-2001,19
+sword,Wales,Total,I,Pneumoconiosis,2002-2004,10
+sword,Wales,Total,I,Pneumoconiosis,2005-2007,19
+sword,Wales,Total,I,Pneumoconiosis,2008-2010,11
+sword,Wales,Total,I,Pneumoconiosis,2011-2013,17
+sword,Wales,Total,I,Pneumoconiosis,2014-2016,0
+sword,Wales,Total,I,Pneumoconiosis,2017-2019,4
+sword,Wales,Total,I,Pneumoconiosis,2020-2022,0
+sword,Wales,Total,I,Pneumoconiosis,2023-2025,2
+sword,Wales,Total,J,Other respiratory disease,1999-2001,0
+sword,Wales,Total,J,Other respiratory disease,2002-2004,1
+sword,Wales,Total,J,Other respiratory disease,2005-2007,8
+sword,Wales,Total,J,Other respiratory disease,2008-2010,1
+sword,Wales,Total,J,Other respiratory disease,2011-2013,0
+sword,Wales,Total,J,Other respiratory disease,2014-2016,0
+sword,Wales,Total,J,Other respiratory disease,2017-2019,0
+sword,Wales,Total,J,Other respiratory disease,2020-2022,0
+sword,Wales,Total,J,Other respiratory disease,2023-2025,0
+sword,Wales,Total,R,Total number of diagnoses,1999-2001,174
+sword,Wales,Total,R,Total number of diagnoses,2002-2004,191
+sword,Wales,Total,R,Total number of diagnoses,2005-2007,218
+sword,Wales,Total,R,Total number of diagnoses,2008-2010,103
+sword,Wales,Total,R,Total number of diagnoses,2011-2013,120
+sword,Wales,Total,R,Total number of diagnoses,2014-2016,41
+sword,Wales,Total,R,Total number of diagnoses,2017-2019,70
+sword,Wales,Total,R,Total number of diagnoses,2020-2022,17
+sword,Wales,Total,R,Total number of diagnoses,2023-2025,13
+sword,Wales,Total,T,Total number of individuals,1999-2001,170
+sword,Wales,Total,T,Total number of individuals,2002-2004,180
+sword,Wales,Total,T,Total number of individuals,2005-2007,209
+sword,Wales,Total,T,Total number of individuals,2008-2010,98
+sword,Wales,Total,T,Total number of individuals,2011-2013,119
+sword,Wales,Total,T,Total number of individuals,2014-2016,41
+sword,Wales,Total,T,Total number of individuals,2017-2019,70
+sword,Wales,Total,T,Total number of individuals,2020-2022,17
+sword,Wales,Total,T,Total number of individuals,2023-2025,12
+epiderm,England,Total,A,Contact dermatitis,1999-2001,1604
+epiderm,England,Total,A,Contact dermatitis,2002-2004,1482
+epiderm,England,Total,A,Contact dermatitis,2005-2007,1359
+epiderm,England,Total,A,Contact dermatitis,2008-2010,1109
+epiderm,England,Total,A,Contact dermatitis,2011-2013,885
+epiderm,England,Total,A,Contact dermatitis,2014-2016,931
+epiderm,England,Total,A,Contact dermatitis,2017-2019,753
+epiderm,England,Total,A,Contact dermatitis,2020-2022,233
+epiderm,England,Total,A,Contact dermatitis,2023-2025,188
+epiderm,England,Total,B,Contact urticaria,1999-2001,82
+epiderm,England,Total,B,Contact urticaria,2002-2004,62
+epiderm,England,Total,B,Contact urticaria,2005-2007,80
+epiderm,England,Total,B,Contact urticaria,2008-2010,37
+epiderm,England,Total,B,Contact urticaria,2011-2013,26
+epiderm,England,Total,B,Contact urticaria,2014-2016,38
+epiderm,England,Total,B,Contact urticaria,2017-2019,15
+epiderm,England,Total,B,Contact urticaria,2020-2022,3
+epiderm,England,Total,B,Contact urticaria,2023-2025,0
+epiderm,England,Total,C,Folliculitis/acne,1999-2001,17
+epiderm,England,Total,C,Folliculitis/acne,2002-2004,6
+epiderm,England,Total,C,Folliculitis/acne,2005-2007,10
+epiderm,England,Total,C,Folliculitis/acne,2008-2010,7
+epiderm,England,Total,C,Folliculitis/acne,2011-2013,0
+epiderm,England,Total,C,Folliculitis/acne,2014-2016,0
+epiderm,England,Total,C,Folliculitis/acne,2017-2019,1
+epiderm,England,Total,C,Folliculitis/acne,2020-2022,9
+epiderm,England,Total,C,Folliculitis/acne,2023-2025,1
+epiderm,England,Total,D,Infective,1999-2001,33
+epiderm,England,Total,D,Infective,2002-2004,58
+epiderm,England,Total,D,Infective,2005-2007,7
+epiderm,England,Total,D,Infective,2008-2010,10
+epiderm,England,Total,D,Infective,2011-2013,0
+epiderm,England,Total,D,Infective,2014-2016,1
+epiderm,England,Total,D,Infective,2017-2019,4
+epiderm,England,Total,D,Infective,2020-2022,1
+epiderm,England,Total,D,Infective,2023-2025,0
+epiderm,England,Total,E,Mechanical – traumatic,1999-2001,28
+epiderm,England,Total,E,Mechanical – traumatic,2002-2004,13
+epiderm,England,Total,E,Mechanical – traumatic,2005-2007,33
+epiderm,England,Total,E,Mechanical – traumatic,2008-2010,15
+epiderm,England,Total,E,Mechanical – traumatic,2011-2013,15
+epiderm,England,Total,E,Mechanical – traumatic,2014-2016,1
+epiderm,England,Total,E,Mechanical – traumatic,2017-2019,12
+epiderm,England,Total,E,Mechanical – traumatic,2020-2022,1
+epiderm,England,Total,E,Mechanical – traumatic,2023-2025,0
+epiderm,England,Total,F,Nail,1999-2001,21
+epiderm,England,Total,F,Nail,2002-2004,9
+epiderm,England,Total,F,Nail,2005-2007,14
+epiderm,England,Total,F,Nail,2008-2010,9
+epiderm,England,Total,F,Nail,2011-2013,4
+epiderm,England,Total,F,Nail,2014-2016,9
+epiderm,England,Total,F,Nail,2017-2019,13
+epiderm,England,Total,F,Nail,2020-2022,0
+epiderm,England,Total,F,Nail,2023-2025,0
+epiderm,England,Total,G,Neoplasia,1999-2001,450
+epiderm,England,Total,G,Neoplasia,2002-2004,439
+epiderm,England,Total,G,Neoplasia,2005-2007,577
+epiderm,England,Total,G,Neoplasia,2008-2010,413
+epiderm,England,Total,G,Neoplasia,2011-2013,254
+epiderm,England,Total,G,Neoplasia,2014-2016,218
+epiderm,England,Total,G,Neoplasia,2017-2019,108
+epiderm,England,Total,G,Neoplasia,2020-2022,13
+epiderm,England,Total,G,Neoplasia,2023-2025,0
+epiderm,England,Total,H,Other skin disease,1999-2001,40
+epiderm,England,Total,H,Other skin disease,2002-2004,26
+epiderm,England,Total,H,Other skin disease,2005-2007,30
+epiderm,England,Total,H,Other skin disease,2008-2010,40
+epiderm,England,Total,H,Other skin disease,2011-2013,30
+epiderm,England,Total,H,Other skin disease,2014-2016,20
+epiderm,England,Total,H,Other skin disease,2017-2019,6
+epiderm,England,Total,H,Other skin disease,2020-2022,6
+epiderm,England,Total,H,Other skin disease,2023-2025,5
+epiderm,England,Total,R,Total number of diagnoses,1999-2001,2274
+epiderm,England,Total,R,Total number of diagnoses,2002-2004,2094
+epiderm,England,Total,R,Total number of diagnoses,2005-2007,2110
+epiderm,England,Total,R,Total number of diagnoses,2008-2010,1639
+epiderm,England,Total,R,Total number of diagnoses,2011-2013,1215
+epiderm,England,Total,R,Total number of diagnoses,2014-2016,1219
+epiderm,England,Total,R,Total number of diagnoses,2017-2019,911
+epiderm,England,Total,R,Total number of diagnoses,2020-2022,265
+epiderm,England,Total,R,Total number of diagnoses,2023-2025,208
+epiderm,England,Total,T,Total number of individuals,1999-2001,2230
+epiderm,England,Total,T,Total number of individuals,2002-2004,2061
+epiderm,England,Total,T,Total number of individuals,2005-2007,2083
+epiderm,England,Total,T,Total number of individuals,2008-2010,1603
+epiderm,England,Total,T,Total number of individuals,2011-2013,1192
+epiderm,England,Total,T,Total number of individuals,2014-2016,1177
+epiderm,England,Total,T,Total number of individuals,2017-2019,889
+epiderm,England,Total,T,Total number of individuals,2020-2022,262
+epiderm,England,Total,T,Total number of individuals,2023-2025,203
+epiderm,Scotland,Total,A,Contact dermatitis,1999-2001,246
+epiderm,Scotland,Total,A,Contact dermatitis,2002-2004,189
+epiderm,Scotland,Total,A,Contact dermatitis,2005-2007,134
+epiderm,Scotland,Total,A,Contact dermatitis,2008-2010,143
+epiderm,Scotland,Total,A,Contact dermatitis,2011-2013,137
+epiderm,Scotland,Total,A,Contact dermatitis,2014-2016,82
+epiderm,Scotland,Total,A,Contact dermatitis,2017-2019,119
+epiderm,Scotland,Total,A,Contact dermatitis,2020-2022,24
+epiderm,Scotland,Total,A,Contact dermatitis,2023-2025,33
+epiderm,Scotland,Total,B,Contact urticaria,1999-2001,18
+epiderm,Scotland,Total,B,Contact urticaria,2002-2004,8
+epiderm,Scotland,Total,B,Contact urticaria,2005-2007,3
+epiderm,Scotland,Total,B,Contact urticaria,2008-2010,6
+epiderm,Scotland,Total,B,Contact urticaria,2011-2013,1
+epiderm,Scotland,Total,B,Contact urticaria,2014-2016,1
+epiderm,Scotland,Total,B,Contact urticaria,2017-2019,4
+epiderm,Scotland,Total,B,Contact urticaria,2020-2022,0
+epiderm,Scotland,Total,B,Contact urticaria,2023-2025,0
+epiderm,Scotland,Total,C,Folliculitis/acne,1999-2001,0
+epiderm,Scotland,Total,C,Folliculitis/acne,2002-2004,8
+epiderm,Scotland,Total,C,Folliculitis/acne,2005-2007,0
+epiderm,Scotland,Total,C,Folliculitis/acne,2008-2010,0
+epiderm,Scotland,Total,C,Folliculitis/acne,2011-2013,0
+epiderm,Scotland,Total,C,Folliculitis/acne,2014-2016,0
+epiderm,Scotland,Total,C,Folliculitis/acne,2017-2019,0
+epiderm,Scotland,Total,C,Folliculitis/acne,2020-2022,0
+epiderm,Scotland,Total,C,Folliculitis/acne,2023-2025,0
+epiderm,Scotland,Total,D,Infective,1999-2001,1
+epiderm,Scotland,Total,D,Infective,2002-2004,0
+epiderm,Scotland,Total,D,Infective,2005-2007,0
+epiderm,Scotland,Total,D,Infective,2008-2010,0
+epiderm,Scotland,Total,D,Infective,2011-2013,0
+epiderm,Scotland,Total,D,Infective,2014-2016,0
+epiderm,Scotland,Total,D,Infective,2017-2019,0
+epiderm,Scotland,Total,D,Infective,2020-2022,0
+epiderm,Scotland,Total,D,Infective,2023-2025,0
+epiderm,Scotland,Total,E,Mechanical – traumatic,1999-2001,0
+epiderm,Scotland,Total,E,Mechanical – traumatic,2002-2004,2
+epiderm,Scotland,Total,E,Mechanical – traumatic,2005-2007,0
+epiderm,Scotland,Total,E,Mechanical – traumatic,2008-2010,0
+epiderm,Scotland,Total,E,Mechanical – traumatic,2011-2013,0
+epiderm,Scotland,Total,E,Mechanical – traumatic,2014-2016,0
+epiderm,Scotland,Total,E,Mechanical – traumatic,2017-2019,0
+epiderm,Scotland,Total,E,Mechanical – traumatic,2020-2022,0
+epiderm,Scotland,Total,E,Mechanical – traumatic,2023-2025,0
+epiderm,Scotland,Total,F,Nail,1999-2001,0
+epiderm,Scotland,Total,F,Nail,2002-2004,4
+epiderm,Scotland,Total,F,Nail,2005-2007,0
+epiderm,Scotland,Total,F,Nail,2008-2010,0
+epiderm,Scotland,Total,F,Nail,2011-2013,0
+epiderm,Scotland,Total,F,Nail,2014-2016,0
+epiderm,Scotland,Total,F,Nail,2017-2019,0
+epiderm,Scotland,Total,F,Nail,2020-2022,0
+epiderm,Scotland,Total,F,Nail,2023-2025,0
+epiderm,Scotland,Total,G,Neoplasia,1999-2001,4
+epiderm,Scotland,Total,G,Neoplasia,2002-2004,8
+epiderm,Scotland,Total,G,Neoplasia,2005-2007,20
+epiderm,Scotland,Total,G,Neoplasia,2008-2010,16
+epiderm,Scotland,Total,G,Neoplasia,2011-2013,12
+epiderm,Scotland,Total,G,Neoplasia,2014-2016,9
+epiderm,Scotland,Total,G,Neoplasia,2017-2019,8
+epiderm,Scotland,Total,G,Neoplasia,2020-2022,0
+epiderm,Scotland,Total,G,Neoplasia,2023-2025,0
+epiderm,Scotland,Total,H,Other skin disease,1999-2001,4
+epiderm,Scotland,Total,H,Other skin disease,2002-2004,3
+epiderm,Scotland,Total,H,Other skin disease,2005-2007,4
+epiderm,Scotland,Total,H,Other skin disease,2008-2010,4
+epiderm,Scotland,Total,H,Other skin disease,2011-2013,0
+epiderm,Scotland,Total,H,Other skin disease,2014-2016,0
+epiderm,Scotland,Total,H,Other skin disease,2017-2019,0
+epiderm,Scotland,Total,H,Other skin disease,2020-2022,0
+epiderm,Scotland,Total,H,Other skin disease,2023-2025,1
+epiderm,Scotland,Total,R,Total number of diagnoses,1999-2001,274
+epiderm,Scotland,Total,R,Total number of diagnoses,2002-2004,222
+epiderm,Scotland,Total,R,Total number of diagnoses,2005-2007,161
+epiderm,Scotland,Total,R,Total number of diagnoses,2008-2010,169
+epiderm,Scotland,Total,R,Total number of diagnoses,2011-2013,150
+epiderm,Scotland,Total,R,Total number of diagnoses,2014-2016,92
+epiderm,Scotland,Total,R,Total number of diagnoses,2017-2019,132
+epiderm,Scotland,Total,R,Total number of diagnoses,2020-2022,24
+epiderm,Scotland,Total,R,Total number of diagnoses,2023-2025,34
+epiderm,Scotland,Total,T,Total number of individuals,1999-2001,260
+epiderm,Scotland,Total,T,Total number of individuals,2002-2004,216
+epiderm,Scotland,Total,T,Total number of individuals,2005-2007,160
+epiderm,Scotland,Total,T,Total number of individuals,2008-2010,164
+epiderm,Scotland,Total,T,Total number of individuals,2011-2013,149
+epiderm,Scotland,Total,T,Total number of individuals,2014-2016,91
+epiderm,Scotland,Total,T,Total number of individuals,2017-2019,132
+epiderm,Scotland,Total,T,Total number of individuals,2020-2022,24
+epiderm,Scotland,Total,T,Total number of individuals,2023-2025,34
+epiderm,Wales,Total,A,Contact dermatitis,1999-2001,162
+epiderm,Wales,Total,A,Contact dermatitis,2002-2004,129
+epiderm,Wales,Total,A,Contact dermatitis,2005-2007,129
+epiderm,Wales,Total,A,Contact dermatitis,2008-2010,108
+epiderm,Wales,Total,A,Contact dermatitis,2011-2013,80
+epiderm,Wales,Total,A,Contact dermatitis,2014-2016,89
+epiderm,Wales,Total,A,Contact dermatitis,2017-2019,43
+epiderm,Wales,Total,A,Contact dermatitis,2020-2022,24
+epiderm,Wales,Total,A,Contact dermatitis,2023-2025,47
+epiderm,Wales,Total,B,Contact urticaria,1999-2001,9
+epiderm,Wales,Total,B,Contact urticaria,2002-2004,12
+epiderm,Wales,Total,B,Contact urticaria,2005-2007,15
+epiderm,Wales,Total,B,Contact urticaria,2008-2010,5
+epiderm,Wales,Total,B,Contact urticaria,2011-2013,0
+epiderm,Wales,Total,B,Contact urticaria,2014-2016,0
+epiderm,Wales,Total,B,Contact urticaria,2017-2019,0
+epiderm,Wales,Total,B,Contact urticaria,2020-2022,0
+epiderm,Wales,Total,B,Contact urticaria,2023-2025,0
+epiderm,Wales,Total,C,Folliculitis/acne,1999-2001,0
+epiderm,Wales,Total,C,Folliculitis/acne,2002-2004,4
+epiderm,Wales,Total,C,Folliculitis/acne,2005-2007,0
+epiderm,Wales,Total,C,Folliculitis/acne,2008-2010,0
+epiderm,Wales,Total,C,Folliculitis/acne,2011-2013,0
+epiderm,Wales,Total,C,Folliculitis/acne,2014-2016,0
+epiderm,Wales,Total,C,Folliculitis/acne,2017-2019,0
+epiderm,Wales,Total,C,Folliculitis/acne,2020-2022,0
+epiderm,Wales,Total,C,Folliculitis/acne,2023-2025,0
+epiderm,Wales,Total,D,Infective,1999-2001,0
+epiderm,Wales,Total,D,Infective,2002-2004,0
+epiderm,Wales,Total,D,Infective,2005-2007,0
+epiderm,Wales,Total,D,Infective,2008-2010,0
+epiderm,Wales,Total,D,Infective,2011-2013,1
+epiderm,Wales,Total,D,Infective,2014-2016,0
+epiderm,Wales,Total,D,Infective,2017-2019,0
+epiderm,Wales,Total,D,Infective,2020-2022,0
+epiderm,Wales,Total,D,Infective,2023-2025,0
+epiderm,Wales,Total,E,Mechanical – traumatic,1999-2001,0
+epiderm,Wales,Total,E,Mechanical – traumatic,2002-2004,4
+epiderm,Wales,Total,E,Mechanical – traumatic,2005-2007,5
+epiderm,Wales,Total,E,Mechanical – traumatic,2008-2010,0
+epiderm,Wales,Total,E,Mechanical – traumatic,2011-2013,0
+epiderm,Wales,Total,E,Mechanical – traumatic,2014-2016,1
+epiderm,Wales,Total,E,Mechanical – traumatic,2017-2019,0
+epiderm,Wales,Total,E,Mechanical – traumatic,2020-2022,0
+epiderm,Wales,Total,E,Mechanical – traumatic,2023-2025,0
+epiderm,Wales,Total,F,Nail,1999-2001,0
+epiderm,Wales,Total,F,Nail,2002-2004,0
+epiderm,Wales,Total,F,Nail,2005-2007,4
+epiderm,Wales,Total,F,Nail,2008-2010,0
+epiderm,Wales,Total,F,Nail,2011-2013,0
+epiderm,Wales,Total,F,Nail,2014-2016,0
+epiderm,Wales,Total,F,Nail,2017-2019,0
+epiderm,Wales,Total,F,Nail,2020-2022,0
+epiderm,Wales,Total,F,Nail,2023-2025,0
+epiderm,Wales,Total,G,Neoplasia,1999-2001,4
+epiderm,Wales,Total,G,Neoplasia,2002-2004,20
+epiderm,Wales,Total,G,Neoplasia,2005-2007,8
+epiderm,Wales,Total,G,Neoplasia,2008-2010,4
+epiderm,Wales,Total,G,Neoplasia,2011-2013,0
+epiderm,Wales,Total,G,Neoplasia,2014-2016,0
+epiderm,Wales,Total,G,Neoplasia,2017-2019,0
+epiderm,Wales,Total,G,Neoplasia,2020-2022,0
+epiderm,Wales,Total,G,Neoplasia,2023-2025,0
+epiderm,Wales,Total,H,Other skin disease,1999-2001,0
+epiderm,Wales,Total,H,Other skin disease,2002-2004,0
+epiderm,Wales,Total,H,Other skin disease,2005-2007,9
+epiderm,Wales,Total,H,Other skin disease,2008-2010,0
+epiderm,Wales,Total,H,Other skin disease,2011-2013,4
+epiderm,Wales,Total,H,Other skin disease,2014-2016,4
+epiderm,Wales,Total,H,Other skin disease,2017-2019,4
+epiderm,Wales,Total,H,Other skin disease,2020-2022,0
+epiderm,Wales,Total,H,Other skin disease,2023-2025,0
+epiderm,Wales,Total,R,Total number of diagnoses,1999-2001,175
+epiderm,Wales,Total,R,Total number of diagnoses,2002-2004,170
+epiderm,Wales,Total,R,Total number of diagnoses,2005-2007,169
+epiderm,Wales,Total,R,Total number of diagnoses,2008-2010,117
+epiderm,Wales,Total,R,Total number of diagnoses,2011-2013,85
+epiderm,Wales,Total,R,Total number of diagnoses,2014-2016,94
+epiderm,Wales,Total,R,Total number of diagnoses,2017-2019,47
+epiderm,Wales,Total,R,Total number of diagnoses,2020-2022,28
+epiderm,Wales,Total,R,Total number of diagnoses,2023-2025,47
+epiderm,Wales,Total,T,Total number of individuals,1999-2001,175
+epiderm,Wales,Total,T,Total number of individuals,2002-2004,165
+epiderm,Wales,Total,T,Total number of individuals,2005-2007,161
+epiderm,Wales,Total,T,Total number of individuals,2008-2010,117
+epiderm,Wales,Total,T,Total number of individuals,2011-2013,85
+epiderm,Wales,Total,T,Total number of individuals,2014-2016,93
+epiderm,Wales,Total,T,Total number of individuals,2017-2019,47
+epiderm,Wales,Total,T,Total number of individuals,2020-2022,28
+epiderm,Wales,Total,T,Total number of individuals,2023-2025,47

@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-27",
+  "manuscript": "Manuscript_en_v1_OEM.md",
+  "total_references": 33,
+  "doi_references_n": 25,
+  "official_or_non_doi_references_n": 8,
+  "crossref_ok": 23,
+  "note": "All DOI-indexed references were resolved through the Crossref API on 2026-12-27; Stage 1 reference_verify (20/20 VERIFIED) and Stage 3 OEM self-citation verification (12/12 VERIFIED) cover these DOIs. Official HSE/PEROSH sources are non-DOI and recorded separately.",
+  "doi_references": [
+    {
+      "ref_no": 3,
+      "doi": "10.1016/j.shaw.2016.12.003",
+      "status": "VERIFIED",
+      "title": "The Health and Occupation Research Network: An Evolving Surveillance System",
+      "journal": "Safety and Health at Work",
+      "year": 2017,
+      "volume": "8",
+      "issue": "3",
+      "page": "231-236",
+      "authors": [
+        "Carder Melanie",
+        "Hussey Louise",
+        "Money Annemarie",
+        "Gittins Matthew",
+        "McNamee Roseanne",
+        "Stocks Susan Jill"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 4,
+      "doi": "10.1016/j.shaw.2021.12.1540",
+      "status": "VERIFIED",
+      "title": "Surveillance of Work-Related Occupational Respiratory Disease (SWORD): Three decades of data on occupational respiratory disease in the UK",
+      "journal": "Safety and Health at Work",
+      "year": 2022,
+      "volume": "13",
+      "issue": null,
+      "page": "S253",
+      "authors": [
+        "Van Tongeren Martie",
+        "Iskandar Ireny",
+        "Carder Melanie",
+        "Seed Martin",
+        "Gittins Matthew",
+        "Hoyle Jenny"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 6,
+      "doi": "10.1093/occmed/51.3.204",
+      "status": "VERIFIED",
+      "title": "SWORD '99: surveillance of work-related and occupational respiratory disease in the UK",
+      "journal": "Occupational Medicine",
+      "year": 2001,
+      "volume": "51",
+      "issue": "3",
+      "page": "204-208",
+      "authors": [
+        "Meyer J. D."
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 7,
+      "doi": "10.1136/oem.2007.036731",
+      "status": "VERIFIED",
+      "title": "Measurement of trends in incidence of work-related skin and respiratory diseases, UK 1996–2005",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2008,
+      "volume": "65",
+      "issue": "12",
+      "page": "808-814",
+      "authors": [
+        "McNamee R",
+        "Carder M",
+        "Chen Y",
+        "Agius R"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 8,
+      "doi": "10.1136/oemed-2022-108627",
+      "status": "VERIFIED",
+      "title": "Improving trends estimates for specific work-related ill-health conditions when excess zeros are present in a voluntary health reporting scheme",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2023,
+      "volume": "80",
+      "issue": "5",
+      "page": "280-286",
+      "authors": [
+        "Gittins Matthew",
+        "Carder Melanie",
+        "Seed Martin J",
+        "Iskandar Ireny",
+        "Daniels Sarah Ann Michelle",
+        "van Tongeren Martie"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 9,
+      "doi": "10.1136/oemed-2018-105414",
+      "status": "VERIFIED",
+      "title": "Emerging trends in the UK incidence of occupational asthma: should we be worried?",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2019,
+      "volume": "76",
+      "issue": "6",
+      "page": "396-397",
+      "authors": [
+        "Seed Martin J",
+        "Carder Melanie",
+        "Gittins Matthew",
+        "Sen Dil",
+        "Money Annemarie",
+        "Fishwick David"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 10,
+      "doi": "10.1136/oemed-2023-108884",
+      "status": "VERIFIED",
+      "title": "Irritant asthma and work: cases from the UK SWORD reporting scheme from 1999 to 2018",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2023,
+      "volume": "80",
+      "issue": "10",
+      "page": "553-557",
+      "authors": [
+        "Fishwick David",
+        "Carder Melanie",
+        "Iskandar Ireny",
+        "Fishwick Beth Charlotte",
+        "van Tongeren Martie"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 11,
+      "doi": "10.1136/oemed-2021-107947",
+      "status": "VERIFIED",
+      "title": "Occupational inhalational accidents: analysis of cases from the UK SWORD reporting scheme from 1999 to 2018",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2022,
+      "volume": "79",
+      "issue": "9",
+      "page": "628-630",
+      "authors": [
+        "Fishwick David",
+        "Carder Melanie",
+        "Iskandar Ireny",
+        "Fishwick Beth Charlotte",
+        "van Tongeren Martie"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 12,
+      "doi": "10.1136/oemed-2023-109066",
+      "status": "VERIFIED",
+      "title": "Trends in work-related respiratory diseases attributed to nickel, chromium and cobalt in the UK: descriptive findings from The Health and Occupation Research (THOR) network 1996–2019",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2024,
+      "volume": "81",
+      "issue": "4",
+      "page": "220-224",
+      "authors": [
+        "Iskandar Ireny Y K",
+        "Gawkrodger David J",
+        "Byrne Laura",
+        "Gittins Matthew",
+        "Carder Melanie",
+        "Fishwick David"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 13,
+      "doi": "10.1093/occmed/kqae057",
+      "status": "error",
+      "error": "URLError(TimeoutError('_ssl.c:1064: The handshake operation timed out'))"
+    },
+    {
+      "ref_no": 14,
+      "doi": "10.1093/bjd/ljad488",
+      "status": "error",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "ref_no": 15,
+      "doi": "10.1371/journal.pone.0345318",
+      "status": "VERIFIED",
+      "title": "Global reporting and underreporting of occupational diseases: A systematic review",
+      "journal": "PLOS One",
+      "year": 2026,
+      "volume": "21",
+      "issue": "3",
+      "page": "e0345318",
+      "authors": [
+        "Khoe Levina Chandra",
+        "Fitriana Saldi Siti Rizny",
+        "Isbayuputra Marsen",
+        "Mansyur Muchtaruddin",
+        "Wiseman Virginia",
+        "Asante Augustine"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 16,
+      "doi": "10.1136/thorax-2024-221715",
+      "status": "VERIFIED",
+      "title": "Artificial stone silicosis: a UK case series",
+      "journal": "Thorax",
+      "year": 2024,
+      "volume": "79",
+      "issue": "10",
+      "page": "979-981",
+      "authors": [
+        "Feary Johanna",
+        "Devaraj Anand",
+        "Burton Matthew",
+        "Chua Felix",
+        "Coker Robina K",
+        "Datta Arnab"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 17,
+      "doi": "10.1136/bmj.q1755",
+      "status": "VERIFIED",
+      "title": "Doctors call for ban on cutting artificial stone after reporting first UK cases of silicosis",
+      "journal": "BMJ",
+      "year": 2024,
+      "volume": null,
+      "issue": null,
+      "page": "q1755",
+      "authors": [
+        "Wise Jacqui"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 18,
+      "doi": "10.1136/oemed-2023-108892",
+      "status": "VERIFIED",
+      "title": "Prevalence and risk factors for silicosis among a large cohort of stone benchtop industry workers",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2023,
+      "volume": "80",
+      "issue": "8",
+      "page": "439-446",
+      "authors": [
+        "Hoy Ryan F",
+        "Dimitriadis Christina",
+        "Abramson Michael",
+        "Glass Deborah C",
+        "Gwini StellaMay",
+        "Hore-Lacy Fiona"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 19,
+      "doi": "10.1136/oemed-2024-109526",
+      "status": "VERIFIED",
+      "title": "Autoimmune diseases, autoantibody status and silicosis in a cohort of 1238 workers from the artificial stone benchtop industry",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2024,
+      "volume": "81",
+      "issue": "8",
+      "page": "388-394",
+      "authors": [
+        "Tomic Dunya",
+        "Hoy Ryan F",
+        "Sin Jesselyn",
+        "Jimenez Martin Javier",
+        "Gwini Stella May",
+        "Barnes Hayley"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 20,
+      "doi": "10.1136/oemed-2024-109708",
+      "status": "VERIFIED",
+      "title": "Should engineered stone products be banned?",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2024,
+      "volume": "81",
+      "issue": "7",
+      "page": "329-330",
+      "authors": [
+        "Kromhout Hans",
+        "van Tongeren Martie",
+        "Cherrie John W"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 21,
+      "doi": "10.1136/oemed-2026-111388",
+      "status": "VERIFIED",
+      "title": "Engineered stone silicosis: prohibition needed after the failure of control",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2026,
+      "volume": null,
+      "issue": null,
+      "page": "oemed-2026-111388",
+      "authors": [
+        "Hoy Ryan F",
+        "Glass Deborah C",
+        "Van Tongeren Martie",
+        "Slater Michael",
+        "Kromhout Hans",
+        "Sim Malcolm R"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 22,
+      "doi": "10.1186/s12995-025-00455-8",
+      "status": "VERIFIED",
+      "title": "A review of silicosis and other silica-related diseases in the engineered stone countertop processing industry",
+      "journal": "Journal of Occupational Medicine and Toxicology",
+      "year": 2025,
+      "volume": "20",
+      "issue": "1",
+      "page": null,
+      "authors": [
+        "Fazio Jane C.",
+        "Viragh Karoly",
+        "Houlroyd Jenny",
+        "Gandhi Sheiphali A."
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 23,
+      "doi": "10.1002/ajim.23704",
+      "status": "VERIFIED",
+      "title": "The Rapid Rise of Silicosis in Victoria, Australia Associated With Artificial Stone Countertop Industry Work",
+      "journal": "American Journal of Industrial Medicine",
+      "year": 2025,
+      "volume": "68",
+      "issue": "4",
+      "page": "358-367",
+      "authors": [
+        "Hoy Ryan F.",
+        "Tomic Dunya",
+        "Gwini StellaMay",
+        "Dimitriadis Christina",
+        "Abramson Michael",
+        "Collie Alex"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 24,
+      "doi": "10.1136/oemed-2025-epicohabstracts.267",
+      "status": "VERIFIED",
+      "title": "8290541 Early investigation of post COVID trends in work-related ill-health from the UK’s reporting schemes",
+      "journal": "Tuesday Posters",
+      "year": 2025,
+      "volume": null,
+      "issue": null,
+      "page": "A109.1-A109",
+      "authors": [
+        "Gittins Matthew",
+        "Iheozor-Ejiofor Zipporah",
+        "Carder Mel",
+        "Fishwick David",
+        "Wiggans Ruth",
+        "McHale George"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 30,
+      "doi": "10.1136/oemed-2025-110183",
+      "status": "VERIFIED",
+      "title": "Atopy, asthma symptoms and eosinophilic airway inflammation in British woodworkers",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2025,
+      "volume": "82",
+      "issue": "11",
+      "page": "527-533",
+      "authors": [
+        "Wiggans Ruth Eleanor",
+        "Sumner Jade",
+        "Robinson Edward W",
+        "Young Charlotte",
+        "Simpson Andrew",
+        "Yates Timothy"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 31,
+      "doi": "10.1136/oemed-2025-110401",
+      "status": "VERIFIED",
+      "title": "Using social media to highlight inhaled occupational exposures as a cause of lung disease",
+      "journal": "Occupational and Environmental Medicine",
+      "year": 2026,
+      "volume": "83",
+      "issue": "4",
+      "page": "217-222",
+      "authors": [
+        "Fishwick David",
+        "De Matteis Sara",
+        "van Tongeren Martie",
+        "Thompson Emma",
+        "Heederik Dick J J",
+        "Weldam Saskia"
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 32,
+      "doi": "10.1034/j.1600-0536.2002.460505.x",
+      "status": "VERIFIED",
+      "title": "Prognosis and work absence due to occupational contact dermatitis",
+      "journal": "Contact Dermatitis",
+      "year": 2002,
+      "volume": "46",
+      "issue": "5",
+      "page": "273-279",
+      "authors": [
+        "Adisesh A.",
+        "Meyer J. D.",
+        "Cherry N. M."
+      ],
+      "crossref_ok": true
+    },
+    {
+      "ref_no": 33,
+      "doi": "10.1371/journal.pmed.0040296",
+      "status": "VERIFIED",
+      "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies",
+      "journal": "PLoS Medicine",
+      "year": 2007,
+      "volume": "4",
+      "issue": "10",
+      "page": "e296",
+      "authors": [
+        "von Elm Erik",
+        "Altman Douglas G",
+        "Egger Matthias",
+        "Pocock Stuart J",
+        "Gøtzsche Peter C",
+        "Vandenbroucke Jan P"
+      ],
+      "crossref_ok": true
+    }
+  ],
+  "official_or_non_doi_references": [
+    {
+      "ref_no": 1,
+      "type": "official_web_source",
+      "title": "HSE sources of data: THOR paragraph (updated 16 November 2026)",
+      "url": "https://www.hse.gov.uk/statistics/sources.htm",
+      "verification": "Official HSE page, cached thor_page.html in Stage 1 cache."
+    },
+    {
+      "ref_no": 2,
+      "type": "official_web_source",
+      "title": "HSE Background Quality Report: Work-related ill health statistics based on reports by specialist physicians to THOR (2015)",
+      "url": "https://www.hse.gov.uk/statistics/assets/docs/thor-background-quality-report.pdf",
+      "verification": "Official HSE PDF, cached in Stage 1 cache."
+    },
+    {
+      "ref_no": 5,
+      "type": "official_data_tables",
+      "title": "HSE THOR tables THORR01–THORR06 and THORS01–THORS06 (published 19 November 2026)",
+      "url": "https://www.hse.gov.uk/statistics/tables/",
+      "verification": "Official HSE data tables, 12 xlsx cached and SHA-256 recorded in build_meta.json."
+    },
+    {
+      "ref_no": 25,
+      "type": "official_web_source",
+      "title": "HSE Work-related asthma statistics, 2026 (asthma.pdf, 19 November 2026)",
+      "url": "https://www.hse.gov.uk/statistics/assets/docs/asthma.pdf",
+      "verification": "Official HSE PDF, cached in Stage 1 cache."
+    },
+    {
+      "ref_no": 26,
+      "type": "official_web_source",
+      "title": "HSE Work-related skin disease statistics, 2026 (skin.pdf, 19 November 2026)",
+      "url": "https://www.hse.gov.uk/statistics/assets/docs/skin.pdf",
+      "verification": "Official HSE PDF, cached in Stage 1 cache."
+    },
+    {
+      "ref_no": 27,
+      "type": "official_web_source",
+      "title": "HSE Silicosis statistics in Great Britain, 2026 (pneumoconiosis-and-silicosis.pdf, 19 November 2026)",
+      "url": "https://www.hse.gov.uk/statistics/assets/docs/pneumoconiosis-and-silicosis.pdf",
+      "verification": "Official HSE PDF, cached in Stage 1 cache."
+    },
+    {
+      "ref_no": 28,
+      "type": "official_web_source",
+      "title": "HSE Occupational lung disease statistics in Great Britain, 2026 (respiratory-diseases.pdf, 19 November 2026)",
+      "url": "https://www.hse.gov.uk/statistics/assets/docs/respiratory-diseases.pdf",
+      "verification": "Official HSE PDF, cached in Stage 1 cache."
+    },
+    {
+      "ref_no": 29,
+      "type": "conference_presentation",
+      "title": "PEROSH 2025 presentation: The Health and Occupation Research Network: 35 years of occupational disease data in the UK",
+      "url": "https://perosh.eu/wp-content/uploads/2025/12/K3-Martie-Van-Tongeren.pdf",
+      "verification": "Conference slides (not peer reviewed), cached in Stage 1 cache."
+    }
+  ]
+}

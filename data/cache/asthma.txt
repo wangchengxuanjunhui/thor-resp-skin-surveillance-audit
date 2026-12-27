@@ -1,0 +1,493 @@
+ 
+Work-related asthma 
+statistics, 2026 
+Data up to March 2026 
+Annual statistics 
+Published 19th November 2026 
+ 
+Work-related asthma statistics, 2026 
+2 
+ 
+ 
+Work-related asthma statistics, 2026 
+3 
+ 
+Table of Contents 
+Work-related asthma summary 4 
+Introduction 5 
+Overall scale of occupational asthma and trends in incidence 6 
+Chest physician-diagnosed occupational asthma and Industrial Injuries Disablement 
+Benefit cases 6 
+Self-reported breathing and lung problems 9 
+Causal agents for occupational asthma 10 
+Occupation and industry 13 
+Occupation 13 
+Industry 14 
+Technical notes 16 
+Disease definition 16 
+Data sources 17 
+Evidence about the overall scale of work-related and occupational asthma 17 
+References 19 
+Accredited Official Statistics 20 
+ 
+ 
+Work-related asthma statistics, 2026 
+4 
+ 
+Work-related asthma summary 
+Work-related asthma includes occupational asthma that is specifically caused by 
+workplace exposures and work-aggravated asthma in which pre-existing cases are 
+made worse by work. 
+Estimating the overall incidence of work-related asthma is challenging. A key source 
+of statistics on occupational asthma is the reporting of cases by chest physicians 
+participating in the SWORD scheme within The Health and Occupation Reporting 
+(THOR) network. These statistics allow assessment of causative agents and 
+variation in incidence by occupation and industry and changes over time. However, 
+they underestimate the overall incidence since only those cases referred to 
+consultants and subsequently reported are included. 
+• Reporting by physicians in THOR is known to have been affected by the 
+coronavirus pandemic, particularly between 2020 and 2022 so these 
+statistics must be interpreted with caution. 
+• Statistical modelling of the THOR data to take account of some of the main 
+effects on reporting suggests that the rate of annual new cases of 
+occupational asthma has been broadly constant since 2010. However, there 
+is uncertainty as to whether the full effects on reporting behaviour during, and 
+post-pandemic have been taken into account. In the 5 years immediately 
+prior to the coronavirus pandemic (2015 to 2019) there was some evidence 
+of an increase in the annual rate; the subsequent reduction in the rates may 
+still be being influenced by effects on reporting. 
+• There were an estimated 68 estimated new cases of occupational asthma 
+reported by doctors participating in THOR in 2025 compared with 51 in 2024. 
+• There were 40 new cases of occupational asthma assessed for Industrial 
+Injuries Disablement Benefit (IIDB) in 2025 and 35 in 2024 compared with an 
+average of around 35 per year for three years 2017 to 2019. 
+• There are currently an estimated 22,000 new cases of self-reported 
+‘breathing or lung problems’ caused or made worse by work over the last 3 
+years according to the Labour Force Survey. A substantial minority of these 
+cases may be work-related asthma. 
+• ‘Flour’ and ‘Isocyanates’ continue to be commonly cited causal agents for 
+occupational asthma by chest physicians and for IIDB cases. 
+Work-related asthma statistics, 2026 
+5 
+ 
+Introduction 
+There is no universally accepted definition of ‘occupational asthma’, though it is 
+typically defined as new onset adult asthma caused by workplace exposures and 
+not by factors outside the workplace. 
+‘Work-aggravated asthma’ typically refers to pre-existing cases made worse by non-
+specific factors in the workplace. 
+A more general description ‘work-related asthma’ can be used to include all cases 
+where there is some association between symptoms and work – i.e. it can refer to 
+both occupational and work-aggravated asthma. 
+Many cases of occupational asthma are allergic in nature and typically involve a 
+latency period between first exposure to a respiratory sensitiser in the workplace 
+and the onset of symptoms. Asthma cases caused by irritants typically occur within 
+a period of hours following exposure to high levels of an irritant gas, fume or vapour 
+in the workplace. 
+Estimation of the overall scale of the disease, trends in incidence, and identification 
+of high-risk occupations and activities, relies on a variety of sources of data each 
+with different strengths and weaknesses. 
+A key data source is the Health and Occupation Reporting (THOR) network 
+(SWORD scheme) in which chest physicians identify cases of occupational 
+respiratory disease seen in their clinics. THOR statistics for 2020, 2021 and 2022 
+were particularly disrupted by the effects of the coronavirus pandemic [1]. Although 
+estimates are provided for these years, they must be treated with caution. 
+ 
+Work-related asthma statistics, 2026 
+6 
+ 
+Overall scale of occupational asthma 
+and trends in incidence 
+Chest physician-diagnosed occupational asthma and 
+Industrial Injuries Disablement Benefit cases 
+Estimating the overall incidence of work-related asthma and trends is challenging. A 
+key source of statistics on occupational asthma is the reporting of cases by chest 
+physicians participating in the SWORD scheme within The Health and Occupation 
+Reporting (THOR) network. However, statistics based on THOR will underestimate 
+the true incidence since only those cases referred to consultants and subsequently 
+reported are included. 
+Data from THOR can be used as the basis for assessing time trends in the annual 
+incidence of occupational asthma. However, numbers of estimated annual cases 
+can be affected by various factors as well as true changes in incidence, including 
+the number and type of specialists participating in the scheme and their reporting 
+behaviour. The University of Manchester has developed a statistical model to 
+assess relative changes in annual incidence by taking into account some of these 
+effects and this gives the best guide about year-on-year changes [1]. 
+Figure 1A shows the estimated annual incidence of chest physician-diagnosed 
+occupational asthma relative to 2019 based on this statistical modelling by the 
+University of Manchester. The model is consistent with a modest annual reduction in 
+occupational asthma of around 3.25% per year over the period 2010-2025. 
+However, caution is needed in interpreting patterns of incidence after 2019 since it 
+is not clear whether the full effects reporting behaviour during, and post-pandemic 
+have been taken into account by the statistical model. Furthermore, Figure 1A 
+suggest that annual incidence may have been increasing just prior to the pandemic. 
+In view of this additional uncertainty it seems likely that current annual incidence 
+remains similar to that seen prior to 2019. 
+The importance of the statistical modelling for assessing time trends is emphasised 
+from Figure 1B. This shows a clear reduction in the estimated annual number of 
+occupational asthma cases from THOR with no adjustment for reporting effects 
+(dark red bars). 
+Work-related asthma statistics, 2026 
+7 
+ 
+Figure 1B also shows annual new cases assessed for Industrial Injuries 
+Disablement Benefit (IIDB) which are suggestive of a downward trend (light red 
+bars). 
+Figure 1A: Estimated rate of annual new cases reported by chest physicians 
+relative to 2019 (SWORD) 
+ 
+Note. Caution is needed in interpreting the trend in incidence beyond 2019 since it 
+is not clear whether the full effects reporting behaviour during, and post-pandemic 
+have been taken into account by the statistical model. 
+The statistical modelling by the University of Manchester also suggests: 
+• The annual average change in the incidence of asthma between 1999 and 
+2025 was -5.69% (95% CI: -6.54% , -4.84%). 
+• For the period 2010 and 2025, there was also some evidence for a decline in 
+the incidence of asthma though this was less pronounced at ‐3.25% per year 
+(95% CI: ‐5.34%, ‐1.12%). 
+• There was some limited evidence of reporting fatigue by chest physicians 
+which these estimates do not take account of (since reporting fatigue can 
+only be assessed for respiratory disease reporting overall and not for specific 
+disease types). Allowing for reporting fatigue reduced the size of the 
+estimated annual change in incidence of overall respiratory disease from ‐
+
+Work-related asthma statistics, 2026 
+8 
+ 
+3.21% per year (95% CI: ‐3.67%, ‐2.76%) to ‐2.53% per year (95% CI:  
+-3.00%, -2.06%) over the long-term period 1998-2025. 
+Figure 1B: Estimated number of cases reported by chest physicians (SWORD) 
+and IIDB cases 
+ 
+Figures based on consultant diagnosed cases are likely to be an underestimate of 
+the true scale of occupational asthma. 
+Note. Annual estimated numbers of new cases of occupational asthma based on 
+reporting to THOR (SWORD cases) do not take account of factors affecting 
+reporting behaviour, whereas these are taken into account in the relative incidence 
+figures shown Figure 1A 
+In 2025, there were 40 new cases of occupational asthma assessed for Industrial 
+Injuries Disablement Benefit (IIDB) compared with 35 in 2024. Over the period 
+2010-2019 there were on average 73 cases per year, of which around 20% were 
+among women (see table IIDB01 
+https://www.hse.gov.uk/statistics/assets/docs/iidb01.xlsx). 
+There is likely to be some overlap between the SWORD and IIDB occupational 
+asthma cases. However, IIDB numbers tend to be lower than SWORD since the 
+scheme may tend to pick up fewer cases arising from substances or in occupational 
+settings where the link with asthma is less well established or well known. 
+Furthermore, the self-employed are not covered by the IIDB scheme and the level of 
+compensation available for even those who are severely disabled may not provide 
+sufficient incentive for all eligible individuals to apply. 
+
+Work-related asthma statistics, 2026 
+9 
+ 
+Reports to SWORD include only those cases of asthma that were serious enough to 
+be seen by a chest physician. The majority, but not all, of eligible chest physicians 
+are included in the scheme, and some of those who are included do not report any 
+cases [2]. 
+The THOR data (THORR02 – see 
+https://www.hse.gov.uk/statistics/assets/docs/thorr02.xlsx) suggest that 
+occupational asthma affects workers of a wide range of ages: percentages of cases 
+falling into the different age groups were 17% for 25-34 years, 17% for 35-44 years, 
+25% for 45-54 years and 29% for 55-64 years. 
+Self-reported breathing and lung problems 
+There were an estimated 22,000 (95% confidence interval:14,000 - 29,000) new 
+cases of self-reported ‘breathing or lung problems’ each year caused or made worse 
+by work according to the Labour Force Survey (LFS) over the last three years 
+[Table-2 lfsilltyp www.hse.gov.uk/statistics/assets/docs/lfsilltyp.xlsx] . A substantial 
+minority of these cases may be consistent with work-related asthma (see the 
+Technical Notes). 
+There were an estimated 55,000 (95% confidence interval: 42,000 - 68,000) 
+prevalent cases of self-reported ‘breathing or lung problems’ each year caused or 
+made worse by work according to the Labour Force Survey (LFS) over the last three 
+years [Table-1 lfsilltyp www.hse.gov.uk/statistics/assets/docs/lfsilltyp.xlsx] 
+ 
+Work-related asthma statistics, 2026 
+10 
+ 
+Causal agents for occupational asthma 
+The causative agents recorded by chest physicians for occupational asthma cases 
+reported in THOR are shown in Table THORR06 
+(https://www.hse.gov.uk/statistics/assets/docs/thorr06.xlsx)). 
+Figure 2 shows the causative agents most frequently attributed for asthma cases in 
+THOR during three time periods (the two 5-year periods prior to the coronavirus 
+pandemic 2010-2014 and 2015-2019, and the period 2021-2025. Figures for 2021-
+2025 (grey bars in Figure 2) reflect much reduced levels of reporting due to the 
+effects of and following the coronavirus pandemic, and the chart therefore shows 
+the average percentage of cases attributable to the different agents to aid 
+comparisons over time periods. Equivalent data based on new assessment for IIDB 
+are shown in Figure 3. 
+Figure 2; Most common agents for occupational asthma (SWORD 2010-2014 , 
+2015-2019 and 2021-2025) 
+ 
+
+Work-related asthma statistics, 2026 
+11 
+ 
+Figure 3: Most common agents for occupational asthma (IIDB 2010-2014, 
+2015-2019 and 2021-2025) 
+ 
+The most common cited causes of occupational asthma by chest physicians in 
+recent years prior to 2020 were ‘Flour’ and ‘Isocyanates’, and these continue to be 
+commonly cited from 2020 onwards. The data from IIDB also confirm the ongoing 
+role of these two agents in occupational asthma, they accounted for 20 of the 40 
+new IIDB cases assessed in 2025. 
+Tables THORR06 (https://www.hse.gov.uk/statistics/assets/docs/thorr06.xlsx)) and 
+IIDB08 (https://www.hse.gov.uk/statistics/assets/docs/iidb08.xlsx) show a full 
+breakdown of the THOR and IIDB cases by agent based on data up to and including 
+the year 2019 
+Detailed analyses of the SWORD data have previously provided evidence of 
+reductions in incidence due to certain specific agents. For example, there was 
+evidence of a decline in occupational asthma due to both glutaraldehyde and latex, 
+which had more reported cases in the healthcare sector than elsewhere. These 
+declines were likely to be associated with the elimination of glutaraldehyde-based 
+disinfectant use and interventions to reduce exposure to latex [3]. 
+Previously, the role of isocyanates and flour/grain in occupational asthma was also 
+supported by more detailed questioning about the causes of work-related illness 
+
+Work-related asthma statistics, 2026 
+12 
+ 
+included in the LFS for 2009/10, 2010/11, and 2011/12. Based on data from these 
+surveys, of those with self-reported breathing and lung problems: 
+• approximately 13% thought that “Airborne materials from spray painting or 
+manufacturing foam product” had contributed to their ill health; 
+• a further 7% cited “Dusts from flour or grain/cereal, animal feed or bedding 
+(straw)”; and, 
+• a further 10% thought that “Airborne materials while welding, soldering or 
+cutting/grinding metals” had contributed to their ill health. 
+ 
+Work-related asthma statistics, 2026 
+13 
+ 
+Occupation and industry 
+Tables THORR04 (https://www.hse.gov.uk/statistics/assets/docs/thorr04.xlsx) and 
+THORR05 (https://www.hse.gov.uk/statistics/assets/docs/thorr05.xlsx) show the 
+average number of THOR cases reported per year, by occupation and industry 
+respectively, together with estimated rates per 100,000 workers. 
+Reduced levels of reporting by chest physicians within THOR during and following 
+the coronavirus pandemic poses a challenge assessing the occupations and 
+industries which currently have the highest incidence of occupational asthma. 
+Estimated annual average cases and incidence rates presented in Tables 
+THORR04 and THORR05 do not take account of the statistical modelling which 
+demonstrates that the true incidence has not fallen to the same extent as these 
+numbers and rates imply. In the following sections we therefore refer to older data 
+for the period 2010-2019 as well as data for the most recent period, 2021-2025. 
+Rates by occupation and industry are calculated by using a denominator based on 
+the number of workers identified in the Labour Force Survey in the relevant 
+occupation or industrial sector. Numbers and rates for each major occupational 
+group and industrial sector are shown, and where the number of actual cases over a 
+three-year period is greater than or equal to 10, case numbers and rates are shown 
+for the unit group for occupations, and divisions for industry. 
+Caution must be applied when interpreting the rates at the occupational unit group 
+and industry division level of detail, as there may be occupations and industries that 
+are relatively small; therefore, the actual rates of disease incidence may be high, but 
+they are not included in the tables because the number of cases is below the 
+inclusion threshold. 
+Occupation 
+The following major groups within the Standard Occupation Classification had the 
+highest incidence of occupational asthma prior to the coronavirus pandemic (data 
+for 2010-2019) and this remains the case in the most recent time period 2021-2025: 
+• ‘Process, Plant and Machine Operatives’ (2.2 per 100,000) and 
+• ‘Skilled Trades Occupations’ (1.7 per 100,000) 
+Work-related asthma statistics, 2026 
+14 
+ 
+‘Process, Plant and Machine Operatives’ accounted for a lower percentage of total 
+cases during 2021-2025 (24% of cases) than during 2010-2019 (26% of cases), 
+whereas ‘Skilled Trades Occupations’ accounted for a higher percentage of total 
+cases during 2021-2025 (43% of cases) than during 2010-2019 (34% of cases). 
+However, these changes are uncertain due to the relatively small number of cases 
+reported during 2021-2025. 
+For comparisons of more detailed occupation unit groups pooling of data over a 
+larger number of years is necessary. Based on SWORD data for 2010-2019, highest 
+rates were seen in the following occupations: 
+• ‘Vehicle paint technicians’ (42.4 per 100,000)  
+• ‘Bakers and flour confectioners’ (35.5 per 100,000; 58.3 for males and 11.2 
+for females) 
+• ‘Welding trades’ (8.9 per 100,000)  
+New cases were seen in all of these occupations in the most recent period, 
+suggesting an ongoing incidence of occupational asthma associated with 
+occupational exposures. However, small numbers of actual reported cases mean 
+that there is uncertainty in the calculated incidence rates. For example, for the 
+period 2010-19 the incidence for Bakers and flour confectioners was 35.5 per 
+100,000 workers per year, whereas in 2021-25 the incidence fell to 3.8 per 100,000 
+workers per year. However, these incidence rates are based on 12 vs 1 estimated 
+cases per year in the respective time periods. 
+Industry 
+Variations in the incidence of occupational asthma by industry will tend to be a 
+reflection of where the occupations with the highest rates are likely to predominate 
+within the industry classification. Prior to the coronavirus pandemic (data for 2010-
+2019) the manufacturing industry as a whole had a substantially higher rate than the 
+average for all industries combined. This remained the case for the most recent time 
+period 2021-2025. Manufacturing accounted for 50% of all total cases and 60% of 
+male cases during 2021-2025. 
+Prior to the coronavirus pandemic (data for 2010-2019), the following more detailed 
+industry subcategories (SIC2007 divisions) had the highest incidence of 
+occupational asthma: 
+• Other manufacturing 
+Work-related asthma statistics, 2026 
+15 
+ 
+• Manufacture of food products 
+• Manufacture of motor vehicles, trailers and semi-trailers 
+• Manufacture of chemicals and chemical products 
+• Manufacture of basic metals. 
+All these rates are much lower in 2021-2025 with the exception of Manufacture of 
+motor vehicles, trailers and semi-trailers. 
+ 
+Work-related asthma statistics, 2026 
+16 
+ 
+Technical notes 
+Disease definition 
+Individuals with asthma have chronic inflammation in the bronchi (air passages). As 
+a consequence, the bronchial walls swell causing the bronchi to narrow, which can 
+lead to breathlessness. Muscles around the air passages also become irritable so 
+that they contract, causing sudden worsening of symptoms in response to various 
+stimuli, including exposures encountered at work. The inflammation can also make 
+mucus glands in the bronchi produce excessive sputum which further blocks up 
+already narrowed air passages. If the inflammation is not controlled with treatment, 
+as well as causing acute attacks, it can lead to permanent narrowing and scarring of 
+the air passages. 
+There is no universally accepted definition of ‘occupational asthma’. It can be 
+defined as adult asthma caused by workplace exposures and not by factors outside 
+the workplace. A more general description ‘work-related asthma’ can be used to 
+include all cases where there is some association between symptoms and work – 
+i.e. it can refer to both occupational asthma and ‘work-aggravated asthma’ (i.e. pre-
+existing or coincidental new onset adult asthma which is made worse by non-
+specific factors in the workplace). 
+Asthma caused by specific work factors is of two broad types: ‘allergic occupational 
+asthma’ and ‘irritant-induced occupational asthma’. The former typically involves a 
+latency period between first exposure to the specific cause (the ‘respiratory 
+sensitiser’) in the workplace and the onset of symptoms. The latter typically occurs 
+within a period of hours following exposure to high levels of an irritant gas, fume or 
+vapour in the workplace. 
+The causal mechanisms for occupational asthma vary from one substance to 
+another. Because the range of industries which use substances with the potential to 
+cause asthma is quite broad, and not all employees in these industries will 
+necessarily be exposed, it is difficult to estimate with any confidence the total 
+number of workers at risk. Estimation of the overall scale of the disease, trends in 
+incidence, and identification of high-risk occupations and activities, relies on a 
+variety of sources of data each with different strengths and weaknesses. 
+Work-related asthma statistics, 2026 
+17 
+ 
+Data sources 
+A number of data sources provide information about the incidence of work-related 
+and occupational asthma in Great Britain – i.e. the number of newly diagnosed 
+cases each year. Information about cases of occupational asthma referred to 
+consultant chest physicians is available from the Surveillance of Work-related and 
+Occupational Respiratory Disease (SWORD) scheme within The Health and 
+Occupation Reporting (THOR) network. Information about newly assessed cases for 
+Industrial Injuries and Disablement Benefit (IIDB) is available from the Department 
+for Work and Pensions (DWP). Although these sources record a substantial number 
+of actual cases occurring each year, they both underestimate the overall incidence 
+of occupational asthma and substantially underestimate the incidence of work-
+related asthma. 
+The Labour Force Survey (LFS) provides estimates of all work-related respiratory 
+disease, and while a substantial proportion of this is likely to be work-related 
+asthma, actual estimates are not available. 
+Relatively few actual cases of asthma were reported each year within the THOR-GP 
+scheme meaning that estimates of the scale of GP reported occupational or work-
+related asthma were imprecise. 
+Information about the overall scale of disease is also available based on attributable 
+fractions from epidemiological studies. 
+Evidence about the overall scale of work-related and 
+occupational asthma 
+Given that an appreciable proportion of the annual incidence of work-related 
+respiratory disease as estimated by the LFS is likely to be asthma, this suggests 
+that the annual incidence of work-related asthma may be substantially higher – 
+perhaps an order of magnitude higher – than the incidence of occupational asthma 
+suggested by the SWORD and IIDB schemes. 
+Information about the overall scale of disease is also available based on attributable 
+fractions from epidemiological studies. 
+An investigation of THOR-GP data from 2006-2012 indicated that about 30% of the 
+total number of respiratory disease cases were asthma, and of these, about half 
+were reported as aggravated by work and a further third (i.e. about 10% of the total) 
+were reported as being caused by a particular workplace agent – and therefore may 
+be broadly consistent with the definition of occupational asthma. If 10% of annual 
+Work-related asthma statistics, 2026 
+18 
+ 
+new cases of self-reported work-related breathing and lung problems were in fact 
+occupational asthma, the implied annual incidence would be around an order of 
+magnitude higher than estimated by SWORD. 
+Estimates of the proportion of cases of asthma attributed to workplace exposures 
+from epidemiological studies suggest that the incidence of work-related asthma may 
+be higher still. For example, a European population-based study estimated the 
+incidence of work-related asthma (including irritant-induced occupational asthma) to 
+be 25 to 30 cases per 100,000 people per year [4] (equivalent to 7500 to 9000 new 
+cases per year). Other studies have estimated that occupational factors account for 
+approximately 9-15% of asthma cases in adults of working age [5]. Applying these 
+latter proportions to the estimated incidence of adult asthma in developed countries 
+[6] would imply rates of work-related asthma in Great Britain even higher than based 
+on the European study. 
+ 
+Work-related asthma statistics, 2026 
+19 
+ 
+References 
+1. Gittins M, Byrne L, McHale G, Wiggans R, Carder M, van Tongeren M (2026) 
+Time trends in the incidence of work-related disease in the UK, 1996-2025: 
+estimation from THOR surveillance data 
+research.manchester.ac.uk/en/publications/ 
+2. Carder M, McNamee R, Turner S, et al. (2011) Improving estimates of 
+specialist-diagnosed, work-related respiratory and skin disease. Occupational 
+Medicine. 61:33-39. 
+3. S J Stocks, McNamee, Turner S, Carder M, Agius R. (2013) Assessing the 
+impact of national level interventions on workplace respiratory disease in the 
+UK: part 1 – changes in workplace exposure legislation and market forces. 
+Occup Environ Med 2013:70:476-482and (part 2 regulatory activity by the 
+Health and Safety Executive) 483-490. 
+4. Kogevinas M, Zock J, Jarvis D et al. (2007) Exposure to substances in the 
+workplace and new-onset asthma: an international prospective population-
+based study (ECRHS-II). Lancet 370:336-341. 
+5. Balmes J, Becklake M, Blanc P et al. (2003) American Thoracic Society 
+Statement: occupational contribution to the burden of airway disease. Am J 
+Crit Care Med. 167:787-797. 
+6. Eagan T, Brogger J, Eide G and Bakke P. (2005) The incidence of adult 
+asthma: a review. Int J Tuberc Lung Dis 9(6): 603-612. 
+ 
+Work-related asthma statistics, 2026 
+20 
+ 
+Accredited Official Statistics 
+This publication is part of HSE’s suite of Accredited Official Statistics. HSE’s official 
+statistics practice is regulated by the Office for Statistics Regulation (OSR). 
+Accredited Official Statistics are a subset of official statistics that have been 
+independently reviewed by the OSR and confirmed to comply with the standards of 
+trustworthiness, quality and value in the Code of Practice for Statistics. Accredited 
+official statistics were previously called National Statistics (and still referenced as 
+such in Statistics and Registration Service Act 2007). See 
+https://uksa.statisticsauthority.gov.uk/about-the-authority/uk-statistical-system/types-
+of-official-statistics/ 
+From 7 June 2024 the Accredited Official Statistics badge has replaced the previous 
+National Statistics badge. These statistics were last reviewed by OSR in 2013. It is 
+Health and Safety Executive’s responsibility to maintain compliance with the 
+standards expected. If we become concerned about whether these statistics are still 
+meeting the appropriate standards, we will discuss any concerns with the OSR 
+promptly. Accredited Official Statistics status can be removed at any point when the 
+highest standards are not maintained, and reinstated when standards are restored. 
+Details of OSR reviews undertaken on these statistics, quality improvements, and 
+other information noting revisions, interpretation, user consultation and use of these 
+statistics is available from www.hse.gov.uk/statistics/about.htm 
+You are welcome to contact us directly with any comments about how we meet 
+these standards. Alternatively, you can contact OSR by emailing 
+regulation@statistics.gov.uk or via the OSR website. 
+An account of how the figures are used for statistical purposes can be found at 
+www.hse.gov.uk/statistics/sources.htm. 
+For information regarding the quality guidelines used for statistics within HSE see 
+www.hse.gov.uk/statistics/about/quality-guidelines.htm 
+A revisions policy and log can be seen at www.hse.gov.uk/statistics/about/revisions/ 
+Additional data tables can be found at www.hse.gov.uk/statistics/assets/docs/. 
+Lead Statistician: Lucy Darnton 
+Feedback on the content, relevance, accessibility and timeliness of these statistics 
+and any non-media enquiries should be directed to: Email: 
+Work-related asthma statistics, 2026 
+21 
+ 
+statsfeedback@hse.gov.uk Journalists/media enquiries 
+only:www.hse.gov.uk/contact/contact.htm 
+ 
+Accredited Official Statistics mark 

@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-27",
+  "checks_total": 9,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "figure": "Figure1",
+      "file": "Figure1.png",
+      "pass": true,
+      "size_px": [
+        8567,
+        3654
+      ],
+      "dpi": [
+        1199.9976,
+        1199.9976
+      ],
+      "bytes": 798933,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure1",
+      "file": "Figure1.tif",
+      "pass": true,
+      "size_px": [
+        8567,
+        3654
+      ],
+      "dpi": [
+        1200.0,
+        1200.0
+      ],
+      "bytes": 3345038,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure1",
+      "file": "Figure1_source.csv",
+      "pass": true,
+      "sha_match": true,
+      "n_rows": 55,
+      "expected_n_rows": 55
+    },
+    {
+      "figure": "Figure2",
+      "file": "Figure2.png",
+      "pass": true,
+      "size_px": [
+        8574,
+        3894
+      ],
+      "dpi": [
+        1199.9976,
+        1199.9976
+      ],
+      "bytes": 703529,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure2",
+      "file": "Figure2.tif",
+      "pass": true,
+      "size_px": [
+        8574,
+        3894
+      ],
+      "dpi": [
+        1200.0,
+        1200.0
+      ],
+      "bytes": 2485084,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure2",
+      "file": "Figure2_source.csv",
+      "pass": true,
+      "sha_match": true,
+      "n_rows": 18,
+      "expected_n_rows": 18
+    },
+    {
+      "figure": "Figure3",
+      "file": "Figure3.png",
+      "pass": true,
+      "size_px": [
+        8574,
+        3534
+      ],
+      "dpi": [
+        1199.9976,
+        1199.9976
+      ],
+      "bytes": 719800,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure3",
+      "file": "Figure3.tif",
+      "pass": true,
+      "size_px": [
+        8574,
+        3534
+      ],
+      "dpi": [
+        1200.0,
+        1200.0
+      ],
+      "bytes": 3233188,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure3",
+      "file": "Figure3_source.csv",
+      "pass": true,
+      "sha_match": true,
+      "n_rows": 27,
+      "expected_n_rows": 27
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+ "thor-background-quality-report.pdf": {
+  "url": "https://www.hse.gov.uk/statistics/assets/docs/thor-background-quality-report.pdf",
+  "status": 200,
+  "bytes": 546039,
+  "sha256": "1dbb1e2e56520e9c9ddeffbb052ebd71d8f303fb1a6f748b88b459905796f071"
+ },
+ "asthma.pdf": {
+  "url": "https://www.hse.gov.uk/statistics/assets/docs/asthma.pdf",
+  "status": 200,
+  "bytes": 498783,
+  "sha256": "aeb60a5497435bc2f9549decbeb0733eae88e3f227c582b1a4fa069cc9e4b739"
+ },
+ "skin.pdf": {
+  "url": "https://www.hse.gov.uk/statistics/assets/docs/skin.pdf",
+  "status": 200,
+  "bytes": 436507,
+  "sha256": "f2689c6345e04994985e49fe6d6287957d651cef7f9ae76f2be0563ceba6cd3e"
+ },
+ "respiratory-diseases.pdf": {
+  "url": "https://www.hse.gov.uk/statistics/assets/docs/respiratory-diseases.pdf",
+  "status": 200,
+  "bytes": 1371188,
+  "sha256": "32bb74cceefa861bcde090a1ca8f9aa7cb88de9e961e12df1d206db66b4e1f79"
+ },
+ "pneumoconiosis-and-silicosis.pdf": {
+  "url": "https://www.hse.gov.uk/statistics/assets/docs/pneumoconiosis-and-silicosis.pdf",
+  "status": 200,
+  "bytes": 452800,
+  "sha256": "00901f8d848c7bd5fc945a097ce7275b9a144046649534baf1d31b78ebc68764"
+ }
+}

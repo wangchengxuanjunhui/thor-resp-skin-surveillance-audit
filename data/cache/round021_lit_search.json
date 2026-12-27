@@ -1,0 +1,58 @@
+{
+ "round": "round-021",
+ "date": "2026-12-27",
+ "tool": "paper_search",
+ "note": "Quick scan records returned by paper_search during round-021. Not all returned records are relevant; nearest records are listed by candidate. No full text was read. OpenAlex, Semantic Scholar and some Crossref calls were rate-limited or failed; CNKI, Google Scholar, Scopus, Web of Science and Embase were not searched.",
+ "queries": [
+  {"id": 1, "query": "THOR SWORD EPIDERM occupational asthma contact dermatitis surveillance United Kingdom trends", "sources_requested": "default (arXiv, Crossref, Europe PMC, etc.)", "returned": 10, "notes": "OpenAlex and Semantic Scholar not answered (rate limited)"},
+  {"id": 2, "query": "engineered stone silicosis United Kingdom surveillance THOR SWORD", "sources_requested": "default", "returned": 10, "notes": "Semantic Scholar rate limited, OpenAlex fetch failed"},
+  {"id": 3, "query": "SENSOR pesticides acute occupational pesticide-related illness surveillance United States trends", "sources_requested": "default", "returned": 10, "notes": "OpenAlex and Semantic Scholar rate limited"},
+  {"id": 4, "query": "BLS Survey of Occupational Injuries and Illnesses state incidence rates case counts consistency 2003 2022", "sources_requested": "default", "returned": 10, "notes": "OpenAlex and Semantic Scholar rate limited"},
+  {"id": 5, "query": "work-related respiratory disease surveillance SWORD occupational asthma trends United Kingdom", "sources_requested": "default", "returned": 10, "notes": "OpenAlex and Semantic Scholar rate limited"},
+  {"id": 6, "query": "occupational contact dermatitis surveillance EPIDERM THOR UK incidence trends", "sources_requested": "default", "returned": 10, "notes": "OpenAlex, Semantic Scholar, Crossref rate limited"},
+  {"id": 7, "query": "acute occupational pesticide-related illness surveillance United States SENSOR 1998 2011", "sources_requested": "default", "returned": 10, "notes": "OpenAlex and Semantic Scholar rate limited"},
+  {"id": 8, "query": "engineered stone silicosis outbreak cases UK", "sources_requested": "default", "returned": 10, "notes": "Semantic Scholar and Crossref rate limited"},
+  {"id": 9, "query": "occupational injury incidence rate state variation United States BLS SOII", "sources_requested": "default", "returned": 10, "notes": "Semantic Scholar rate limited, OpenAlex fetch failed"},
+  {"id": 10, "query": "hours worked denominator occupational injury rate 2020 COVID-19 BLS SOII", "sources_requested": "default", "returned": 9, "notes": "OpenAlex and Semantic Scholar rate limited"},
+  {"id": 11, "query": "SENSOR-Pesticides occupational pesticide-related illness 2004 2005 2006 2007 2008 2009 surveillance summary Calvert", "sources_requested": "pubmed, europepmc", "returned": 3, "notes": "returns mostly off-topic; marked gap"},
+  {"id": 12, "query": "THOR surveillance network physician reporting participation decline COVID-19 occupational disease UK", "sources_requested": "pubmed, europepmc", "returned": 8, "notes": "returns mostly conference abstracts; marked gap"},
+  {"id": 13, "query": "occupational injury incidence rate state differences United States surveillance 2020", "sources_requested": "pubmed, europepmc", "returned": 10, "notes": "returns mostly off-topic; marked gap"},
+  {"id": 14, "query": "Survey of Occupational Injuries and Illnesses 2020 pandemic nonfatal injury rates hours worked", "sources_requested": "pubmed, europepmc", "returned": 8, "notes": "returns mostly off-topic; marked gap"},
+  {"id": 15, "query": "SENSOR-pesticides surveillance occupational pesticide illness", "sources_requested": "crossref", "returned": 10, "notes": "relevant records retrieved"},
+  {"id": 16, "query": "work-related ill health surveillance THOR EPIDERM SWORD 2020 2025 trends", "sources_requested": "crossref", "returned": 9, "notes": "relevant records retrieved incl. Gittins 2025 EPICOH abstract"},
+  {"id": 17, "query": "occupational injury rate state level BLS SOII variation United States", "sources_requested": "crossref", "returned": 9, "notes": "mostly off-topic"}
+ ],
+ "nearest_records": {
+  "P1_THOR": [
+   {"title": "Improving trends estimates for specific work-related ill-health conditions when excess zeros are present in a voluntary health reporting scheme", "authors": "Gittins M, Carder M, Seed MJ, et al.", "year": 2023, "venue": "Occupational and Environmental Medicine", "doi": "10.1136/oemed-2022-108627"},
+   {"title": "Early investigation of post COVID trends in work-related ill-health from the UK's reporting schemes", "authors": "Gittins M, Iheozor-Ejiofor Z, Carder M, et al.", "year": 2025, "venue": "EPICOH conference abstract (Occupational and Environmental Medicine)", "doi": "10.1136/oemed-2025-epicohabstracts.267"},
+   {"title": "The Health and Occupation Research Network: An Evolving Surveillance System", "authors": "Carder M, Hussey L, Money A, et al.", "year": 2017, "venue": "Safety and Health at Work", "doi": "10.1016/j.shaw.2016.12.003"},
+   {"title": "Trends in work-related respiratory diseases attributed to nickel, chromium and cobalt in the UK: descriptive findings from The Health and Occupation Research (THOR) network 1996-2019", "authors": "Iskandar IYK, Gawkrodger DJ, Byrne L, et al.", "year": 2024, "venue": "Occupational and Environmental Medicine", "doi": "10.1136/oemed-2023-109066"},
+   {"title": "Occupational inhalation accidents in the UK: findings from the Surveillance of Work Related Occupational Respiratory Diseases (SWORD) scheme 1999-2018", "authors": "Fishwick D, Carder M, Iskandar IYK, et al.", "year": 2022, "venue": "Safety and Health at Work", "doi": "10.1016/j.shaw.2021.12.1139"},
+   {"title": "Surveillance of Work-Related Occupational Respiratory Disease (SWORD): Three decades of data on occupational respiratory disease in the UK", "authors": "Van Tongeren M, Iskandar I, Carder M, et al.", "year": 2022, "venue": "Safety and Health at Work", "doi": "10.1016/j.shaw.2021.12.1540"},
+   {"title": "SWORD '99: surveillance of work-related and occupational respiratory disease in the UK", "authors": "Meyer JD, Holt DL, Chen Y, et al.", "year": 2001, "venue": "Occupational Medicine", "doi": "10.1093/occmed/51.3.204"},
+   {"title": "Occupational Contact Dermatitis in the UK: A Surveillance Report from EPIDERM and OPRA", "authors": "Meyer JD, Chen Y, Holt DL, et al.", "year": 2000, "venue": "Occupational Medicine", "doi": "10.1093/occmed/50.4.265"},
+   {"title": "Prognosis and work absence due to occupational contact dermatitis", "authors": "Adisesh A, Meyer JD, Cherry NM", "year": 2002, "venue": "Contact Dermatitis", "doi": "10.1034/j.1600-0536.2002.460505.x"},
+   {"title": "Autoimmune diseases, autoantibody status and silicosis in a cohort of 1238 workers from the artificial stone benchtop industry", "authors": "Tomic D, Hoy RF, Sin J, et al.", "year": 2024, "venue": "Occupational and Environmental Medicine", "doi": "10.1136/oemed-2024-109526"},
+   {"title": "A review of silicosis and other silica-related diseases in the engineered stone countertop processing industry", "authors": "Fazio JC, Viragh K, Houlroyd J, Gandhi SA", "year": 2025, "venue": "Journal of Occupational Medicine and Toxicology", "doi": "10.1186/s12995-025-00455-8"},
+   {"title": "Silicosis initially presenting with empyema", "authors": "Reynolds C, Ross C, Cullinan P, Blanc P", "year": 2024, "venue": "Occupational Medicine", "doi": "10.1093/occmed/kqae047"},
+   {"title": "Australia bans engineered stone because of silicosis risk", "authors": "Nogrady B", "year": 2023, "venue": "BMJ", "doi": "10.1136/bmj.p2954"}
+  ],
+  "P2_SENSOR_Pesticides": [
+   {"title": "Acute occupational pesticide-related illness in the US, 1998-1999: Surveillance findings from the SENSOR-pesticides program", "authors": "Calvert GM, Plate DK, Das R, et al.", "year": 2003, "venue": "American Journal of Industrial Medicine", "doi": "10.1002/ajim.10309"},
+   {"title": "The surveillance of work-related pesticide illness: an application of the Sentinel Event Notification System for Occupational Risks (SENSOR)", "authors": "Maizlish N, Rudolph L, Dervin K", "year": 1995, "venue": "American Journal of Public Health", "doi": "10.2105/ajph.85.6.806"},
+   {"title": "Pesticide-related illness and injury surveillance: a how-to guide for state-based programs", "authors": "NIOSH", "year": 2005, "venue": "NIOSH publication", "doi": "10.26616/nioshpub2006102"},
+   {"title": "Public Health Surveillance for the Prevention of Pesticide-Related Illness in Illinois", "authors": "Kyeremateng-Amoah E, Friedman L, Wahl M, Forst L", "year": 2020, "venue": "Journal of Occupational & Environmental Medicine", "doi": "10.1097/jom.0000000000001840"},
+   {"title": "Surveillance for Acute Pesticide-Related Illness During the Medfly Eradication Program-Florida, 1998", "authors": "", "year": 1999, "venue": "JAMA", "doi": "10.1001/jama.282.23.2204-jwr1215-2-1"},
+   {"title": "Occupational pesticide illness and injury surveillance report", "authors": "", "year": 2006, "venue": "PsycEXTRA Dataset", "doi": "10.1037/e413862008-017"}
+  ],
+  "P3_BLS_SOII_state": [
+   {"title": "The BLS survey of occupational injuries and illnesses: A primer", "authors": "Wiatrowski WJ", "year": 2014, "venue": "American Journal of Industrial Medicine", "doi": "10.1002/ajim.22312"},
+   {"title": "Counting matters: Implications of undercounting in the BLS survey of occupational injuries and illnesses", "authors": "Spieler EA, Wagner GR", "year": 2014, "venue": "American Journal of Industrial Medicine", "doi": "10.1002/ajim.22382"},
+   {"title": "Temporal trends in occupational injuries treated in US emergency departments, 2012-2019", "authors": "Lundstrom EW, Hendricks SA, Marsh SM, et al.", "year": 2023, "venue": "Injury Epidemiology", "doi": "10.1186/s40621-023-00423-y"},
+   {"title": "Economic Burden of Occupational Injury and Illness in the United States", "authors": "Leigh JP", "year": 2011, "venue": "Milbank Quarterly", "doi": "10.1111/j.1468-0009.2011.00648.x"},
+   {"title": "Characteristics of Occupational Environmental Heat Injuries/Illnesses", "authors": "Hawkins D, Ibrahim M", "year": 2023, "venue": "Journal of Occupational & Environmental Medicine", "doi": "10.1097/jom.0000000000002794"},
+   {"title": "Nonfatal work-related injuries treated in hospital emergency departments in the U.S., 2012-2023", "authors": "Marsh SM, Derk SJ, Hendricks KJ", "year": 2026, "venue": "Journal of Safety Research", "doi": "10.1016/j.jsr.2025.12.012"}
+  ]
+ }
+}

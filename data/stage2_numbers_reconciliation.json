@@ -1,0 +1,2023 @@
+{
+ "task": "B-25",
+ "stage": 2,
+ "documents": [
+  "分析计划.md",
+  "数据字典.md",
+  "结果.md"
+ ],
+ "checks_total": 287,
+ "checks_failed": 0,
+ "status": "PASS",
+ "checks": [
+  {
+   "name": "annual_55",
+   "token": "55",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "category_1968",
+   "token": "1,968",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "silicosis_27",
+   "token": "27",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "three_year_4793",
+   "token": "4,793",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "country_1233",
+   "token": "1,233",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "age_462",
+   "token": "462",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "recon_40",
+   "token": "40",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "inputs_29",
+   "token": "29",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "assertions_531",
+   "token": "531",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "verify_9164",
+   "token": "9,164",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2019_2020_diagnoses_pct",
+   "token": "−63.57",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2019_2020_ci_low",
+   "token": "−67.32",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2019_2020_ci_high",
+   "token": "−59.38",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2019_2020_individuals_pct",
+   "token": "−65.25",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2019_2025_diagnoses_pct",
+   "token": "−55.26",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2019_2025_ci_low",
+   "token": "−59.56",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2019_2025_ci_high",
+   "token": "−50.50",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2019_2025_individuals_pct",
+   "token": "−54.51",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2020_2025_diagnoses_pct",
+   "token": "22.80%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2020_2025_ci_low",
+   "token": "8.32",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2020_2025_ci_high",
+   "token": "39.21",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2020_2025_individuals_pct",
+   "token": "30.91%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2018_2019",
+   "token": "+6.39%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2010_2014",
+   "token": "1,909.8",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2010_2014_vs2019",
+   "token": "+57.06",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2015_2019",
+   "token": "1,342.8",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2020_2022",
+   "token": "417.0",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2020_2022_vs2019",
+   "token": "−65.71",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2020_2022_vs1519",
+   "token": "−68.95",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2020_2024",
+   "token": "491.8",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2020_2024_vs2019",
+   "token": "−59.56",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2020_2024_vs1519",
+   "token": "−63.38",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2020_2025",
+   "token": "500.5",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2020_2025_vs2019",
+   "token": "−58.84",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2020_2025_vs1519",
+   "token": "−62.73",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2023_2025",
+   "token": "584.0",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2023_2025_vs2019",
+   "token": "−51.97",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_mean_2023_2025_vs1519",
+   "token": "−56.51",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_trend_full",
+   "token": "−7.796",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_trend_pre_2019",
+   "token": "−5.055",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_trend_2010_2019",
+   "token": "−6.238",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_trend_2010_2025",
+   "token": "−10.921",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_trend_2015_2019",
+   "token": "−6.565",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_trend_2019_2025",
+   "token": "−4.021",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_trend_2020_2025",
+   "token": "9.588",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_trend_2019_2024",
+   "token": "−6.014",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_trend_2020_2024",
+   "token": "13.472",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2019_2020_diagnoses_pct",
+   "token": "−64.57",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2019_2020_ci_low",
+   "token": "−68.58",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2019_2020_ci_high",
+   "token": "−60.05",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2019_2020_individuals_pct",
+   "token": "−64.76",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2019_2025_diagnoses_pct",
+   "token": "−73.21",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2019_2025_ci_low",
+   "token": "−76.56",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2019_2025_ci_high",
+   "token": "−69.38",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2019_2025_individuals_pct",
+   "token": "−74.51",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2020_2025_diagnoses_pct",
+   "token": "−24.38",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2020_2025_ci_low",
+   "token": "−35.38",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2020_2025_ci_high",
+   "token": "−11.50",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2020_2025_individuals_pct",
+   "token": "−27.65",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2018_2019",
+   "token": "−3.96%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2010_2014",
+   "token": "1,513.0",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2010_2014_vs2019",
+   "token": "+48.48",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2015_2019",
+   "token": "1,217.8",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2020_2022",
+   "token": "317.0",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2020_2022_vs2019",
+   "token": "−68.89",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2020_2022_vs1519",
+   "token": "−73.97",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2020_2024",
+   "token": "308.6",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2020_2024_vs2019",
+   "token": "−69.72",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2020_2024_vs1519",
+   "token": "−74.66",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2020_2025",
+   "token": "302.67",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2020_2025_vs2019",
+   "token": "−70.30",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2020_2025_vs1519",
+   "token": "−75.15",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2023_2025",
+   "token": "288.3",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2023_2025_vs2019",
+   "token": "−71.70",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_mean_2023_2025_vs1519",
+   "token": "−76.32",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_trend_full",
+   "token": "−8.689",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_trend_pre_2019",
+   "token": "−4.797",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_trend_2010_2019",
+   "token": "−5.331",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_trend_2010_2025",
+   "token": "−13.743",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_trend_2015_2019",
+   "token": "−9.765",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_trend_2019_2025",
+   "token": "−13.903",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_trend_2020_2025",
+   "token": "−2.812",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_trend_2019_2024",
+   "token": "−17.062",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_trend_2020_2024",
+   "token": "−2.373",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_peak_3490",
+   "token": "3,490",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_trough_292",
+   "token": "292",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_peak_2927",
+   "token": "2,927",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_trough_221",
+   "token": "221",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2019_1216",
+   "token": "1,216",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2020_443",
+   "token": "443",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_2025_544",
+   "token": "544",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2019_1019",
+   "token": "1,019",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2020_361",
+   "token": "361",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_2025_273",
+   "token": "273",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Non-malign_y1",
+   "token": "76",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Non-malign_contrib",
+   "token": "43.30%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Asthma_y1",
+   "token": "68",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Asthma_contrib",
+   "token": "19.35%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Mesothelio_y1",
+   "token": "135",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Mesothelio_contrib",
+   "token": "13.99%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Pneumoconi_y1",
+   "token": "162",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Pneumoconi_contrib",
+   "token": "11.31%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Lung cance_y1",
+   "token": "1",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Lung cance_contrib",
+   "token": "10.86%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Bronchitis_y1",
+   "token": "3",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Bronchitis_contrib",
+   "token": "3.12%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Infectious_y1",
+   "token": "1",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Infectious_contrib",
+   "token": "0.00%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Hypersensi_y1",
+   "token": "39",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Hypersensi_contrib",
+   "token": "−0.30%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Inhalation_y1",
+   "token": "3",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Inhalation_contrib",
+   "token": "−0.30%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Other resp_y1",
+   "token": "56",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_sword_Other resp_contrib",
+   "token": "−1.34%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Contact de_y1",
+   "token": "257",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Contact de_contrib",
+   "token": "82.98%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Neoplasia_y1",
+   "token": "0",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Neoplasia_contrib",
+   "token": "16.22%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Nail_y1",
+   "token": "0",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Nail_contrib",
+   "token": "1.74%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Contact ur_y1",
+   "token": "0",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Contact ur_contrib",
+   "token": "0.67%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Folliculit_y1",
+   "token": "1",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Folliculit_contrib",
+   "token": "0.13%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Infective_y1",
+   "token": "0",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Infective_contrib",
+   "token": "0.00%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Mechanical_y1",
+   "token": "0",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Mechanical_contrib",
+   "token": "0.00%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Other skin_y1",
+   "token": "15",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cat_epiderm_Other skin_contrib",
+   "token": "−1.74%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_nmpd_367_76",
+   "token": "367",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_nmpd_7929",
+   "token": "−79.29%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_lung_9865",
+   "token": "−98.65%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_cd_876_257",
+   "token": "876",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_cd_8298",
+   "token": "82.98%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "loo_sword_range",
+   "token": "−60.94% 至 −44.88%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "loo_epiderm_range",
+   "token": "−88.81% 至 −69.60%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_sex_share",
+   "token": "11.02%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_sex_share_775",
+   "token": "7.75%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_sex_shift",
+   "token": "3.27 个百分点",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_female_6866",
+   "token": "−68.66%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_male_5379",
+   "token": "−53.79%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_sex_share",
+   "token": "52.40%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_sex_share_6557",
+   "token": "65.57%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_sex_shift",
+   "token": "13.17 个百分点",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_female_6648",
+   "token": "−66.48%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_male_8062",
+   "token": "−80.62%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_dpi_2019",
+   "token": "1.0975",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sword_dpi_2025",
+   "token": "1.0794",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "epiderm_dpi_2025",
+   "token": "1.0541",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "eng_sword_1052",
+   "token": "1,052",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "eng_sword_377_493",
+   "token": "377",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "eng_sword_493",
+   "token": "493",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "eng_sword_6416",
+   "token": "−64.16%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "eng_sword_5314",
+   "token": "−53.14%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "eng_epiderm_911",
+   "token": "911",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "eng_epiderm_7091",
+   "token": "−70.91%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "eng_epiderm_7717",
+   "token": "−77.17%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "supp_sword_324",
+   "token": "324",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "supp_sword_306",
+   "token": "306",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "supp_sword_18",
+   "token": "18",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "supp_sword_1667",
+   "token": "16.67",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "supp_epiderm_90",
+   "token": "90",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "supp_epiderm_4",
+   "token": "4",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "supp_epiderm_567",
+   "token": "5.67",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "age_asthma_17",
+   "token": "17%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "age_asthma_29",
+   "token": "29%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "age_female_25",
+   "token": "25%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "age_female_30",
+   "token": "30%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "age_male_13",
+   "token": "13%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "age_under35_55",
+   "token": "55%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "age_under35_38",
+   "token": "38%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "age_claim_mismatch",
+   "token": "只与 25–34 岁单档一致",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_total_thorr04",
+   "token": "0.33",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_total_thorr05",
+   "token": "0.33",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_total_thorr06",
+   "token": "0.33",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_total_thors04",
+   "token": "0.33",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_total_thors05",
+   "token": "0.33",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_total_thors06",
+   "token": "0.33",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thorr04_occupation_major_asthma_first",
+   "token": "28",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thorr04_occupation_major_asthma_share",
+   "token": "95.77%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thorr04_occupation_unit_asthma_first",
+   "token": "8",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thorr05_industry_section_asthma_first",
+   "token": "37",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thorr05_industry_section_asthma_share",
+   "token": "85.92%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thorr06_agent_asthma_first",
+   "token": "22",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thorr06_agent_asthma_share",
+   "token": "58.75%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thors04_occupation_major_contact_dermatitis_first",
+   "token": "62",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thors04_occupation_major_contact_dermatitis_share",
+   "token": "90.67%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thors04_occupation_unit_contact_dermatitis_first",
+   "token": "27",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thors05_industry_section_contact_dermatitis_first",
+   "token": "58",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thors05_industry_section_contact_dermatitis_share",
+   "token": "76.87%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thors06_substance_contact_dermatitis_first",
+   "token": "86",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "top5_thors06_substance_contact_dermatitis_share",
+   "token": "53.27%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_thorr06_agp_113",
+   "token": "1.13",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_thors06_agp_228",
+   "token": "2.28",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_thors06_2279",
+   "token": "2.279",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_thors06_1775",
+   "token": "1.775",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_thors06_2247",
+   "token": "22.47%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_thors06_590",
+   "token": "590",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_thors06_612",
+   "token": "612",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ty_thors06_22",
+   "token": "−22",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_eng_total_44",
+   "token": "44",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_eng_2023_2025_42",
+   "token": "42",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_eng_2025_20",
+   "token": "20",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_2025_49",
+   "token": "49",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_2024_42",
+   "token": "42",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_2023_17",
+   "token": "17",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_2023_share_2941",
+   "token": "29.41%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_2024_share_4048",
+   "token": "40.48%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_2025_share_4082",
+   "token": "40.82%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_2025_narr_3878",
+   "token": "38.78%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_mean_370",
+   "token": "37.0",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_median_300",
+   "token": "30.0",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_sub_26",
+   "token": "26/27",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_sub_73",
+   "token": "73",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "sil_sub_2011",
+   "token": "2011",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rec_40",
+   "token": "40 项",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rec_27",
+   "token": "27 项",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rec_3",
+   "token": "3 项",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rec_2",
+   "token": "2 项",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rec_1",
+   "token": "1 项",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rec_all_handled",
+   "token": "全部 40 项均有处理说明",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rec_eng_20_19",
+   "token": "20 与 19",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rec_eng_44_43",
+   "token": "44 与 43",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_idio_sword",
+   "token": "−54.51%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_idio_epiderm",
+   "token": "−74.51%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_sword_2020_2025_ind",
+   "token": "+30.91%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_epiderm_2020_2025_ind",
+   "token": "−27.65%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R2_sword",
+   "token": "−55.31%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R2_sword_ci",
+   "token": "−60.24 至 −49.78",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R2_skin",
+   "token": "−69.60%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R3_sword",
+   "token": "−60.94%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R4_sword",
+   "token": "−63.56%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R4_2020_2025",
+   "token": "−6.46%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R5_sword_5403",
+   "token": "−54.03%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R5_epiderm_7429",
+   "token": "−74.29%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R5_sword_trend",
+   "token": "−6.014%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R5_epiderm_trend",
+   "token": "−17.062%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R6_sword_f",
+   "token": "−68.66%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R6_epiderm_m",
+   "token": "−80.62%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R7_sword",
+   "token": "−64.16%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R8_sword",
+   "token": "−60.94% 至 −44.88%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R9_sword",
+   "token": "−52.41%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R9_epiderm",
+   "token": "−74.27%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R10_sword",
+   "token": "−56.51%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob_R10_epiderm",
+   "token": "−76.32%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_model_325",
+   "token": "3.25%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_model_569",
+   "token": "−5.69%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_raw_2010_10921",
+   "token": "−10.921%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_gap_767",
+   "token": "7.67",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_gap_211",
+   "token": "2.11",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_ratio_4474",
+   "token": "44.74%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_cd_12257",
+   "token": "−12.257%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_cd_93",
+   "token": "9.3%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_cd_gap_296",
+   "token": "2.96",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_cd_7066",
+   "token": "70.66%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_2021_2025_222",
+   "token": "222",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_2021_2025_988",
+   "token": "988",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_gittins_doi",
+   "token": "10.1136/oemed-2025-epicohabstracts.267",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_asthma_68_51",
+   "token": "68",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_asthma_skilled",
+   "token": "43.4%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_asthma_skilled_335",
+   "token": "33.5%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_asthma_process_238",
+   "token": "23.8%",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_skin_2019_1016",
+   "token": "1,016",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_sil_iidb_60",
+   "token": "60",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_sil_deaths_11",
+   "token": "11",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_perosh_339",
+   "token": "339",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_perosh_100",
+   "token": "100",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_perosh_203",
+   "token": "203",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_perosh_112",
+   "token": "112",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_bqr_471",
+   "token": "471",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_bqr_193",
+   "token": "193",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_perosh_614",
+   "token": "61.4",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_perosh_555",
+   "token": "55.5",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext_anchor_5groups",
+   "token": "5 组",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "verdict_GO",
+   "token": "GO 进入阶段 3",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "verdict_rules6",
+   "token": "六条",
+   "doc": "结果.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan_panels",
+   "token": "年度 55 行",
+   "doc": "分析计划.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan_panels_list",
+   "token": "七类派生面板",
+   "doc": "分析计划.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan_GO_rules",
+   "token": "预设判定规则",
+   "doc": "分析计划.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict_7panels",
+   "token": "七个面板",
+   "doc": "数据字典.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict_recon_states",
+   "token": "narrative_mismatch",
+   "doc": "数据字典.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict_status_counts",
+   "token": "match 27 项",
+   "doc": "数据字典.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict_panel_rows_55",
+   "token": "55 行",
+   "doc": "数据字典.md",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "doc_no_placeholder",
+   "token": "absence",
+   "doc": "all",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "doc_no_semicolon",
+   "token": "absence",
+   "doc": "all",
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "doc_no_em_dash",
+   "token": "absence",
+   "doc": "all",
+   "present": true,
+   "pass": true
+  }
+ ]
+}
