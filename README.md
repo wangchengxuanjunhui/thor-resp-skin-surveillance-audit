@@ -14,11 +14,11 @@ This repository contains the analysis code, cached public data, derived panels, 
 
 ## Repository layout
 
-- `manuscript/` - current Public Health Reports v3.2 files: `Manuscript_en_v3.2_PHR.md` (main text, 2,996 words, abstract 236 words, 2 tables and 3 figures, 34 AMA 11th-edition references including 4 Public Health Reports self-citations), `STROBE_checklist_en_v3.2_PHR.md`, `Additional_file_1_PHR_v3.2.md` (STROBE checklist and Appendix Tables A1-A13), `Appendix_PHR_v3.2.md`. The v2.1 OEM submission record files were removed from `manuscript/` and remain documented under `gates/`.
+- `manuscript/` - current Public Health Reports v3.2 files: `Manuscript_en_v3.2_PHR.md` (main text, 2,996 words, abstract 236 words, 2 tables and 3 figures, 34 AMA 11th-edition references including 4 Public Health Reports self-citations), `STROBE_checklist_en_v3.2_PHR.md`, `Additional_file_1_PHR_v3.2.md` (STROBE checklist and Appendix Tables A1-A13), `Appendix_PHR_v3.2.md`, and the cover letter `Cover_Letter_PublicHealthReports_2026-12-29.md`. The v2.1 OEM submission record files were removed from `manuscript/` and remain documented under `gates/`.
 - `figures/` - 1200 dpi PNG and TIFF figures, figure source CSVs, figure source manifest and verification result.
 - `data/` - seven derived Stage 2 panels, results and verification JSON, Stage 2 documents, number and reference verification results, DWP IIDB external control outputs, uncertainty budget outputs, surveillance checklist outputs, and `cache/` with the 30 public HSE/DWP inputs (including `iidb_source_note.md`).
 - `scripts/` - Stage 1 analysis/verification, Stage 2 panel building/analysis/verification, Stage 3 figure/appendix/reconciliation scripts, the Public Health Reports upgrade scripts (IIDB external control, uncertainty budget, checklist functions, STROBE and Additional file builders, Gate A proof builder, number verification scripts) and Gate B prompt/vendor runners. API keys are never stored in the repository; the vendor runner reads them from the local environment/credentials file at runtime.
-- `gates/` - Gate records for the v2.1 OEM submission (historical) and the v3.0-v3.2 Public Health Reports submission: Gate A proof PDFs/DOCX and page-inspection records, Gate B independent review records and raw model responses (v3.0 five vendors, v3.1 three vendors, v3.2 two vendors), Gate C records, writing-gate records, numbers reconciliation, quality gate report (PASS 100/100, 2026-12-29 08:50), target journal recommendation (SCI resubmission), innovation evaluation (40/40), self-citation verification, pre-submission checklists and revision/synchronisation records.
+- `gates/` - Gate records for the v2.1 OEM submission (historical) and the v3.0-v3.2 Public Health Reports submission: Gate A proof PDFs/DOCX and page-inspection records, Gate B independent review records and raw model responses (v3.0 five vendors, v3.1 three vendors, v3.2 two vendors), Gate C records, writing-gate records, numbers reconciliation, quality gate report (PASS 100/100, 2026-12-29 08:50), target journal recommendation (SCI resubmission), innovation evaluation (40/40), self-citation verification, pre-submission checklists and revision/synchronisation records, the submission readiness check record (`gates/投稿前检查记录_PHR_v3.2_20261229.md`), the submission package build/verification record (`gates/投稿包_PublicHealthReports_v3.2_制作与核验记录_20261229.md`), the package manifest metadata (`gates/phr_submission_package_v3_2_meta.json`) and the package gate logs.
 
 ## Data source and caveats
 
@@ -38,7 +38,7 @@ The source data are publicly available from HSE at https://www.hse.gov.uk/statis
 
 ## Repository contents
 
-Total files: 207 (excluding README.md and repo_manifest.json; including 30 cached public HSE/DWP inputs). The repository contains no individual-level data.
+Total files: 227 (excluding README.md and repo_manifest.json; including 30 cached public HSE/DWP inputs). The repository contains no individual-level data.
 
 ## License
 

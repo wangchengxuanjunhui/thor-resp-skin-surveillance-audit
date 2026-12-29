@@ -316,6 +316,26 @@
    "bytes": 1578,
    "sha256": "f45c4baa5d2cac05552d32966fe1e963740b32596889292e9ea5909099610deb"
   },
+  "gates/gate_text_v3_2_pkg_Additional.txt": {
+   "bytes": 802,
+   "sha256": "2459c0a0bd33527d5291e2a42237d25cd5708547890c04b61c31a92ad9eb1bc9"
+  },
+  "gates/gate_text_v3_2_pkg_Cover_Letter.txt": {
+   "bytes": 320,
+   "sha256": "3e01ff366514aae0c58b002d737142a75da3fc997a54cb9eef84faa7ae5d775b"
+  },
+  "gates/gate_text_v3_2_pkg_Manuscript.txt": {
+   "bytes": 1662,
+   "sha256": "864dbda2eea13218f8b680e1c8d6034ffd6ef711d884f264169880aef581781d"
+  },
+  "gates/gate_text_v3_2_pkg_record.txt": {
+   "bytes": 292,
+   "sha256": "7ff6fa7c765a7e23e5db2fc45f036593038cdfe41dd673a516ea58c66713a716"
+  },
+  "gates/gate_text_v3_2_pkg_STROBE.txt": {
+   "bytes": 290,
+   "sha256": "a38809cb833ce1585793f76b8a6f96f9fecc6f82bc9ab211bcba58b797582f98"
+  },
   "gates/gate_text_v3_2_STROBE_checklist_en_v3.2_PHR.md.txt": {
    "bytes": 230,
    "sha256": "8fc9ab38c1247ac3971f11f62010b2c926f9c87e17480a1af039c8a248d49f3d"
@@ -335,6 +355,10 @@
   "gates/gate_text_v3_2_门A_逐页目检记录_en_v3.2_PHR_20261229.md.txt": {
    "bytes": 604,
    "sha256": "d649ebc31ea7affc5baf32e1c3adeff52e90acb6d64602438dfdea29cd5c5caf"
+  },
+  "gates/gate_text_投稿前检查记录_PHR_v3.2_20261229.txt": {
+   "bytes": 1174,
+   "sha256": "ed211e9893f6c7071fc20d19e3ecd834c074f6553708f54f25b643f48b890477"
   },
   "gates/GateA_proof_Appendix_en_v2_OEM.docx": {
    "bytes": 57269,
@@ -492,6 +516,10 @@
    "bytes": 3370,
    "sha256": "2599500e6b24e7081b1e6ab5b0ff36d380fc054d20c7cc44e514340bdd16d809"
   },
+  "gates/phr_submission_package_v3_2_meta.json": {
+   "bytes": 22300,
+   "sha256": "8fc2156148ed54b4e47e74977ba06c0d1c16f970e72a9feb0261d7017e0a0677"
+  },
   "gates/PHR升级_不确定性量化与误差预算_20261229.md": {
    "bytes": 17178,
    "sha256": "ffa32eb04dd597e0c25ddfbdfe248efc3d8c29a07761bee71762a01866b75274"
@@ -548,6 +576,14 @@
    "bytes": 164,
    "sha256": "cca5340bfd70a4b918ce4378285ab0e7676c13765e259329862c82bdae031e14"
   },
+  "gates/writing_check_v3_2_pkg_Cover_Letter.txt": {
+   "bytes": 162,
+   "sha256": "7e86219e5f92309218535a8c4f1e0d35469d16091c88398aab2ad5fe25fc4adc"
+  },
+  "gates/writing_check_v3_2_pkg_record.txt": {
+   "bytes": 162,
+   "sha256": "24a437ec94c19d5bfa6063f4c90f6f67fa6808292d6d610eaa4750fae00bbe46"
+  },
   "gates/writing_check_v3_2_STROBE_checklist_en_v3.2_PHR.md.txt": {
    "bytes": 164,
    "sha256": "2e2de452079707464970840f58cc6e02475e646ff95200044c79aebc23317c97"
@@ -560,6 +596,10 @@
    "bytes": 164,
    "sha256": "a5475613e0e7af5a325016f1ad2752a25f428e29b52a456cb81ff581181aa32e"
   },
+  "gates/writing_check_投稿前检查记录_PHR_v3.2_20261229.txt": {
+   "bytes": 164,
+   "sha256": "e1cd6d0c13c9d18d1f3f2f2bf41537a79807ef41d26256d47f4a2008d006dabe"
+  },
   "gates/writing_gate_v3_2_Additional_file_1_PHR_v3.2.md.txt": {
    "bytes": 24960,
    "sha256": "c7f46b83b6ac1b8ec93ab7e784e6cb3bd2091f532859be98067f052f091b283c"
@@ -567,6 +607,22 @@
   "gates/writing_gate_v3_2_Manuscript_en_v3.2_PHR.md.txt": {
    "bytes": 9826,
    "sha256": "4325c58520eac9dca3016c8258122dedd3e295d1b16ada952e7b682992ceb5d7"
+  },
+  "gates/writing_gate_v3_2_pkg_Additional_file_1_PHR_v3.2.txt": {
+   "bytes": 25156,
+   "sha256": "532c282cfca114658f224dbb657d94b6106c23df28fb8cc70366a4eef6e596da"
+  },
+  "gates/writing_gate_v3_2_pkg_Cover_Letter_PublicHealthReports_2026-12-29.txt": {
+   "bytes": 2412,
+   "sha256": "0a49c39e415f53282bd7be54e219a743e53908c23ad1fc2b5e3eb28cec48ef02"
+  },
+  "gates/writing_gate_v3_2_pkg_Manuscript_en_v3.2_PHR_Submission.txt": {
+   "bytes": 9834,
+   "sha256": "2c1564f13c6ebb689ef3183aae27ca20e7b930acb5285e62cc4835c2294f4ac9"
+  },
+  "gates/writing_gate_v3_2_pkg_STROBE_checklist_en_v3.2_PHR.txt": {
+   "bytes": 4076,
+   "sha256": "b24d8fbb61b58d7e45358cdc768f47803ba64396921d4ef2ad68f3f3e54dd3d7"
   },
   "gates/writing_gate_v3_2_STROBE_checklist_en_v3.2_PHR.md.txt": {
    "bytes": 3154,
@@ -579,6 +635,10 @@
   "gates/writing_gate_v3_2_门A_逐页目检记录_en_v3.2_PHR_20261229.md.txt": {
    "bytes": 3544,
    "sha256": "766b7376fc56d96b7bc1750fdd852c0d49a443aa069ea205d669adf09fa39108"
+  },
+  "gates/writing_gate_投稿前检查记录_PHR_v3.2_20261229.txt": {
+   "bytes": 5432,
+   "sha256": "386a0e0a1559e93c816ad5f4a28001eb6b5af387e5226c16516632ed5a1eec14"
   },
   "gates/writing_gate_记录_en_v2.md": {
    "bytes": 1491,
@@ -611,6 +671,14 @@
   "gates/投稿前检查记录_OEM.md": {
    "bytes": 9557,
    "sha256": "df8bf314b982132fbaafcab6710c88e4099d12598979d8db62c6d4f8e8e73405"
+  },
+  "gates/投稿前检查记录_PHR_v3.2_20261229.md": {
+   "bytes": 17914,
+   "sha256": "87941b506d0eeedd92b7f60a382c5d498eba04a0073860dd17bde8d4493a488f"
+  },
+  "gates/投稿包_PublicHealthReports_v3.2_制作与核验记录_20261229.md": {
+   "bytes": 9474,
+   "sha256": "dfc3fb2861d895bc22d02cd4e63d65ee5bf8155047982d351fa31cdb45e92257"
   },
   "gates/数字对账_en_v3.0_PHR_20261229.md": {
    "bytes": 6765,
@@ -664,6 +732,10 @@
    "bytes": 48516,
    "sha256": "eec3d86e8c27b659e67b8ae84559f9520327888746d2e620a65ba73a38c023ac"
   },
+  "manuscript/Cover_Letter_PublicHealthReports_2026-12-29.md": {
+   "bytes": 5298,
+   "sha256": "da7acda57e504846b9c974956f32edfda4ba4e07c97a6926a7523d6e940cec9a"
+  },
   "manuscript/Manuscript_en_v3.2_PHR.md": {
    "bytes": 37541,
    "sha256": "a02228efb5832bdc0f8ffe1aac617407d168885d7c15c1c82895eb50f62c75c3"
@@ -673,8 +745,8 @@
    "sha256": "c5cb87c4e9de1fce402bfcca5f4ba4f9ab115ccc3547498460599bcc830949e8"
   },
   "README.md": {
-   "bytes": 8266,
-   "sha256": "c5913fac13ad8d2ea870d1a4332bce135594a7ffa59010d0389acda55f4f20f2"
+   "bytes": 8663,
+   "sha256": "a8f8e6c9c350124e49d7940d33feb40b079a2164c1bf0372ecd9e1074f1f0845"
   },
   "scripts/analyze_thor_stage2.py": {
    "bytes": 93164,
@@ -715,6 +787,10 @@
   "scripts/build_panels_thor_stage2.py": {
    "bytes": 18608,
    "sha256": "63ce7952993cb5f29dac3fce53cf5701774024e45f274fa651e3ad0571ff461b"
+  },
+  "scripts/build_phr_submission_package_v3_2.py": {
+   "bytes": 40491,
+   "sha256": "8f9cc2136e04adbba86dd175ee8eb470e256094685cc4a770da255a3e6eef1c6"
   },
   "scripts/build_ref_check_thor_oem.py": {
    "bytes": 5732,
@@ -771,6 +847,10 @@
   "scripts/render_oem_pkg_pages.py": {
    "bytes": 2740,
    "sha256": "716ec4d4dcfe384654c192f3f0b3f1b433ae91607ccd11dd5d5624dc2544127b"
+  },
+  "scripts/render_phr_pkg_v3_2_pages.py": {
+   "bytes": 1686,
+   "sha256": "35874efb7b2faef5c9c9b4063389946ceb17a1d41a81b9877e602bc153394361"
   },
   "scripts/revise_en_v3_1_to_v3_2_PHR.py": {
    "bytes": 4882,
