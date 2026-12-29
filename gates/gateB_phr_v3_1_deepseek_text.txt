@@ -1,0 +1,46 @@
+## Answers to four gate questions
+
+1. **Contribution in one sentence:** The manuscript supports its claimed contribution: it demonstrates a reproducible, metadata-aware audit of a complete public surveillance release—with decomposition, reconciliation, external administrative comparison, uncertainty bounds, and a portable checklist—rather than estimating incidence or causal effects.
+
+2. **How much stronger than the simplest benchmark?** It is materially stronger than reading HSE headline numbers or quoting official modelled trend sentences. The main analysis contains the appropriate comparisons: raw annual counts vs official modelled trends, table totals vs report statements, and THOR direction vs the IIDB priority contrast. It also decomposes the 2019–2025 falls by category and sex/country and reports dual values. The IIDB comparison is appropriately not over-interpreted as a proxy.
+
+3. **Do the conclusions exceed the evidence?** Mostly no. The manuscript repeatedly states that counts are not incidence, that Poisson/Monte Carlo bands are descriptive counting-noise bounds, and that reporting disruption cannot be separated from disease occurrence. Competing exposure explanations are explicitly acknowledged. The only material problems I found are internal wording/consistency issues, not causal or policy overreach.
+
+4. **Would Public Health Reports send it for review / accept as Public health methodology?** Yes, this fits disease surveillance and occupational disease methodology, and the hard limits are within bounds. PHR reviewers would likely ask for clearer US generalizability language, possibly a main-text representation of the checklist or a more explicit derivation of the suppression/gap bounds, and correction of the age/reporter inconsistencies noted below. This is a minor-revision, not major-revision, manuscript.
+
+## Verification of v3.1 revision items A-G
+
+- **A.** VERIFIED — Principal findings state “consistent with reporting and assessment disruption rather than a uniform fall in disease”; Interpretation includes “Reduced exposure during lockdowns and furlough is a competing explanation for short-latency diseases, inseparable from reporting disruption in these tables”; Conclusions defines measurement breaks as “breaks to flag when comparing years, not proved changes in measurement.”
+- **B.** VERIFIED — Results names all 10 key IIDB series and points to Appendix Table A9; Methods states IIDB01 priority for D3, D8 and D8A; Results adds the confounding and rounding caveats, “descriptive only.”
+- **C.** VERIFIED — Female share is “42 of 542 with recorded sex in 2025, 2 unrecorded”; 99,547.99 is labelled “not a case count”; 268 is explained as the 2023–2025 annual mean 267.67, not 257; annual-change directions are given as 4 of 10 and 6 of 8 with the zero-change log limitation.
+- **D.** VERIFIED — Abstract Objectives say “present descriptive uncertainty bands”; Practice Implications includes the checklist, “demonstrated only on this release”; the end of Practice Implications contains the boundary language and the 1–3/4–6/8–12/7–9–11 mapping.
+- **E.** VERIFIED — Statistical analysis adds “these quantify counting noise only and are unadjusted for reporting behaviour; overdispersion would widen them, and they are descriptive, not used for inference [9,10].”
+- **F.** VERIFIED — Category composition now says the residual 1.19% combines a 21-case chronic bronchitis/emphysema fall with three smaller categories rising and one unchanged (net −1.94%).
+- **G.** VERIFIED — Table 2 row changed to “Documented rounding residual”; the table note maps rows 1–11 to Appendix Table A7 and explains the ≤7 residual after removing Agent unknown across nine periods.
+
+**New inconsistency check:** No new word-count, abstract-length, reference-numbering, table-note-mapping, or percentage errors from A-G. Two unresolved wording/consistency problems remain: the skin age-percentage sentence and the Limitations reporter-count statement.
+
+## Problems (P0 / P1 / P2)
+
+**P0: none.** No fatal credibility or journal-acceptance flaw remains.
+
+**P1**
+
+1. **Limitations contradicts Results on reporter counts.** Limitations says “no case-level microdata, annual reporter counts, catchment denominators … were available,” but Results reports “Reporter numbers were 339 for SWORD and 100 for EPIDERM in 2024, against about 471 and 193 in 2015.” This should be revised to “complete annual reporter counts” or otherwise qualified.  
+2. **Skin age sentence is internally confusing.** Results states: “the skin report’s 30% (women) and 25% (men) under 35 match only the 25–34 band (THORS02; ages 16–34: 55% and 38%).” The numbers shown do not match; the phrase seems to claim a match while the parenthetical reports a mismatch. Table 2 repeats the mismatch. Clarify what “match only the 25–34 band” means or remove it.
+
+**P2**
+
+1. **Repository statement currently may not match v3.1 content.** Data availability says source tables, derived panels, code, figures, and verification outputs are available. The review evidence says the repository currently holds frozen v2.1 materials; v3.1 IIDB, Monte Carlo, and checklist materials are pending sync. This is not a manuscript defect if synced before publication, but the Data Availability statement must be accurate for v3.1.
+2. **The 18-cell suppression bound and 22-case scenario bounds are not derivable from the main text.** The arithmetic is consistent with the reported percentages, but a one-line derivation or explicit Appendix A10/A11 pointer would help readers reproduce 131.52–152.52 missing cases and 2.201–2.284 substances per case.
+3. **Minor citation/order/wording.** The citation [23,25,30,28] is not numeric-order; “not proved changes in measurement” is awkward and could be “not proven measurement changes.” The text also calls [32] a “2025 conference abstract,” while the reference is a conference presentation PDF. These are optional polishing.
+
+## Verdict
+
+**Minor revision (before submission).** No P0 remains.
+
+## Top 3 fixes
+
+1. **Clarify the skin age result.** State explicitly whether the 25–34 band alone matches the report, or present the 25–34 values and remove the contradictory “ages 16–34: 55% and 38%” parenthetical.
+2. **Fix the Limitations/Results reporter-count contradiction.** Change “no … annual reporter counts” to “complete annual reporter counts” or equivalent.
+3. **Ensure the public repository contains v3.1 materials at submission.** Update or verify the Data Availability statement so that the cited repository actually includes the v3.1 IIDB, uncertainty, and checklist scripts and outputs.

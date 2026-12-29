@@ -1,0 +1,82 @@
+{
+  "manuscript": "Manuscript_en_v3.1_PHR.md",
+  "checks": [
+    {
+      "name": "p1_reporter_counts_results_has_339",
+      "ok": true,
+      "detail": "Results reports 2024 reporter numbers 339 SWORD and 100 EPIDERM vs about 471 and 193 in 2015 [32,8]"
+    },
+    {
+      "name": "p1_reporter_counts_limitations_says_no_annual_counts",
+      "ok": true,
+      "detail": "Limitations says no annual reporter counts were available, conflicting with Results reporter numbers"
+    },
+    {
+      "name": "p1_reporter_counts_appendix_row",
+      "ok": true,
+      "detail": "Appendix A7 anchor gives 2024 reporter counts and 1999-2014 averages, different definitions, not used as denominators"
+    },
+    {
+      "name": "p1_conf_abstract_miscited_32_in_methods",
+      "ok": true,
+      "detail": "Methods data-sources sentence labels [32] as a 2025 conference abstract"
+    },
+    {
+      "name": "p1_ref31_is_epicoh_abstract",
+      "ok": true,
+      "detail": "Reference 31 is the 2025 EPICOH conference abstract (Occup Environ Med 2025;82(Suppl 2):A109)"
+    },
+    {
+      "name": "p1_ref32_is_conference_presentation",
+      "ok": true,
+      "detail": "Reference 32 is the PEROSH 2025 conference presentation, cited in Results for reporter numbers"
+    },
+    {
+      "name": "p1_results_cites_31_for_abstract_and_32_for_reporters",
+      "ok": true,
+      "detail": "Results correctly uses [31] for the 2025 abstract and [32,8] for reporter numbers"
+    },
+    {
+      "name": "p1_skin_age_sentence_present_dense",
+      "ok": true,
+      "detail": "Results sentence gives 30%/25% and 55%/38% in the same clause and reads as a mismatch"
+    },
+    {
+      "name": "p1_skin_age_appendix_female",
+      "ok": true,
+      "detail": "Appendix A7 confirms report 30% equals the 25-34 band only while THORS02 16-34 sum is 55%"
+    },
+    {
+      "name": "p1_skin_age_appendix_male",
+      "ok": true,
+      "detail": "Appendix A7 confirms report 25% equals the 25-34 band only while THORS02 16-34 sum is 38%"
+    },
+    {
+      "name": "p2_sword_2024_omitted_in_results_sentence",
+      "ok": true,
+      "detail": "Results annual-series sentence lists 2019, 2020, 2021, 2022, 2023, 2025 but not SWORD 2024 (559, only in Table 1)"
+    },
+    {
+      "name": "p2_citation_order_non_ascending",
+      "ok": true,
+      "detail": "Discussion engineered-stone sentence cites [23,25,30,28], not ascending"
+    },
+    {
+      "name": "adjud_302_absent_from_manuscript",
+      "ok": true,
+      "detail": "Prompt checklist wrote 302 vs 162, a prompt typo not present in the manuscript"
+    },
+    {
+      "name": "adjud_pneumoconiosis_164_162_in_manuscript",
+      "ok": true,
+      "detail": "Manuscript consistently states pneumoconiosis subcategories 164 vs printed total 162 (+2)"
+    },
+    {
+      "name": "p2_time_claim_checks_take_minutes",
+      "ok": true,
+      "detail": "Practice Implications says the checks take minutes without a time measurement"
+    }
+  ],
+  "n_checks": 15,
+  "n_fail": 0
+}

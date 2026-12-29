@@ -1,0 +1,444 @@
+{
+ "task": "PHR upgrade item 3: practice implications and reusable public surveillance table audit checklist",
+ "generated": "2026-12-29",
+ "n_checklist_items": 12,
+ "n_assertions": 60,
+ "n_assertions_failed": 0,
+ "assertions": [
+  {
+   "name": "count_sword_2019",
+   "passed": true,
+   "detail": "1216"
+  },
+  {
+   "name": "count_sword_2020",
+   "passed": true,
+   "detail": "443"
+  },
+  {
+   "name": "count_sword_2025",
+   "passed": true,
+   "detail": "544"
+  },
+  {
+   "name": "count_epiderm_2019",
+   "passed": true,
+   "detail": "1019"
+  },
+  {
+   "name": "count_epiderm_2020",
+   "passed": true,
+   "detail": "361"
+  },
+  {
+   "name": "count_epiderm_2025",
+   "passed": true,
+   "detail": "273"
+  },
+  {
+   "name": "change_sword_2019_2020",
+   "passed": true,
+   "detail": "{'point_pct': -63.57, 'ci_low_pct': -67.32, 'ci_high_pct': -59.38}"
+  },
+  {
+   "name": "change_sword_2019_2025",
+   "passed": true,
+   "detail": "{'point_pct': -55.26, 'ci_low_pct': -59.56, 'ci_high_pct': -50.5}"
+  },
+  {
+   "name": "change_sword_2020_2025",
+   "passed": true,
+   "detail": "{'point_pct': 22.8, 'ci_low_pct': 8.32, 'ci_high_pct': 39.21}"
+  },
+  {
+   "name": "change_epiderm_2019_2020",
+   "passed": true,
+   "detail": "{'point_pct': -64.57, 'ci_low_pct': -68.58, 'ci_high_pct': -60.05}"
+  },
+  {
+   "name": "change_epiderm_2019_2025",
+   "passed": true,
+   "detail": "{'point_pct': -73.21, 'ci_low_pct': -76.56, 'ci_high_pct': -69.38}"
+  },
+  {
+   "name": "change_epiderm_2020_2025",
+   "passed": true,
+   "detail": "{'point_pct': -24.38, 'ci_low_pct': -35.38, 'ci_high_pct': -11.5}"
+  },
+  {
+   "name": "change_sword_2019_2024",
+   "passed": true,
+   "detail": "{'point_pct': -54.03, 'ci_low_pct': -58.41, 'ci_high_pct': -49.19}"
+  },
+  {
+   "name": "change_epiderm_2019_2024",
+   "passed": true,
+   "detail": "{'point_pct': -74.29, 'ci_low_pct': -77.55, 'ci_high_pct': -70.55}"
+  },
+  {
+   "name": "trend_sword_1999_2025",
+   "passed": true,
+   "detail": "{'n_years': 27, 'annual_pct': -7.796, 'ci_low_pct': -9.226, 'ci_high_pct': -6.344}"
+  },
+  {
+   "name": "trend_epiderm_1998_2025",
+   "passed": true,
+   "detail": "{'n_years': 28, 'annual_pct': -8.689, 'ci_low_pct': -10.275, 'ci_high_pct': -7.075}"
+  },
+  {
+   "name": "trend_sword_2019_2025",
+   "passed": true,
+   "detail": "{'n_years': 7, 'annual_pct': -4.021, 'ci_low_pct': -23.27, 'ci_high_pct': 20.056}"
+  },
+  {
+   "name": "trend_sword_2020_2025",
+   "passed": true,
+   "detail": "{'n_years': 6, 'annual_pct': 9.588, 'ci_low_pct': -6.886, 'ci_high_pct': 28.976}"
+  },
+  {
+   "name": "trend_epiderm_2019_2025",
+   "passed": true,
+   "detail": "{'n_years': 7, 'annual_pct': -13.903, 'ci_low_pct': -29.756, 'ci_high_pct': 5.529}"
+  },
+  {
+   "name": "trend_epiderm_2020_2025",
+   "passed": true,
+   "detail": "{'n_years': 6, 'annual_pct': -2.812, 'ci_low_pct': -15.971, 'ci_high_pct': 12.409}"
+  },
+  {
+   "name": "contrib_sword_nmpd",
+   "passed": true,
+   "detail": "43.3, -672"
+  },
+  {
+   "name": "contrib_epiderm_cd",
+   "passed": true,
+   "detail": "82.98, -746"
+  },
+  {
+   "name": "thors06_not_known_row_present",
+   "passed": true,
+   "detail": "unknown row present"
+  },
+  {
+   "name": "thors06_2023_2025_rows",
+   "passed": true,
+   "detail": "590"
+  },
+  {
+   "name": "thors06_2023_2025_printed",
+   "passed": true,
+   "detail": "612"
+  },
+  {
+   "name": "thors06_2023_2025_gap",
+   "passed": true,
+   "detail": "{'parts_sum': 590.0, 'printed_total': 612.0, 'diff': -22.0, 'status': 'flag'}"
+  },
+  {
+   "name": "thors06_2023_2025_not_known_zero",
+   "passed": true,
+   "detail": "0"
+  },
+  {
+   "name": "thors06_other_periods_le4",
+   "passed": true,
+   "detail": "[2.0, 4.0, 1.0, 1.0, 0.0, 0.0, 1.0, 2.0]"
+  },
+  {
+   "name": "thors06_2020_2022_610",
+   "passed": true,
+   "detail": "610"
+  },
+  {
+   "name": "sil_2025_engineered_20",
+   "passed": true,
+   "detail": "20"
+  },
+  {
+   "name": "sil_2025_total_49",
+   "passed": true,
+   "detail": "49"
+  },
+  {
+   "name": "sil_2025_share_40_82",
+   "passed": true,
+   "detail": "40.82"
+  },
+  {
+   "name": "sil_2025_subcategory_164_vs_162",
+   "passed": true,
+   "detail": "{'sub_sum': 164.0, 'total': 162.0, 'diff': 2.0, 'status': 'exceeds_total'}"
+  },
+  {
+   "name": "sil_exceed_26_of_27",
+   "passed": true,
+   "detail": "26/27"
+  },
+  {
+   "name": "sil_max_excess_73_2011",
+   "passed": true,
+   "detail": "2011.0: 73.0"
+  },
+  {
+   "name": "supp_sword_324_306_18",
+   "passed": true,
+   "detail": "324"
+  },
+  {
+   "name": "supp_sword_max_16_67",
+   "passed": true,
+   "detail": "-16.67"
+  },
+  {
+   "name": "supp_epiderm_90_86_4",
+   "passed": true,
+   "detail": "90"
+  },
+  {
+   "name": "supp_epiderm_max_5_67",
+   "passed": true,
+   "detail": "-5.67"
+  },
+  {
+   "name": "supp_function_demo",
+   "passed": true,
+   "detail": "{'n_cells': 3, 'cells_sum': 119.0, 'national': 135.67, 'deviation': -16.67, 'deficit': 16.67, 'status': 'deficit_gt_tol_suppression_consistent'}"
+  },
+  {
+   "name": "supp_function_within",
+   "passed": true,
+   "detail": "{'n_cells': 3, 'cells_sum': 99.0, 'national': 100.0, 'deviation': -1.0, 'deficit': 1.0, 'status': 'within_rounding'}"
+  },
+  {
+   "name": "rec_40_items",
+   "passed": true,
+   "detail": "{'items_total': 40, 'match': 27, 'mismatch': 3, 'narrative_mismatch': 2, 'internal_gap': 1, 'other_documented': 7, 'all_items_explained_or_handled': True}"
+  },
+  {
+   "name": "rounding_function",
+   "passed": true,
+   "detail": "{'n_values': 5, 'step': 5, 'nonmultiples': 0, 'status': 'pass'}"
+  },
+  {
+   "name": "three_year_mean_function",
+   "passed": true,
+   "detail": "{'printed': 101.5, 'annual_mean': 101.3, 'diff': 0.2, 'status': 'within_tol'}"
+  },
+  {
+   "name": "three_year_totals_88_within_0_33",
+   "passed": true,
+   "detail": "{\"thorr04\": {\"n_cells\": 24, \"max_abs_dev\": 0.33, \"all_within_1_5\": true}, \"thorr05\": {\"n_cells\": 15, \"max_abs_dev\": 0.33, \"all_within_1_5\": true}, \"thorr06\": {\"n_cells\": 27, \"max_abs_dev\": 0.33, \"all_"
+  },
+  {
+   "name": "unc_first_sword_2019_2020",
+   "passed": true,
+   "detail": "{'series': 'sword', 'measure': 'diagnoses', 'label': 'SWORD diagnoses 诊断数', 'start_year': 2019, 'end_year': 2020, 'count_start': 1216, 'count_end': 443, 'point_pct': -63.57, 'analytic_ci_low': -67.32, 'analytic_ci_high': -59.38, 'mc_median_pct': -63.58, 'mc_ci_low': -67.4, 'mc_ci_high': -59.45, 'mc_sd_pct': 2.02}"
+  },
+  {
+   "name": "unc_exact_poisson_20",
+   "passed": true,
+   "detail": "[12.22, 30.89]"
+  },
+  {
+   "name": "unc_exact_poisson_19",
+   "passed": true,
+   "detail": "[11.44, 29.67]"
+  },
+  {
+   "name": "unc_prob_le_19",
+   "passed": true,
+   "detail": "0.4703"
+  },
+  {
+   "name": "unc_share_diff_ci",
+   "passed": true,
+   "detail": "{'median_pp': 1.98, 'ci_low_pp': -16.7, 'ci_high_pp': 20.75, 'prob_difference_gt_0': 0.5801}"
+  },
+  {
+   "name": "unc_22gap_bounds",
+   "passed": true,
+   "detail": "{'total_range': [590, 612], 'agents_per_case_range': [2.201, 2.284], 'top5_share_range_pct': [53.27, 56.86], 'top3_share_range_pct': [38.07, 41.67], 'max_single_missing_substance': 22, 'top5_composition_unchanged': True, 'top3_ranking_unchanged': True, 'over_half_holds': True, 'prior_2020_2022': {'rows_sum': 610, 'printed_total': 612, 'cases': 281, 'agents_per_case_range': [2.171, 2.178]}, 'agents_per_case_increase_persists': True}"
+  },
+  {
+   "name": "unc_country_18",
+   "passed": true,
+   "detail": "324"
+  },
+  {
+   "name": "iidb_10_series_fell",
+   "passed": true,
+   "detail": "['IIDB_ALL', 'IIDB_RESPIRATORY_CORE', 'IIDB_D1', 'IIDB_D3', 'IIDB_D7', 'IIDB_D8', 'IIDB_D8A', 'IIDB_D9', 'IIDB_D12', 'IIDB_D5']"
+  },
+  {
+   "name": "iidb_prioritised_7_51",
+   "passed": true,
+   "detail": "{'prioritised_D3_D8_D8A': {'2019': 2265.0, '2020': 2095.0, '2025': 1740.0, 'chg_2019_2020_pct': -7.51, 'chg_2020_2025_pct': -16.95}, 'non_prioritised_D1_D7_D9_D12': {'2019': 1680.0, '2020': 550.0, '2025': 1290.0, 'chg_2019_2020_pct': -67.26, 'chg_2020_2025_pct': 134.55}}"
+  },
+  {
+   "name": "iidb_nonprioritised_67_26",
+   "passed": true,
+   "detail": "{'prioritised_D3_D8_D8A': {'2019': 2265.0, '2020': 2095.0, '2025': 1740.0, 'chg_2019_2020_pct': -7.51, 'chg_2020_2025_pct': -16.95}, 'non_prioritised_D1_D7_D9_D12': {'2019': 1680.0, '2020': 550.0, '2025': 1290.0, 'chg_2019_2020_pct': -67.26, 'chg_2020_2025_pct': 134.55}}"
+  },
+  {
+   "name": "iidb_nonprioritised_2020_2025",
+   "passed": true,
+   "detail": "{'prioritised_D3_D8_D8A': {'2019': 2265.0, '2020': 2095.0, '2025': 1740.0, 'chg_2019_2020_pct': -7.51, 'chg_2020_2025_pct': -16.95}, 'non_prioritised_D1_D7_D9_D12': {'2019': 1680.0, '2020': 550.0, '2025': 1290.0, 'chg_2019_2020_pct': -67.26, 'chg_2020_2025_pct': 134.55}}"
+  },
+  {
+   "name": "iidb_corr_resp",
+   "passed": true,
+   "detail": "{'n': 10, 'same_sign': 4, 'pearson_r_log_change': 0.245}"
+  },
+  {
+   "name": "iidb_corr_skin",
+   "passed": true,
+   "detail": "{'n': 8, 'same_sign': 6, 'pearson_r_log_change': 0.337}"
+  },
+  {
+   "name": "gap_skin_2_96",
+   "passed": true,
+   "detail": "-2.96"
+  },
+  {
+   "name": "gap_asthma_5_59",
+   "passed": true,
+   "detail": "{'n_years': 16, 'annual_pct': -8.839, 'ci_low_pct': -12.981, 'ci_high_pct': -4.5}"
+  }
+ ],
+ "checklist": [
+  {
+   "id": 1,
+   "check": "Release and freeze metadata",
+   "question": "Record release date, data-freeze date, download date, file count and SHA-256 hashes.",
+   "red_flag": "Missing release date or version",
+   "thor_2026_result": "Published 19 Nov 2026, 12 tables and 4 reports downloaded 27 Dec 2026, 29 inputs hashed.",
+   "reader_action": "Cite the release date with every number."
+  },
+  {
+   "id": 2,
+   "check": "Provisional values",
+   "question": "Identify provisional years and recompute changes without them.",
+   "red_flag": "No provisional flag or no sensitivity run",
+   "thor_2026_result": "All 2025 values provisional. 2019-2024 changes -54.03% (SWORD) and -74.29% (EPIDERM) vs -55.26% and -73.21% to 2025.",
+   "reader_action": "Label provisional values and quote the restricted window."
+  },
+  {
+   "id": 3,
+   "check": "Comparable window",
+   "question": "Mark shocks and reporting changes before computing change.",
+   "red_flag": "A large fall quoted as incidence change",
+   "thor_2026_result": "2019-2020 cliff -63.57% (SWORD) and -64.57% (EPIDERM). IIDB 10 key series all fell. Prioritised -7.51% vs non-prioritised -67.26%.",
+   "reader_action": "Treat 2019-2020 as a measurement break, compare 2019 and 2020 separately."
+  },
+  {
+   "id": 4,
+   "check": "Coding and definition revisions",
+   "question": "Record revision year, retrospective scope and whether pre-revision data exist.",
+   "red_flag": "Revised series quoted without the revision note",
+   "thor_2026_result": "Nov 2026 pleural disease revision retrospective and not separable. 2019 asthma agent rule makes 2017-2019 and 2020-2022 mixed periods.",
+   "reader_action": "Name the revision year next to any affected series."
+  },
+  {
+   "id": 5,
+   "check": "Row sums vs printed totals",
+   "question": "Recompute category or agent rows and compare with the printed total within rounding.",
+   "red_flag": "Gap larger than rounding tolerance",
+   "thor_2026_result": "THORS06 2023-2025 rows 590 vs printed 612 (-22, -3.6%). Other periods differ by at most 4. THORR06 max deviation 7 after excluding unknown.",
+   "reader_action": "Quote both the row sum and printed total and flag the gap."
+  },
+  {
+   "id": 6,
+   "check": "Subcategory closure",
+   "question": "Check whether subcategories sum to the total. Use the printed total if they do not.",
+   "red_flag": "Subcategory sum above the total with no note",
+   "thor_2026_result": "Pneumoconiosis subcategories exceed the total in 26 of 27 years, up to +73 (2011) and +2 (2025: 164 vs 162).",
+   "reader_action": "Use the printed total and report the non-closure."
+  },
+  {
+   "id": 7,
+   "check": "Table-to-report reconciliation",
+   "question": "Reconcile every number quoted in official reports against the tables.",
+   "red_flag": "Narrative value not traceable to a table cell",
+   "thor_2026_result": "40 items: 27 match, 3 numeric mismatch, 2 narrative mismatch, 1 internal gap, 7 documented. Engineered stone 20 vs 19, 44 vs 43, 40.82% vs 38.78%.",
+   "reader_action": "Quote both values when a mismatch is unresolved."
+  },
+  {
+   "id": 8,
+   "check": "Raw counts vs modelled trends",
+   "question": "Present raw counts and model estimates side by side with their definitions.",
+   "red_flag": "Model trend substituted for a count",
+   "thor_2026_result": "Asthma model -3.25%/yr vs raw asthma-specific -8.839%/yr (gap 5.59 pp). Skin model -9.3% vs raw dermatitis -12.257% (gap 2.96 pp).",
+   "reader_action": "Never quote one without naming the other and its definition."
+  },
+  {
+   "id": 9,
+   "check": "Rounding tolerance",
+   "question": "State the rounding unit and test internal sums with an explicit tolerance.",
+   "red_flag": "Unstated tolerance or non-multiple values",
+   "thor_2026_result": "Three-year printed totals agree with annual means within 0.33 across 88 cells. IIDB values are multiples of 5.",
+   "reader_action": "State tolerance and units in the table note."
+  },
+  {
+   "id": 10,
+   "check": "Small-cell suppression",
+   "question": "Sum sub-area cells against the national total and flag deficits beyond tolerance.",
+   "red_flag": "Sub-area ranking built on suppressed cells",
+   "thor_2026_result": "SWORD 324 cells: 306 within 1.5, 18 below (max 16.67). EPIDERM 90: 86 within, 4 below (max 5.67). 18-cell gap 131.52-152.52 annual cases, 0.13%-0.15% of the national total. Only 4 cells after 2020.",
+   "reader_action": "Do not reconstruct or rank suppressed cells. Report the gap range."
+  },
+  {
+   "id": 11,
+   "check": "Uncertainty budget",
+   "question": "Give counting-model intervals for main changes and small differences.",
+   "red_flag": "A 1-case difference described as a real change",
+   "thor_2026_result": "Poisson log-ratio bands and 200,000-draw Monte Carlo intervals agree within 0.3 pp. Exact Poisson 20: 12.22-30.89, 19: 11.44-29.67. P(X<=19 given mean 20)=0.4703. Share difference 95% interval -16.70 to 20.75 pp.",
+   "reader_action": "Report intervals and call 1-case differences unresolvable."
+  },
+  {
+   "id": 12,
+   "check": "External benchmark and denominators",
+   "question": "Compare direction and specificity with an independent system. Report reporter counts separately.",
+   "red_flag": "Administrative series used as an incidence proxy",
+   "thor_2026_result": "IIDB 10 series fell 2019-2020. Annual log-change correlation weak: r=0.245 respiratory, 0.337 skin. Reporters 339 SWORD and 100 EPIDERM (2024) vs about 471 and 193 (2015), not used as denominators.",
+   "reader_action": "Use the external series as a benchmark only, not a proxy."
+  }
+ ],
+ "reusable_functions": [
+  "poisson_change(a, b)",
+  "loglinear_trend(years, counts)",
+  "rows_vs_printed_total(parts_sum, printed_total, tol)",
+  "subcategory_closure(sub_sum, total, tol)",
+  "suppression_deficit(national, cells, tol)",
+  "rounding_consistency(values, step)",
+  "three_year_mean_check(printed, annual_mean, tol)"
+ ],
+ "function_demos": {
+  "suppression_deficit": {
+   "n_cells": 3,
+   "cells_sum": 119.0,
+   "national": 135.67,
+   "deviation": -16.67,
+   "deficit": 16.67,
+   "status": "deficit_gt_tol_suppression_consistent"
+  },
+  "subcategory_closure_2025": {
+   "sub_sum": 164.0,
+   "total": 162.0,
+   "diff": 2.0,
+   "status": "exceeds_total"
+  },
+  "asthma_specific_trend_2010_2025": {
+   "n_years": 16,
+   "annual_pct": -8.839,
+   "ci_low_pct": -12.981,
+   "ci_high_pct": -4.5
+  }
+ },
+ "thors06_2023_2025": {
+  "parts_sum": 590.0,
+  "printed_total": 612.0,
+  "diff": -22.0,
+  "status": "flag"
+ }
+}

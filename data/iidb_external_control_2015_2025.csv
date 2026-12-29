@@ -1,0 +1,15 @@
+﻿series,label,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+IIDB_ALL,All prescribed diseases (IIDB total),6410,6150,5210,5235,4870,2970,4595,4330,3775,3800,3695
+IIDB_RESPIRATORY_CORE,"Respiratory composite (D1,D2,D3,D7,D8,D8A,D9,D10,D11,D12,D13,B6,C34)",4445,4235,3915,4250,3955,2645,3495,3160,2970,3100,3035
+IIDB_RESPIRATORY_WITH_UPPER,Respiratory composite including D4 and D6,4465,4255,3920,4260,3960,2645,3505,3180,2975,3100,3045
+IIDB_SKIN,"Skin composite (D5,C21,C25,C30,C33)",45,20,25,15,15,0,20,20,5,5,10
+IIDB_D1,D1 Pneumoconiosis,1420,1290,1115,1135,1060,315,810,725,745,840,875
+IIDB_D3,D3 Diffuse mesothelioma,2130,2170,2025,2230,2025,1910,1920,1755,1605,1680,1660
+IIDB_D5,D5 Dermatitis,45,20,25,15,10,0,15,15,5,5,5
+IIDB_D7,D7 Occupational asthma,70,85,45,35,30,20,50,65,30,35,40
+IIDB_D8,D8 Primary carcinoma of the lung with accompanying evidence of asbestosis,80,75,80,70,75,65,65,60,60,60,60
+IIDB_D8A,D8A Primary carcinoma of the lung: where exposure to asbestos in the course of (a) the manuf. of asbestos textiles or (b) spraying asbestos or (c) asbestos insulation work or (d) applying/removing materials containing asbestos in shipbuilding...,225,165,100,130,165,120,115,65,65,25,20
+IIDB_D9,D9 Unilateral or bilateral diffuse pleural thickening with obliteration of the costophenic angle,430,370,450,540,510,185,460,375,390,395,335
+IIDB_D12,D12 Chronic bronchitis and /or emphysema,80,70,90,100,80,30,65,105,65,55,40
+THOR_SWORD,THOR SWORD diagnoses (Great Britain),1538,1409,1408,1143,1216,443,292,516,649,559,544
+THOR_EPIDERM,THOR EPIDERM diagnoses (Great Britain),1568,1252,1189,1061,1019,361,221,369,330,262,273

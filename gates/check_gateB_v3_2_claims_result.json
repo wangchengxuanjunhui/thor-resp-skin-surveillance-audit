@@ -1,0 +1,177 @@
+{
+  "manuscript": "Manuscript_en_v3.2_PHR.md",
+  "checks": [
+    {
+      "name": "I_complete_annual_series_present",
+      "ok": true,
+      "detail": "Limitations uses 'complete annual reporter series'"
+    },
+    {
+      "name": "I_old_annual_reporter_counts_removed",
+      "ok": true,
+      "detail": "Old contradictory phrase removed"
+    },
+    {
+      "name": "I_results_reporter_numbers_present",
+      "ok": true,
+      "detail": "Results still reports 2024 reporter numbers 339 SWORD / 100 EPIDERM"
+    },
+    {
+      "name": "J_abstract_31_and_presentation_32",
+      "ok": true,
+      "detail": "Methods lists 2025 conference abstract [31] and conference presentation [32]"
+    },
+    {
+      "name": "J_old_miscited_abstract_32_removed",
+      "ok": true,
+      "detail": "Old '[32] as conference abstract' text removed"
+    },
+    {
+      "name": "J_ref31_epicoh_abstract",
+      "ok": true,
+      "detail": "Ref 31 is 2025 EPICOH abstract"
+    },
+    {
+      "name": "J_ref32_perosh_presentation",
+      "ok": true,
+      "detail": "Ref 32 is PEROSH 2025 conference presentation"
+    },
+    {
+      "name": "J_results_use_31_and_32",
+      "ok": true,
+      "detail": "Results uses [31] for abstract and [32,8] for reporter numbers"
+    },
+    {
+      "name": "K_under35_plain_wording",
+      "ok": true,
+      "detail": "Results states under-35 figures equal 25-34 band, not 16-34"
+    },
+    {
+      "name": "K_old_dense_sentence_removed",
+      "ok": true,
+      "detail": "Old dense age sentence removed"
+    },
+    {
+      "name": "K_appendix_anchors",
+      "ok": true,
+      "detail": "Appendix A7 confirms 30% and 25% equal 25-34 band only"
+    },
+    {
+      "name": "P2_sword_2024_559_added",
+      "ok": true,
+      "detail": "Results annual series now includes SWORD 2024 = 559"
+    },
+    {
+      "name": "P2_citation_order_ascending",
+      "ok": true,
+      "detail": "Discussion engineered-stone citations ascending"
+    },
+    {
+      "name": "P2_take_minutes_removed",
+      "ok": true,
+      "detail": "Unsupported time claim deleted"
+    },
+    {
+      "name": "P2_proven_wording",
+      "ok": true,
+      "detail": "Wording changed to 'not proven measurement changes'"
+    },
+    {
+      "name": "word_count_2996",
+      "ok": true,
+      "detail": "Front matter reports 2,996 main-text words and 236-word abstract"
+    },
+    {
+      "name": "table_count_2_figure_count_3",
+      "ok": true,
+      "detail": "Two tables and at least three figure legend entries present"
+    },
+    {
+      "name": "refs_34_consecutive",
+      "ok": true,
+      "detail": "Reference list numbered 1-34"
+    },
+    {
+      "name": "phr_self_citations_4",
+      "ok": true,
+      "detail": "Four PHR self-citations present (refs 19-22)"
+    },
+    {
+      "name": "A_consistent_with_retained",
+      "ok": true,
+      "detail": "P1-A causal-adjacent hedge retained"
+    },
+    {
+      "name": "A_competing_explanation_retained",
+      "ok": true,
+      "detail": "P1-A competing explanation retained"
+    },
+    {
+      "name": "B_iidb_10_series_retained",
+      "ok": true,
+      "detail": "P1-B 10 IIDB series retained"
+    },
+    {
+      "name": "B_priority_confounding_retained",
+      "ok": true,
+      "detail": "P1-B priority confounding retained"
+    },
+    {
+      "name": "C_42_542_retained",
+      "ok": true,
+      "detail": "P1-C female denominator retained"
+    },
+    {
+      "name": "C_99547_99_retained",
+      "ok": true,
+      "detail": "P1-C country sum definition retained"
+    },
+    {
+      "name": "C_268_mean_retained",
+      "ok": true,
+      "detail": "P1-C 268 definition retained"
+    },
+    {
+      "name": "D_descriptive_uncertainty_bands_retained",
+      "ok": true,
+      "detail": "P1-D abstract wording retained"
+    },
+    {
+      "name": "D_checklist_boundary_retained",
+      "ok": true,
+      "detail": "P1-D checklist boundary retained"
+    },
+    {
+      "name": "E_poisson_rationale_retained",
+      "ok": true,
+      "detail": "P1-E Poisson approximation rationale retained"
+    },
+    {
+      "name": "F_residual_1_19_retained",
+      "ok": true,
+      "detail": "P1-F residual decomposition retained"
+    },
+    {
+      "name": "G_thorr06_label_retained",
+      "ok": true,
+      "detail": "P1-G THORR06 label and residual note retained"
+    },
+    {
+      "name": "no_302_typo",
+      "ok": true,
+      "detail": "Prompt-only 302 typo absent from manuscript"
+    },
+    {
+      "name": "pneumoconiosis_164_162",
+      "ok": true,
+      "detail": "Pneumoconiosis 164 vs 162 consistent"
+    },
+    {
+      "name": "no_placeholders",
+      "ok": true,
+      "detail": "No template placeholders"
+    }
+  ],
+  "n_checks": 34,
+  "n_fail": 0
+}

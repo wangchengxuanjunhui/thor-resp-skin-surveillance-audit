@@ -1,0 +1,45 @@
+## Answers to four gate questions
+
+**1. Contribution in one sentence.** The manuscript shows, from the actual release, that the 2019–2025 THOR SWORD/EPIDERM tables contain multiple measurement features—the 2019–2020 cliff, the November 2026 non-malignant pleural disease revision, the 2019 agent-rule break, a −22 substance-row gap, dual engineered-stone counts, suppressed cells, and descriptive Poisson/Monte Carlo uncertainty—which can be operationalised into a reusable 12-item audit checklist; this is supported by the 40-item reconciliation, category decomposition, IIDB contrast, and uncertainty bounds presented.
+
+**2. Strength versus simplest benchmark.** It is materially stronger than reading HSE headline numbers or treating IIDB as a proxy. It adds six product-pair comparisons, 40 reconciliation items, ten robustness checks, category contributions with leave-one-out checks, an independent IIDB direction/specificity comparison, and a documented raw-vs-modelled trend contrast (raw asthma −8.839% vs official −3.25%, gap 5.59 percentage points; raw dermatitis −12.257% vs official −9.3%, gap 2.96 points). The appropriate comparison is present: IIDB is used as a directional and specificity benchmark, not an incidence proxy.
+
+**3. Do conclusions exceed the evidence?** No. The manuscript repeatedly disclaims incidence or causal interpretation, calls the 2019–2020 change a measurement break, states that reduced exposure is an inseparable competing explanation, and treats Poisson/Monte Carlo bands as descriptive. Small differences—1 engineered-stone case, the 22-case substance gap, and 18 suppressed cells—are bounded rather than overinterpreted. One abstract simplification is that “prioritised diseases fell 7.51% against 67.26%” appears without the main-text caveat that priority is confounded with disease type, latency, and claim pathway, but the main text handles this adequately.
+
+**4. PHR scope and acceptance.** Yes, this fits “Public health methodology” and PHR’s disease surveillance/occupational disease scope. It meets the formal limits: abstract 236 words ≤ 250; main text 2,996 ≤ 3,000; 2 tables + 3 figures = 5; AMA 11th numbered references; STROBE supplied. Reviewers would still demand clarity on THORS06 numerator/denominator units, a direct IIDB source URL, and cautious labelling of the 2025 conference abstract as preliminary.
+
+## Verification of v3.2 changes I-K and P2 items
+
+**I — VERIFIED.** Limitations now says “complete annual reporter series,” which is consistent with Results reporting only 2024 and 2015 reporter numbers.
+
+**J — VERIFIED.** Methods says “a 2025 conference abstract [31] and conference presentation [32]”; references 31 and 32 carry the correct descriptors; Results cites [31] for the abstract and [32,8] for reporter numbers.
+
+**K — VERIFIED.** Results now says the skin report’s under-35 figures equal the 25–34 band, not the 16–34 band; Table 2 row 7 matches.
+
+**P2 items — VERIFIED.** SWORD 2024 count is 559; Discussion citation is [23,25,28,30]; “The checks take minutes” is absent; Conclusions says “not proven measurement changes”; “across 88 checked cells” is present. No new numeric, word-count, abstract, table-note, or percentage inconsistency was introduced.
+
+**Spot-check A–G:** all remain intact: 42/542 with 2 unrecorded; 99,547.99 labelled “not a case count”; 243/268 with 268 defined as annual mean, 267.67; IIDB direction counts 4/10 and 6/8; abstract checklist boundary; Poisson rationale; residual 1.19% decomposition; Table 2 THORR06 rounding residual and A7 mapping.
+
+**Recomputed arithmetic:** I verified all principal numbers: 443/1216−1 = −63.57%; 544/1216−1 = −55.26%; 544/443−1 = +22.80%; 361/1019−1 = −64.57%; 273/1019−1 = −73.21%; 273/361−1 = −24.38%; 291/672 = 43.30%; 619/746 = 82.98%; 20/49 = 40.82%; 19/49 = 38.78%; 44 vs 43 cumulative; 559/1216−1 = −54.03%; 262/1019−1 = −74.29%; 590+22 = 612; 306+18 = 324; 86+4 = 90; 27+3+2+1+7 = 40; 42/542 = 7.75%; 326/612 = 53.27%; IIDB 4,870 to 2,970 = −39.01%; 2,265 to 2,095 = −7.51%; 1,680 to 550 = −67.26%. Nothing failed to reconcile.
+
+## Problems (P0 / P1 / P2)
+
+**P0:** No P0 remains.
+
+**P1:** None.
+
+**P2:**
+1. In “Three-year tables and causative agents,” the numerator unit for THORS06 is not explicit: the text gives row sum 590 vs printed 612 and per-case ratios 2.201–2.284 using denominator 268, but does not state outright that the THORS06 row cells are annual-average substance attributions over the three-year period. Add one clarifying clause or a table note defining the cell unit.
+2. In Results, the multiple citation “[32,8]” should be “[8,32]” for AMA ascending-order style.
+3. The 2025 conference abstract [31] is used for modelled post-pandemic trends and excess-zero ORs; label it “preliminary” to avoid giving it the same weight as peer-reviewed reports.
+4. Reference 34 provides the generic HSE tables URL; if possible, give the direct IIDB01/DWP dataset link or identifier.
+
+## Verdict
+
+**Minor revision** — very close to submission-ready. **No P0 remains.**
+
+## Top 3 fixes
+
+1. Add one sentence clarifying that THORS06/THORS04 three-year tables use annual-average cell counts, so the 590 vs 612 gap and per-case ratios are interpretable without the appendix.
+2. Reorder “[32,8]” to “[8,32]” in Results and check all multiple citations for AMA ascending order.
+3. Add “preliminary” when citing the 2025 conference abstract [31] for modelled post-pandemic trends and excess-zero odds ratios.

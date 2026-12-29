@@ -1,0 +1,61 @@
+## Answers to four gate questions
+
+1. **Contribution in one sentence.** The manuscript contributes a release-level measurement audit of the UK THOR SWORD/EPIDERM public surveillance tables, quantifying discontinuities, internal non-closure, dual counts, suppression gaps and external IIDB divergence. That contribution is supported by the tables and results shown, but as a descriptive audit only.
+
+2. **Strength over the simplest benchmark.** It is substantially stronger than reading HSE headline counts or quoting modelled trend sentences, because it adds a 40-item table-to-report reconciliation, a country-suppression audit, Poisson/Monte Carlo uncertainty, and an external IIDB directional benchmark. The main analysis contains the appropriate comparison: raw counts versus official modelled trends, and THOR versus IIDB. It correctly stops short of treating IIDB as an incidence proxy.
+
+3. **Do conclusions exceed evidence?** Mostly no. The small differences are handled well: the 1-case engineered-stone gap is shown within exact Poisson overlap, and the 22-case substance-row gap is bounded by scenarios. The main overreach is causal-adjacent language: “tying the break to reporting and assessment disruption rather than a uniform fall in disease” is stronger than an aggregate-table audit can support, since reporting behaviour and occurrence cannot be separated. The IIDB priority contrast supports disruption, but cannot exclude differential disease occurrence in non-prioritised categories. “Measurement break” in the Conclusion should be defined as a comparison caution, not as an established measurement change.
+
+4. **PHR scope and likely review.** This fits *Public Health Reports* as Public health methodology: disease surveillance, occupational disease, public health practice, 2,988 words, 227-word abstract, 5 display items, AMA 11th references, STROBE. It would be sent for review. Reviewers would demand all 10 IIDB series be enumerated, softer causal wording, clearer denominators/units in the suppression audit, and precise labelling of the 40 reconciliation items.
+
+## Verification of v3.0 upgrade items
+
+1. **External IIDB control.** VERIFIED. The text gives the priority/non-prioritised contrast (D3/D8/D8A −7.51% from 2,265 to 2,095; D1/D7/D9/D12 −67.26% from 1,680 to 550), the 2020–2025 divergence, weak correlations (r=0.245, 0.337), and states IIDB is “a directional and specificity benchmark, not a proxy for THOR.” NEW ISSUE: “All 10 key IIDB series fell” is asserted, but only composites and five named series are shown in the main text; the remaining five should be enumerated or clearly tied to an appendix table.
+
+2. **Uncertainty budget.** VERIFIED. The text states 200,000 Monte Carlo draws, seed 20261229, 16 main percentage changes and category contributions, analytic/MC agreement within 0.3 pp, exact Poisson intervals 12.22–30.89 and 11.44–29.67, P(X≤19|mean 20)=0.4703, share difference −16.70 to +20.75 pp, THORS06 scenarios 2.201–2.284 and 53.27%–56.86%, and suppression bounds 131.52–152.52 missing annual cases. NEW ISSUE: only two MC interval examples are given in the main text; the full 16 should be in a table or explicitly cited to Appendix A10.
+
+3. **Practice implications and reusable tool.** VERIFIED. The Practice Implications section contains five reading rules and the 12-item checklist is stated as supplementary material with reusable functions.
+
+4. **Structural rewrite for PHR.** VERIFIED. PHR-style title, structured abstract with Objectives/Materials and Methods/Results/Practice Implications, keywords, Discussion and Practice Implications, AMA 11th numbered references, 4 PHR self-citations (refs 19–22).
+
+## Problems (P0 / P1 / P2)
+
+**No P0 remains.**
+
+### P1
+
+- **P1-1.** Causal wording in Discussion: “tying the break to reporting and assessment disruption rather than a uniform fall in disease.” This should become “consistent with reporting and assessment disruption” or equivalent, because no reporting denominators, response rates, or case-level classification are analysed. The Conclusion’s “measurement break” also needs an operational definition; otherwise “break” reads as a causal measurement-change claim.
+
+- **P1-2.** The main text claims “All 10 key IIDB series fell between 2019 and 2020,” but only all prescribed diseases, respiratory core, D1, D9 and D12 are shown. Enumerate all 10 series, or add a small table in the main text/Appendix with each series’ 2019 and 2020 values and percentage change. Otherwise the claim is unverifiable from the manuscript body.
+
+- **P1-3.** The suppression denominator “99,547.99 national total” is not a count and is unit-unclear. It appears to be a sum of published three-year annual means, not an integer national case total. State the denominator definition and round appropriately, or explain the decimal precision.
+
+- **P1-4.** The data availability statement says “source tables, derived panels, analysis code, figures and verification outputs are available” in the GitHub repository. Before submission, ensure the v3.0 materials are actually synced; otherwise the statement is forward-looking and not literally true on the date of submission.
+
+- **P1-5.** Table 2’s note asserts 27 matched, 3 numeric mismatches, 2 narrative mismatches, 1 table-internal gap and 7 other items, but the displayed rows are not labelled into these categories. Add a column or row labels so the 40-item classification can be checked.
+
+### P2
+
+- **P2-1.** The IIDB–THOR correlations (r=0.245, 0.337, etc.) are weak and no CIs are given. Add confidence intervals or an explicit statement that they are descriptive only, not inferential evidence of agreement.
+
+- **P2-2.** The abstract and text use many percentages to two decimals. This is acceptable but gives spurious precision for small counts; consider rounding percentages of small counts more conservatively.
+
+- **P2-3.** Reference 34 for IIDB uses an HSE URL. If the IIDB table is hosted by HSE that is fine, but if it is a DWP source, give the DWP location and access date.
+
+- **P2-4.** “Health and Occupation Reporting Network” differs from the expansion in reference 2, “Health and Occupation Research Network.” Use the official expansion consistently.
+
+- **P2-5.** In the pneumoconiosis coding rule, “164 vs 162 in 2025” is given but the manuscript does not explicitly state whether 2025 is one of the 26 of 27 years with subcategory non-closure. Clarify.
+
+## Verdict
+
+**Minor revision.**
+
+No P0 remains.
+
+## Top 3 fixes
+
+1. Soften the causal language in the Discussion and Conclusion: replace “tying the break to reporting and assessment disruption” with “consistent with” and define “measurement break” as a descriptive comparison caution, not a demonstrated measurement change.
+
+2. Fully enumerate the 10 key IIDB series, or add a table showing all 2019 and 2020 values and percentage changes, and report or clearly cite the full 16 Monte Carlo comparisons.
+
+3. Clarify the unit and denominator for the suppression audit (“99,547.99 national total”), and ensure the GitHub repository contains the v3.0 materials before the data availability statement is finalised.

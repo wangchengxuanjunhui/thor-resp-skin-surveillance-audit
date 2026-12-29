@@ -1,0 +1,17 @@
+﻿series,measure,label,start_year,end_year,count_start,count_end,point_pct,analytic_ci_low,analytic_ci_high,mc_median_pct,mc_ci_low,mc_ci_high,mc_sd_pct
+sword,diagnoses,SWORD diagnoses 诊断数,2019,2020,1216,443,-63.57,-67.32,-59.38,-63.58,-67.4,-59.45,2.02
+sword,diagnoses,SWORD diagnoses 诊断数,2019,2025,1216,544,-55.26,-59.56,-50.5,-55.27,-59.63,-50.58,2.31
+sword,diagnoses,SWORD diagnoses 诊断数,2020,2025,443,544,22.8,8.32,39.21,22.75,8.35,39.27,7.9
+sword,diagnoses,SWORD diagnoses 诊断数,2019,2024,1216,559,-54.03,-58.41,-49.19,-54.05,-58.48,-49.24,2.35
+sword,individuals,SWORD individuals 人数,2019,2020,1108,385,-65.25,-69.06,-60.98,-65.26,-69.15,-61.08,2.06
+sword,individuals,SWORD individuals 人数,2019,2025,1108,504,-54.51,-59.06,-49.46,-54.52,-59.13,-49.52,2.45
+sword,individuals,SWORD individuals 人数,2020,2025,385,504,30.91,14.64,49.48,30.93,14.7,49.58,8.9
+sword,individuals,SWORD individuals 人数,2019,2024,1108,482,-56.5,-60.91,-51.59,-56.51,-60.98,-51.65,2.38
+epiderm,diagnoses,EPIDERM diagnoses 诊断数,2019,2020,1019,361,-64.57,-68.58,-60.05,-64.57,-68.67,-60.13,2.18
+epiderm,diagnoses,EPIDERM diagnoses 诊断数,2019,2025,1019,273,-73.21,-76.56,-69.38,-73.22,-76.68,-69.5,1.83
+epiderm,diagnoses,EPIDERM diagnoses 诊断数,2020,2025,361,273,-24.38,-35.38,-11.5,-24.38,-35.54,-11.5,6.12
+epiderm,diagnoses,EPIDERM diagnoses 诊断数,2019,2024,1019,262,-74.29,-77.55,-70.55,-74.3,-77.66,-70.67,1.79
+epiderm,individuals,EPIDERM individuals 人数,2019,2020,1016,358,-64.76,-68.76,-60.25,-64.79,-68.86,-60.34,2.17
+epiderm,individuals,EPIDERM individuals 人数,2019,2025,1016,259,-74.51,-77.76,-70.78,-74.52,-77.87,-70.9,1.78
+epiderm,individuals,EPIDERM individuals 人数,2020,2025,358,259,-27.65,-38.34,-15.11,-27.64,-38.44,-15.17,5.94
+epiderm,individuals,EPIDERM individuals 人数,2019,2024,1016,261,-74.31,-77.58,-70.57,-74.32,-77.69,-70.66,1.79

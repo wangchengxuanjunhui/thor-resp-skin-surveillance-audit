@@ -1,0 +1,19 @@
+﻿series,category,count_2019,count_2025,change,contribution_pct,mc_median_pct,mc_ci_low,mc_ci_high
+epiderm,Contact dermatitis,876,257,619,82.98,82.98,79.73,86.04
+epiderm,Neoplasia,121,0,121,16.22,16.21,13.48,19.16
+epiderm,Nail,13,0,13,1.74,1.72,0.86,2.76
+epiderm,Contact urticaria,5,0,5,0.67,0.66,0.14,1.32
+epiderm,Folliculitis/acne,2,1,1,0.13,0.13,-0.28,0.62
+epiderm,Infective,0,0,0,0.0,0.0,0.0,0.0
+epiderm,Mechanical – traumatic,0,0,0,0.0,0.0,0.0,0.0
+epiderm,Other skin disease,2,15,-13,-1.74,-1.73,-2.94,-0.68
+sword,Non-malignant pleural disease,367,76,291,43.3,43.29,37.8,49.37
+sword,Asthma,198,68,130,19.35,19.35,14.99,23.88
+sword,Mesothelioma,229,135,94,13.99,13.99,8.86,18.96
+sword,Pneumoconiosis (Total),238,162,76,11.31,11.3,5.78,16.48
+sword,Lung cancer,74,1,73,10.86,10.85,8.39,13.62
+sword,Bronchitis/emphysema (COPD),24,3,21,3.12,3.11,1.67,4.73
+sword,Infectious disease,1,1,0,0.0,0.0,-0.44,0.44
+sword,Hypersensitivity pneumonitis,37,39,-2,-0.3,-0.3,-2.94,2.2
+sword,Inhalation accidents,1,3,-2,-0.3,-0.29,-0.93,0.28
+sword,Other respiratory disease,47,56,-9,-1.34,-1.34,-4.49,1.58

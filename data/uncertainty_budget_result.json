@@ -1,0 +1,1367 @@
+{
+ "task": "PHR 定向升级第 2 项：不确定性量化与测量误差预算",
+ "generated": "2026-12-29",
+ "seed": 20261229,
+ "mc_draws": 200000,
+ "definitions": {
+  "percent_change": "100*(N_end/N_start-1), N_y ~ Poisson(observed count)",
+  "analytic_band": "Poisson log-ratio approximation 95% band, as in v2.1 manuscript, used as check",
+  "category_contribution": "100*(c_2019 - c_2025)/(T_2019 - T_2025), all category counts drawn independently Poisson and total recomputed as sum",
+  "dual_count_ci": "exact Poisson 95% CI via chi-square; proportions via Clopper-Pearson and Wilson; share difference via Beta(21,30) minus Beta(20,30) posterior draws, uniform prior",
+  "thors06_gap": "scenario bounds under rows-complete (590) versus printed-total (612) readings and all/missing allocation to top-5",
+  "suppression_bounds": "deficit D = national annual average minus sum of printed country cells; visible positive cells are rounded integers each +/-0.5, so concealed total S in [max(0,D-0.5*m), D+0.5*m] with m visible cells (m=3-k); feasible because S_upper <= 10*k (each of k suppressed zero or missing cells is <10); single suppressed cell range [max(0,S_low-10*(k-1)), min(10,S_high)]",
+  "caution": "descriptive parametric count-model bands, not official THOR uncertainty intervals or sampling confidence intervals"
+ },
+ "input_assertions": [
+  {
+   "name": "sword_2019_diag",
+   "passed": true,
+   "detail": "1216"
+  },
+  {
+   "name": "sword_2020_diag",
+   "passed": true,
+   "detail": "443"
+  },
+  {
+   "name": "sword_2025_diag",
+   "passed": true,
+   "detail": "544"
+  },
+  {
+   "name": "sword_2019_ind",
+   "passed": true,
+   "detail": "1108"
+  },
+  {
+   "name": "sword_2020_ind",
+   "passed": true,
+   "detail": "385"
+  },
+  {
+   "name": "sword_2025_ind",
+   "passed": true,
+   "detail": "504"
+  },
+  {
+   "name": "epiderm_2019_diag",
+   "passed": true,
+   "detail": "1019"
+  },
+  {
+   "name": "epiderm_2020_diag",
+   "passed": true,
+   "detail": "361"
+  },
+  {
+   "name": "epiderm_2025_diag",
+   "passed": true,
+   "detail": "273"
+  },
+  {
+   "name": "epiderm_2019_ind",
+   "passed": true,
+   "detail": "1016"
+  },
+  {
+   "name": "epiderm_2020_ind",
+   "passed": true,
+   "detail": "358"
+  },
+  {
+   "name": "epiderm_2025_ind",
+   "passed": true,
+   "detail": "259"
+  },
+  {
+   "name": "analytic_band_sword_2019_2020",
+   "passed": true,
+   "detail": "computed -63.57 (-67.32, -59.38) vs manuscript -63.57 (-67.32, -59.38)"
+  },
+  {
+   "name": "analytic_band_sword_2019_2025",
+   "passed": true,
+   "detail": "computed -55.26 (-59.56, -50.5) vs manuscript -55.26 (-59.56, -50.5)"
+  },
+  {
+   "name": "analytic_band_sword_2020_2025",
+   "passed": true,
+   "detail": "computed 22.8 (8.32, 39.21) vs manuscript 22.8 (8.32, 39.21)"
+  },
+  {
+   "name": "analytic_band_epiderm_2019_2020",
+   "passed": true,
+   "detail": "computed -64.57 (-68.58, -60.05) vs manuscript -64.57 (-68.58, -60.05)"
+  },
+  {
+   "name": "analytic_band_epiderm_2019_2025",
+   "passed": true,
+   "detail": "computed -73.21 (-76.56, -69.38) vs manuscript -73.21 (-76.56, -69.38)"
+  },
+  {
+   "name": "analytic_band_epiderm_2020_2025",
+   "passed": true,
+   "detail": "computed -24.38 (-35.38, -11.5) vs manuscript -24.38 (-35.38, -11.5)"
+  },
+  {
+   "name": "mc_vs_analytic_sword_2019_2020",
+   "passed": true,
+   "detail": "MC -67.4 to -59.45 vs analytic -67.32 to -59.38"
+  },
+  {
+   "name": "mc_vs_analytic_sword_2019_2025",
+   "passed": true,
+   "detail": "MC -59.63 to -50.58 vs analytic -59.56 to -50.5"
+  },
+  {
+   "name": "mc_vs_analytic_sword_2020_2025",
+   "passed": true,
+   "detail": "MC 8.35 to 39.27 vs analytic 8.32 to 39.21"
+  },
+  {
+   "name": "mc_vs_analytic_epiderm_2019_2020",
+   "passed": true,
+   "detail": "MC -68.67 to -60.13 vs analytic -68.58 to -60.05"
+  },
+  {
+   "name": "mc_vs_analytic_epiderm_2019_2025",
+   "passed": true,
+   "detail": "MC -76.68 to -69.5 vs analytic -76.56 to -69.38"
+  },
+  {
+   "name": "mc_vs_analytic_epiderm_2020_2025",
+   "passed": true,
+   "detail": "MC -35.54 to -11.5 vs analytic -35.38 to -11.5"
+  },
+  {
+   "name": "cat_sum_sword_2019",
+   "passed": true,
+   "detail": "1216.0"
+  },
+  {
+   "name": "cat_sum_sword_2025",
+   "passed": true,
+   "detail": "544.0"
+  },
+  {
+   "name": "cat_contrib_sum_sword",
+   "passed": true,
+   "detail": "100.000000"
+  },
+  {
+   "name": "cat_sum_epiderm_2019",
+   "passed": true,
+   "detail": "1019.0"
+  },
+  {
+   "name": "cat_sum_epiderm_2025",
+   "passed": true,
+   "detail": "273.0"
+  },
+  {
+   "name": "cat_contrib_sum_epiderm",
+   "passed": true,
+   "detail": "100.000000"
+  },
+  {
+   "name": "contrib_sword_nmpd",
+   "passed": true,
+   "detail": "43.30"
+  },
+  {
+   "name": "contrib_sword_asthma",
+   "passed": true,
+   "detail": "19.35"
+  },
+  {
+   "name": "contrib_sword_meso",
+   "passed": true,
+   "detail": "13.99"
+  },
+  {
+   "name": "contrib_sword_pneumo",
+   "passed": true,
+   "detail": "11.31"
+  },
+  {
+   "name": "contrib_sword_lung",
+   "passed": true,
+   "detail": "10.86"
+  },
+  {
+   "name": "contrib_epiderm_cd",
+   "passed": true,
+   "detail": "82.98"
+  },
+  {
+   "name": "contrib_epiderm_neoplasia",
+   "passed": true,
+   "detail": "16.22"
+  },
+  {
+   "name": "contrib_epiderm_nail",
+   "passed": true,
+   "detail": "1.74"
+  },
+  {
+   "name": "sil_total_2025",
+   "passed": true,
+   "detail": "49 total, 20 engineered"
+  },
+  {
+   "name": "sil_cum_es",
+   "passed": true,
+   "detail": "44"
+  },
+  {
+   "name": "sil_share_2025",
+   "passed": true,
+   "detail": "40.82"
+  },
+  {
+   "name": "sil_share_report",
+   "passed": true,
+   "detail": "38.78"
+  },
+  {
+   "name": "dual_table_growth",
+   "passed": true,
+   "detail": "17.65"
+  },
+  {
+   "name": "dual_report_growth",
+   "passed": true,
+   "detail": "11.76"
+  },
+  {
+   "name": "thors06_rows_sum",
+   "passed": true,
+   "detail": "590"
+  },
+  {
+   "name": "thors06_printed",
+   "passed": true,
+   "detail": "612"
+  },
+  {
+   "name": "thors06_cases",
+   "passed": true,
+   "detail": "268"
+  },
+  {
+   "name": "thors06_gap",
+   "passed": true,
+   "detail": "22"
+  },
+  {
+   "name": "thors06_top5_sum",
+   "passed": true,
+   "detail": "326"
+  },
+  {
+   "name": "thors06_top3_sum",
+   "passed": true,
+   "detail": "233"
+  },
+  {
+   "name": "thors06_top5_names",
+   "passed": true,
+   "detail": "['Soaps and cleaners', 'Personal protective equipments(PPE)', 'Wet work', 'Rubber chemicals and materials', 'Resins and acrylics']"
+  },
+  {
+   "name": "thors06_5th_rank",
+   "passed": true,
+   "detail": "34.0"
+  },
+  {
+   "name": "thors06_prev_sum",
+   "passed": true,
+   "detail": "610,612,281"
+  },
+  {
+   "name": "gap_top5_unchanged",
+   "passed": true,
+   "detail": "22 < 34"
+  },
+  {
+   "name": "gap_over_half",
+   "passed": true,
+   "detail": "326/612=53.27% > 50%"
+  },
+  {
+   "name": "gap_agents_increase",
+   "passed": true,
+   "detail": "590/268=2.201 > 612/281=2.178"
+  },
+  {
+   "name": "country_n_cells",
+   "passed": true,
+   "detail": "324"
+  },
+  {
+   "name": "country_n_deficit",
+   "passed": true,
+   "detail": "18"
+  },
+  {
+   "name": "country_max_deficit",
+   "passed": true,
+   "detail": "16.67"
+  },
+  {
+   "name": "country_no_excess",
+   "passed": true,
+   "detail": "0"
+  },
+  {
+   "name": "country_intervals_feasible",
+   "passed": true,
+   "detail": "S_upper <= 10k for all 18 cells"
+  },
+  {
+   "name": "country_hidden_share_le_100",
+   "passed": true,
+   "detail": "concealed share <= 100%"
+  }
+ ],
+ "n_assertions": 62,
+ "n_assertions_failed": 0,
+ "percent_changes": [
+  {
+   "series": "sword",
+   "measure": "diagnoses",
+   "label": "SWORD diagnoses 诊断数",
+   "start_year": 2019,
+   "end_year": 2020,
+   "count_start": 1216,
+   "count_end": 443,
+   "point_pct": -63.57,
+   "analytic_ci_low": -67.32,
+   "analytic_ci_high": -59.38,
+   "mc_median_pct": -63.58,
+   "mc_ci_low": -67.4,
+   "mc_ci_high": -59.45,
+   "mc_sd_pct": 2.02
+  },
+  {
+   "series": "sword",
+   "measure": "diagnoses",
+   "label": "SWORD diagnoses 诊断数",
+   "start_year": 2019,
+   "end_year": 2025,
+   "count_start": 1216,
+   "count_end": 544,
+   "point_pct": -55.26,
+   "analytic_ci_low": -59.56,
+   "analytic_ci_high": -50.5,
+   "mc_median_pct": -55.27,
+   "mc_ci_low": -59.63,
+   "mc_ci_high": -50.58,
+   "mc_sd_pct": 2.31
+  },
+  {
+   "series": "sword",
+   "measure": "diagnoses",
+   "label": "SWORD diagnoses 诊断数",
+   "start_year": 2020,
+   "end_year": 2025,
+   "count_start": 443,
+   "count_end": 544,
+   "point_pct": 22.8,
+   "analytic_ci_low": 8.32,
+   "analytic_ci_high": 39.21,
+   "mc_median_pct": 22.75,
+   "mc_ci_low": 8.35,
+   "mc_ci_high": 39.27,
+   "mc_sd_pct": 7.9
+  },
+  {
+   "series": "sword",
+   "measure": "diagnoses",
+   "label": "SWORD diagnoses 诊断数",
+   "start_year": 2019,
+   "end_year": 2024,
+   "count_start": 1216,
+   "count_end": 559,
+   "point_pct": -54.03,
+   "analytic_ci_low": -58.41,
+   "analytic_ci_high": -49.19,
+   "mc_median_pct": -54.05,
+   "mc_ci_low": -58.48,
+   "mc_ci_high": -49.24,
+   "mc_sd_pct": 2.35
+  },
+  {
+   "series": "sword",
+   "measure": "individuals",
+   "label": "SWORD individuals 人数",
+   "start_year": 2019,
+   "end_year": 2020,
+   "count_start": 1108,
+   "count_end": 385,
+   "point_pct": -65.25,
+   "analytic_ci_low": -69.06,
+   "analytic_ci_high": -60.98,
+   "mc_median_pct": -65.26,
+   "mc_ci_low": -69.15,
+   "mc_ci_high": -61.08,
+   "mc_sd_pct": 2.06
+  },
+  {
+   "series": "sword",
+   "measure": "individuals",
+   "label": "SWORD individuals 人数",
+   "start_year": 2019,
+   "end_year": 2025,
+   "count_start": 1108,
+   "count_end": 504,
+   "point_pct": -54.51,
+   "analytic_ci_low": -59.06,
+   "analytic_ci_high": -49.46,
+   "mc_median_pct": -54.52,
+   "mc_ci_low": -59.13,
+   "mc_ci_high": -49.52,
+   "mc_sd_pct": 2.45
+  },
+  {
+   "series": "sword",
+   "measure": "individuals",
+   "label": "SWORD individuals 人数",
+   "start_year": 2020,
+   "end_year": 2025,
+   "count_start": 385,
+   "count_end": 504,
+   "point_pct": 30.91,
+   "analytic_ci_low": 14.64,
+   "analytic_ci_high": 49.48,
+   "mc_median_pct": 30.93,
+   "mc_ci_low": 14.7,
+   "mc_ci_high": 49.58,
+   "mc_sd_pct": 8.9
+  },
+  {
+   "series": "sword",
+   "measure": "individuals",
+   "label": "SWORD individuals 人数",
+   "start_year": 2019,
+   "end_year": 2024,
+   "count_start": 1108,
+   "count_end": 482,
+   "point_pct": -56.5,
+   "analytic_ci_low": -60.91,
+   "analytic_ci_high": -51.59,
+   "mc_median_pct": -56.51,
+   "mc_ci_low": -60.98,
+   "mc_ci_high": -51.65,
+   "mc_sd_pct": 2.38
+  },
+  {
+   "series": "epiderm",
+   "measure": "diagnoses",
+   "label": "EPIDERM diagnoses 诊断数",
+   "start_year": 2019,
+   "end_year": 2020,
+   "count_start": 1019,
+   "count_end": 361,
+   "point_pct": -64.57,
+   "analytic_ci_low": -68.58,
+   "analytic_ci_high": -60.05,
+   "mc_median_pct": -64.57,
+   "mc_ci_low": -68.67,
+   "mc_ci_high": -60.13,
+   "mc_sd_pct": 2.18
+  },
+  {
+   "series": "epiderm",
+   "measure": "diagnoses",
+   "label": "EPIDERM diagnoses 诊断数",
+   "start_year": 2019,
+   "end_year": 2025,
+   "count_start": 1019,
+   "count_end": 273,
+   "point_pct": -73.21,
+   "analytic_ci_low": -76.56,
+   "analytic_ci_high": -69.38,
+   "mc_median_pct": -73.22,
+   "mc_ci_low": -76.68,
+   "mc_ci_high": -69.5,
+   "mc_sd_pct": 1.83
+  },
+  {
+   "series": "epiderm",
+   "measure": "diagnoses",
+   "label": "EPIDERM diagnoses 诊断数",
+   "start_year": 2020,
+   "end_year": 2025,
+   "count_start": 361,
+   "count_end": 273,
+   "point_pct": -24.38,
+   "analytic_ci_low": -35.38,
+   "analytic_ci_high": -11.5,
+   "mc_median_pct": -24.38,
+   "mc_ci_low": -35.54,
+   "mc_ci_high": -11.5,
+   "mc_sd_pct": 6.12
+  },
+  {
+   "series": "epiderm",
+   "measure": "diagnoses",
+   "label": "EPIDERM diagnoses 诊断数",
+   "start_year": 2019,
+   "end_year": 2024,
+   "count_start": 1019,
+   "count_end": 262,
+   "point_pct": -74.29,
+   "analytic_ci_low": -77.55,
+   "analytic_ci_high": -70.55,
+   "mc_median_pct": -74.3,
+   "mc_ci_low": -77.66,
+   "mc_ci_high": -70.67,
+   "mc_sd_pct": 1.79
+  },
+  {
+   "series": "epiderm",
+   "measure": "individuals",
+   "label": "EPIDERM individuals 人数",
+   "start_year": 2019,
+   "end_year": 2020,
+   "count_start": 1016,
+   "count_end": 358,
+   "point_pct": -64.76,
+   "analytic_ci_low": -68.76,
+   "analytic_ci_high": -60.25,
+   "mc_median_pct": -64.79,
+   "mc_ci_low": -68.86,
+   "mc_ci_high": -60.34,
+   "mc_sd_pct": 2.17
+  },
+  {
+   "series": "epiderm",
+   "measure": "individuals",
+   "label": "EPIDERM individuals 人数",
+   "start_year": 2019,
+   "end_year": 2025,
+   "count_start": 1016,
+   "count_end": 259,
+   "point_pct": -74.51,
+   "analytic_ci_low": -77.76,
+   "analytic_ci_high": -70.78,
+   "mc_median_pct": -74.52,
+   "mc_ci_low": -77.87,
+   "mc_ci_high": -70.9,
+   "mc_sd_pct": 1.78
+  },
+  {
+   "series": "epiderm",
+   "measure": "individuals",
+   "label": "EPIDERM individuals 人数",
+   "start_year": 2020,
+   "end_year": 2025,
+   "count_start": 358,
+   "count_end": 259,
+   "point_pct": -27.65,
+   "analytic_ci_low": -38.34,
+   "analytic_ci_high": -15.11,
+   "mc_median_pct": -27.64,
+   "mc_ci_low": -38.44,
+   "mc_ci_high": -15.17,
+   "mc_sd_pct": 5.94
+  },
+  {
+   "series": "epiderm",
+   "measure": "individuals",
+   "label": "EPIDERM individuals 人数",
+   "start_year": 2019,
+   "end_year": 2024,
+   "count_start": 1016,
+   "count_end": 261,
+   "point_pct": -74.31,
+   "analytic_ci_low": -77.58,
+   "analytic_ci_high": -70.57,
+   "mc_median_pct": -74.32,
+   "mc_ci_low": -77.69,
+   "mc_ci_high": -70.66,
+   "mc_sd_pct": 1.79
+  }
+ ],
+ "category_contributions": [
+  {
+   "series": "sword",
+   "category": "Asthma",
+   "count_2019": 198,
+   "count_2025": 68,
+   "change": 130,
+   "contribution_pct": 19.35,
+   "mc_median_pct": 19.35,
+   "mc_ci_low": 14.99,
+   "mc_ci_high": 23.88
+  },
+  {
+   "series": "sword",
+   "category": "Bronchitis/emphysema (COPD)",
+   "count_2019": 24,
+   "count_2025": 3,
+   "change": 21,
+   "contribution_pct": 3.12,
+   "mc_median_pct": 3.11,
+   "mc_ci_low": 1.67,
+   "mc_ci_high": 4.73
+  },
+  {
+   "series": "sword",
+   "category": "Hypersensitivity pneumonitis",
+   "count_2019": 37,
+   "count_2025": 39,
+   "change": -2,
+   "contribution_pct": -0.3,
+   "mc_median_pct": -0.3,
+   "mc_ci_low": -2.94,
+   "mc_ci_high": 2.2
+  },
+  {
+   "series": "sword",
+   "category": "Infectious disease",
+   "count_2019": 1,
+   "count_2025": 1,
+   "change": 0,
+   "contribution_pct": 0.0,
+   "mc_median_pct": 0.0,
+   "mc_ci_low": -0.44,
+   "mc_ci_high": 0.44
+  },
+  {
+   "series": "sword",
+   "category": "Inhalation accidents",
+   "count_2019": 1,
+   "count_2025": 3,
+   "change": -2,
+   "contribution_pct": -0.3,
+   "mc_median_pct": -0.29,
+   "mc_ci_low": -0.93,
+   "mc_ci_high": 0.28
+  },
+  {
+   "series": "sword",
+   "category": "Lung cancer",
+   "count_2019": 74,
+   "count_2025": 1,
+   "change": 73,
+   "contribution_pct": 10.86,
+   "mc_median_pct": 10.85,
+   "mc_ci_low": 8.39,
+   "mc_ci_high": 13.62
+  },
+  {
+   "series": "sword",
+   "category": "Mesothelioma",
+   "count_2019": 229,
+   "count_2025": 135,
+   "change": 94,
+   "contribution_pct": 13.99,
+   "mc_median_pct": 13.99,
+   "mc_ci_low": 8.86,
+   "mc_ci_high": 18.96
+  },
+  {
+   "series": "sword",
+   "category": "Non-malignant pleural disease",
+   "count_2019": 367,
+   "count_2025": 76,
+   "change": 291,
+   "contribution_pct": 43.3,
+   "mc_median_pct": 43.29,
+   "mc_ci_low": 37.8,
+   "mc_ci_high": 49.37
+  },
+  {
+   "series": "sword",
+   "category": "Other respiratory disease",
+   "count_2019": 47,
+   "count_2025": 56,
+   "change": -9,
+   "contribution_pct": -1.34,
+   "mc_median_pct": -1.34,
+   "mc_ci_low": -4.49,
+   "mc_ci_high": 1.58
+  },
+  {
+   "series": "sword",
+   "category": "Pneumoconiosis (Total)",
+   "count_2019": 238,
+   "count_2025": 162,
+   "change": 76,
+   "contribution_pct": 11.31,
+   "mc_median_pct": 11.3,
+   "mc_ci_low": 5.78,
+   "mc_ci_high": 16.48
+  },
+  {
+   "series": "epiderm",
+   "category": "Contact dermatitis",
+   "count_2019": 876,
+   "count_2025": 257,
+   "change": 619,
+   "contribution_pct": 82.98,
+   "mc_median_pct": 82.98,
+   "mc_ci_low": 79.73,
+   "mc_ci_high": 86.04
+  },
+  {
+   "series": "epiderm",
+   "category": "Contact urticaria",
+   "count_2019": 5,
+   "count_2025": 0,
+   "change": 5,
+   "contribution_pct": 0.67,
+   "mc_median_pct": 0.66,
+   "mc_ci_low": 0.14,
+   "mc_ci_high": 1.32
+  },
+  {
+   "series": "epiderm",
+   "category": "Folliculitis/acne",
+   "count_2019": 2,
+   "count_2025": 1,
+   "change": 1,
+   "contribution_pct": 0.13,
+   "mc_median_pct": 0.13,
+   "mc_ci_low": -0.28,
+   "mc_ci_high": 0.62
+  },
+  {
+   "series": "epiderm",
+   "category": "Infective",
+   "count_2019": 0,
+   "count_2025": 0,
+   "change": 0,
+   "contribution_pct": 0.0,
+   "mc_median_pct": 0.0,
+   "mc_ci_low": 0.0,
+   "mc_ci_high": 0.0
+  },
+  {
+   "series": "epiderm",
+   "category": "Mechanical – traumatic",
+   "count_2019": 0,
+   "count_2025": 0,
+   "change": 0,
+   "contribution_pct": 0.0,
+   "mc_median_pct": 0.0,
+   "mc_ci_low": 0.0,
+   "mc_ci_high": 0.0
+  },
+  {
+   "series": "epiderm",
+   "category": "Nail",
+   "count_2019": 13,
+   "count_2025": 0,
+   "change": 13,
+   "contribution_pct": 1.74,
+   "mc_median_pct": 1.72,
+   "mc_ci_low": 0.86,
+   "mc_ci_high": 2.76
+  },
+  {
+   "series": "epiderm",
+   "category": "Neoplasia",
+   "count_2019": 121,
+   "count_2025": 0,
+   "change": 121,
+   "contribution_pct": 16.22,
+   "mc_median_pct": 16.21,
+   "mc_ci_low": 13.48,
+   "mc_ci_high": 19.16
+  },
+  {
+   "series": "epiderm",
+   "category": "Other skin disease",
+   "count_2019": 2,
+   "count_2025": 15,
+   "change": -13,
+   "contribution_pct": -1.74,
+   "mc_median_pct": -1.73,
+   "mc_ci_low": -2.94,
+   "mc_ci_high": -0.68
+  }
+ ],
+ "dual_count": {
+  "counts": {
+   "table_2025": 20,
+   "report_2025": 19,
+   "table_cumulative_1999_2025": 44,
+   "report_cumulative_1999_2025": 43,
+   "silicosis_total_2025": 49,
+   "table_share_pct": 40.82,
+   "report_share_pct": 38.78,
+   "share_difference_pp": 2.04,
+   "count_difference": 1,
+   "cumulative_difference": 1
+  },
+  "poisson_exact_95ci": {
+   "20": [
+    12.22,
+    30.89
+   ],
+   "19": [
+    11.44,
+    29.67
+   ],
+   "44": [
+    31.97,
+    59.07
+   ],
+   "43": [
+    31.12,
+    57.92
+   ],
+   "49": [
+    36.25,
+    64.78
+   ]
+  },
+  "prob_count_within_1_of_20": 0.2623,
+  "prob_poisson20_le_19": 0.4703,
+  "prob_poisson44_le_43": 0.4799,
+  "share_ci": {
+   "20_of_49_clopper_pearson_95ci": [
+    27.0,
+    55.79
+   ],
+   "19_of_49_clopper_pearson_95ci": [
+    25.2,
+    53.76
+   ],
+   "20_of_49_wilson_95ci": [
+    28.22,
+    54.75
+   ],
+   "19_of_49_wilson_95ci": [
+    26.43,
+    52.75
+   ]
+  },
+  "share_difference_mc": {
+   "median_pp": 1.98,
+   "ci_low_pp": -16.7,
+   "ci_high_pp": 20.75,
+   "prob_difference_gt_0": 0.5801
+  },
+  "growth_2024_to_2025": {
+   "table_17_to_20_pct": 17.65,
+   "report_17_to_19_pct": 11.76
+  }
+ },
+ "thors06_gap22": {
+  "rows_sum": 590,
+  "printed_total": 612,
+  "gap": 22,
+  "cases": 268,
+  "top5_names": [
+   "Soaps and cleaners",
+   "Personal protective equipments(PPE)",
+   "Wet work",
+   "Rubber chemicals and materials",
+   "Resins and acrylics"
+  ],
+  "top5_values": [
+   86,
+   79,
+   68,
+   59,
+   34
+  ],
+  "top5_sum": 326,
+  "top3_sum": 233,
+  "fifth_rank_value": 34,
+  "gap_pct_of_printed": 3.59,
+  "gap_pct_of_rows": 3.73,
+  "scenarios": {
+   "rows_complete_total_590": {
+    "total": 590,
+    "agents_per_case": 2.201,
+    "top5_share_pct": 55.25,
+    "top3_share_pct": 39.49
+   },
+   "printed_total_612_missing_outside_top5": {
+    "total": 612,
+    "agents_per_case": 2.284,
+    "top5_share_pct": 53.27,
+    "top3_share_pct": 38.07
+   },
+   "printed_total_612_missing_all_in_top5": {
+    "total": 612,
+    "agents_per_case": 2.284,
+    "top5_share_pct": 56.86,
+    "top3_share_pct": 41.67
+   }
+  },
+  "bounds": {
+   "total_range": [
+    590,
+    612
+   ],
+   "agents_per_case_range": [
+    2.201,
+    2.284
+   ],
+   "top5_share_range_pct": [
+    53.27,
+    56.86
+   ],
+   "top3_share_range_pct": [
+    38.07,
+    41.67
+   ],
+   "max_single_missing_substance": 22,
+   "top5_composition_unchanged": true,
+   "top3_ranking_unchanged": true,
+   "over_half_holds": true,
+   "prior_2020_2022": {
+    "rows_sum": 610,
+    "printed_total": 612,
+    "cases": 281,
+    "agents_per_case_range": [
+     2.171,
+     2.178
+    ]
+   },
+   "agents_per_case_increase_persists": true
+  }
+ },
+ "country_suppression": {
+  "n_cells_total": 324,
+  "n_deficit_cells": 18,
+  "deficit_cells_detail": [
+   {
+    "sex": "Male",
+    "code": "H",
+    "diagnosis": "Lung cancer",
+    "period": "1999-2001",
+    "sum_countries": 119.0,
+    "national_avg": 135.67,
+    "deficit": 16.67,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 16.17,
+    "suppressed_total_upper": 17.17,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 6.17,
+    "single_cell_value_high": 10.0,
+    "hidden_share_lower_pct": 11.9,
+    "hidden_share_upper_pct": 12.7,
+    "country_values": "England=119, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Male",
+    "code": "D",
+    "diagnosis": "Bronchitis/emphysema (COPD)",
+    "period": "2002-2004",
+    "sum_countries": 41.0,
+    "national_avg": 57.67,
+    "deficit": 16.67,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 16.17,
+    "suppressed_total_upper": 17.17,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 6.17,
+    "single_cell_value_high": 10.0,
+    "hidden_share_lower_pct": 28.0,
+    "hidden_share_upper_pct": 29.8,
+    "country_values": "England=41, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Total",
+    "code": "D",
+    "diagnosis": "Bronchitis/emphysema (COPD)",
+    "period": "2002-2004",
+    "sum_countries": 42.0,
+    "national_avg": 58.67,
+    "deficit": 16.67,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 16.17,
+    "suppressed_total_upper": 17.17,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 6.17,
+    "single_cell_value_high": 10.0,
+    "hidden_share_lower_pct": 27.6,
+    "hidden_share_upper_pct": 29.3,
+    "country_values": "England=42, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Total",
+    "code": "H",
+    "diagnosis": "Lung cancer",
+    "period": "1999-2001",
+    "sum_countries": 124.0,
+    "national_avg": 140.0,
+    "deficit": 16.0,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 15.5,
+    "suppressed_total_upper": 16.5,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 5.5,
+    "single_cell_value_high": 10.0,
+    "hidden_share_lower_pct": 11.1,
+    "hidden_share_upper_pct": 11.8,
+    "country_values": "England=124, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Total",
+    "code": "E",
+    "diagnosis": "Infectious disease",
+    "period": "2002-2004",
+    "sum_countries": 14.0,
+    "national_avg": 22.67,
+    "deficit": 8.67,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 8.17,
+    "suppressed_total_upper": 9.17,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 0.0,
+    "single_cell_value_high": 9.17,
+    "hidden_share_lower_pct": 36.0,
+    "hidden_share_upper_pct": 40.4,
+    "country_values": "England=14, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Male",
+    "code": "E",
+    "diagnosis": "Infectious disease",
+    "period": "2002-2004",
+    "sum_countries": 2.0,
+    "national_avg": 10.0,
+    "deficit": 8.0,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 7.5,
+    "suppressed_total_upper": 8.5,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 0.0,
+    "single_cell_value_high": 8.5,
+    "hidden_share_lower_pct": 75.0,
+    "hidden_share_upper_pct": 85.0,
+    "country_values": "England=2, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Total",
+    "code": "H",
+    "diagnosis": "Lung cancer",
+    "period": "2023-2025",
+    "sum_countries": 2.0,
+    "national_avg": 9.67,
+    "deficit": 7.67,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 7.17,
+    "suppressed_total_upper": 8.17,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 0.0,
+    "single_cell_value_high": 8.17,
+    "hidden_share_lower_pct": 74.1,
+    "hidden_share_upper_pct": 84.5,
+    "country_values": "England=2, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Male",
+    "code": "H",
+    "diagnosis": "Lung cancer",
+    "period": "2023-2025",
+    "sum_countries": 2.0,
+    "national_avg": 9.67,
+    "deficit": 7.67,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 7.17,
+    "suppressed_total_upper": 8.17,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 0.0,
+    "single_cell_value_high": 8.17,
+    "hidden_share_lower_pct": 74.1,
+    "hidden_share_upper_pct": 84.5,
+    "country_values": "England=2, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Female",
+    "code": "E",
+    "diagnosis": "Infectious disease",
+    "period": "2011-2013",
+    "sum_countries": 5.0,
+    "national_avg": 12.67,
+    "deficit": 7.67,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 7.17,
+    "suppressed_total_upper": 8.17,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 0.0,
+    "single_cell_value_high": 8.17,
+    "hidden_share_lower_pct": 56.6,
+    "hidden_share_upper_pct": 64.5,
+    "country_values": "England=5, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Female",
+    "code": "C",
+    "diagnosis": "Hypersensitivity pneumonitis",
+    "period": "1999-2001",
+    "sum_countries": 9.0,
+    "national_avg": 13.33,
+    "deficit": 4.33,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 3.83,
+    "suppressed_total_upper": 4.83,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 0.0,
+    "single_cell_value_high": 4.83,
+    "hidden_share_lower_pct": 28.7,
+    "hidden_share_upper_pct": 36.2,
+    "country_values": "England=9, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Total",
+    "code": "J",
+    "diagnosis": "Other respiratory disease",
+    "period": "1999-2001",
+    "sum_countries": 79.0,
+    "national_avg": 83.33,
+    "deficit": 4.33,
+    "k_suppressed_candidates": 1,
+    "visible_country_cells": 2,
+    "suppressed_total_lower": 3.33,
+    "suppressed_total_upper": 5.33,
+    "rule_capacity_10k": 10.0,
+    "single_cell_value_low": 3.33,
+    "single_cell_value_high": 5.33,
+    "hidden_share_lower_pct": 4.0,
+    "hidden_share_upper_pct": 6.4,
+    "country_values": "England=77, Scotland=2, Wales=0"
+   },
+   {
+    "sex": "Female",
+    "code": "E",
+    "diagnosis": "Infectious disease",
+    "period": "2005-2007",
+    "sum_countries": 12.0,
+    "national_avg": 16.33,
+    "deficit": 4.33,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 3.83,
+    "suppressed_total_upper": 4.83,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 0.0,
+    "single_cell_value_high": 4.83,
+    "hidden_share_lower_pct": 23.5,
+    "hidden_share_upper_pct": 29.6,
+    "country_values": "England=12, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Female",
+    "code": "D",
+    "diagnosis": "Bronchitis/emphysema (COPD)",
+    "period": "2011-2013",
+    "sum_countries": 0.0,
+    "national_avg": 4.0,
+    "deficit": 4.0,
+    "k_suppressed_candidates": 3,
+    "visible_country_cells": 0,
+    "suppressed_total_lower": 4.0,
+    "suppressed_total_upper": 4.0,
+    "rule_capacity_10k": 30.0,
+    "single_cell_value_low": 0.0,
+    "single_cell_value_high": 4.0,
+    "hidden_share_lower_pct": 100.0,
+    "hidden_share_upper_pct": 100.0,
+    "country_values": "England=0, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Male",
+    "code": "F",
+    "diagnosis": "Non-malignant pleural disease",
+    "period": "2020-2022",
+    "sum_countries": 126.0,
+    "national_avg": 130.0,
+    "deficit": 4.0,
+    "k_suppressed_candidates": 1,
+    "visible_country_cells": 2,
+    "suppressed_total_lower": 3.0,
+    "suppressed_total_upper": 5.0,
+    "rule_capacity_10k": 10.0,
+    "single_cell_value_low": 3.0,
+    "single_cell_value_high": 5.0,
+    "hidden_share_lower_pct": 2.3,
+    "hidden_share_upper_pct": 3.8,
+    "country_values": "England=117, Scotland=9, Wales=0"
+   },
+   {
+    "sex": "Female",
+    "code": "H",
+    "diagnosis": "Lung cancer",
+    "period": "2017-2019",
+    "sum_countries": 0.0,
+    "national_avg": 4.0,
+    "deficit": 4.0,
+    "k_suppressed_candidates": 3,
+    "visible_country_cells": 0,
+    "suppressed_total_lower": 4.0,
+    "suppressed_total_upper": 4.0,
+    "rule_capacity_10k": 30.0,
+    "single_cell_value_low": 0.0,
+    "single_cell_value_high": 4.0,
+    "hidden_share_lower_pct": 100.0,
+    "hidden_share_upper_pct": 100.0,
+    "country_values": "England=0, Scotland=0"
+   },
+   {
+    "sex": "Total",
+    "code": "F",
+    "diagnosis": "Non-malignant pleural disease",
+    "period": "2020-2022",
+    "sum_countries": 126.0,
+    "national_avg": 130.0,
+    "deficit": 4.0,
+    "k_suppressed_candidates": 1,
+    "visible_country_cells": 2,
+    "suppressed_total_lower": 3.0,
+    "suppressed_total_upper": 5.0,
+    "rule_capacity_10k": 10.0,
+    "single_cell_value_low": 3.0,
+    "single_cell_value_high": 5.0,
+    "hidden_share_lower_pct": 2.3,
+    "hidden_share_upper_pct": 3.8,
+    "country_values": "England=117, Scotland=9, Wales=0"
+   },
+   {
+    "sex": "Male",
+    "code": "E",
+    "diagnosis": "Infectious disease",
+    "period": "2005-2007",
+    "sum_countries": 14.0,
+    "national_avg": 17.67,
+    "deficit": 3.67,
+    "k_suppressed_candidates": 1,
+    "visible_country_cells": 2,
+    "suppressed_total_lower": 2.67,
+    "suppressed_total_upper": 4.67,
+    "rule_capacity_10k": 10.0,
+    "single_cell_value_low": 2.67,
+    "single_cell_value_high": 4.67,
+    "hidden_share_lower_pct": 15.1,
+    "hidden_share_upper_pct": 26.4,
+    "country_values": "England=13, Scotland=1, Wales=0"
+   },
+   {
+    "sex": "Female",
+    "code": "J",
+    "diagnosis": "Other respiratory disease",
+    "period": "1999-2001",
+    "sum_countries": 27.0,
+    "national_avg": 30.67,
+    "deficit": 3.67,
+    "k_suppressed_candidates": 1,
+    "visible_country_cells": 2,
+    "suppressed_total_lower": 2.67,
+    "suppressed_total_upper": 4.67,
+    "rule_capacity_10k": 10.0,
+    "single_cell_value_low": 2.67,
+    "single_cell_value_high": 4.67,
+    "hidden_share_lower_pct": 8.7,
+    "hidden_share_upper_pct": 15.2,
+    "country_values": "England=26, Scotland=1, Wales=0"
+   }
+  ],
+  "sum_deficit_18cells": 142.02,
+  "sum_lower_18cells": 131.52,
+  "sum_upper_18cells": 152.52,
+  "sum_rule_capacity_18cells": 330.0,
+  "sum_national_avg_18cells": 886.02,
+  "sum_national_avg_all324cells": 99547.99,
+  "sum_sum_countries_all324": 99372.0,
+  "sum_deficit_all324": 212.21,
+  "upper_share_of_all324_national_pct": 0.15,
+  "lower_share_of_all324_national_pct": 0.13,
+  "main_window_2020_2025_cells": [
+   {
+    "sex": "Total",
+    "code": "H",
+    "diagnosis": "Lung cancer",
+    "period": "2023-2025",
+    "sum_countries": 2.0,
+    "national_avg": 9.67,
+    "deficit": 7.67,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 7.17,
+    "suppressed_total_upper": 8.17,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 0.0,
+    "single_cell_value_high": 8.17,
+    "hidden_share_lower_pct": 74.1,
+    "hidden_share_upper_pct": 84.5,
+    "country_values": "England=2, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Male",
+    "code": "H",
+    "diagnosis": "Lung cancer",
+    "period": "2023-2025",
+    "sum_countries": 2.0,
+    "national_avg": 9.67,
+    "deficit": 7.67,
+    "k_suppressed_candidates": 2,
+    "visible_country_cells": 1,
+    "suppressed_total_lower": 7.17,
+    "suppressed_total_upper": 8.17,
+    "rule_capacity_10k": 20.0,
+    "single_cell_value_low": 0.0,
+    "single_cell_value_high": 8.17,
+    "hidden_share_lower_pct": 74.1,
+    "hidden_share_upper_pct": 84.5,
+    "country_values": "England=2, Scotland=0, Wales=0"
+   },
+   {
+    "sex": "Male",
+    "code": "F",
+    "diagnosis": "Non-malignant pleural disease",
+    "period": "2020-2022",
+    "sum_countries": 126.0,
+    "national_avg": 130.0,
+    "deficit": 4.0,
+    "k_suppressed_candidates": 1,
+    "visible_country_cells": 2,
+    "suppressed_total_lower": 3.0,
+    "suppressed_total_upper": 5.0,
+    "rule_capacity_10k": 10.0,
+    "single_cell_value_low": 3.0,
+    "single_cell_value_high": 5.0,
+    "hidden_share_lower_pct": 2.3,
+    "hidden_share_upper_pct": 3.8,
+    "country_values": "England=117, Scotland=9, Wales=0"
+   },
+   {
+    "sex": "Total",
+    "code": "F",
+    "diagnosis": "Non-malignant pleural disease",
+    "period": "2020-2022",
+    "sum_countries": 126.0,
+    "national_avg": 130.0,
+    "deficit": 4.0,
+    "k_suppressed_candidates": 1,
+    "visible_country_cells": 2,
+    "suppressed_total_lower": 3.0,
+    "suppressed_total_upper": 5.0,
+    "rule_capacity_10k": 10.0,
+    "single_cell_value_low": 3.0,
+    "single_cell_value_high": 5.0,
+    "hidden_share_lower_pct": 2.3,
+    "hidden_share_upper_pct": 3.8,
+    "country_values": "England=117, Scotland=9, Wales=0"
+   }
+  ]
+ }
+}
