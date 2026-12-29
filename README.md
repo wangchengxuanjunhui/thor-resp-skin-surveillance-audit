@@ -38,7 +38,7 @@ The source data are publicly available from HSE at https://www.hse.gov.uk/statis
 
 ## Repository contents
 
-Total files: 208 (excluding README.md and repo_manifest.json; including 30 cached public HSE/DWP inputs). The repository contains no individual-level data.
+Total files: 207 (excluding README.md and repo_manifest.json; including 30 cached public HSE/DWP inputs). The repository contains no individual-level data.
 
 ## License
 
